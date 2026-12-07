@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/pair-analysis.schema.json",
+  "title": "Structure Costs paired stimulus analysis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pair_id",
+    "prompt",
+    "target",
+    "metadata",
+    "original",
+    "restructured",
+    "comparison"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "pair_id": {"type": "string"},
+    "prompt": {"type": ["string", "null"]},
+    "target": {"type": "object"},
+    "metadata": {"type": "object"},
+    "original": {"$ref": "analysis-record.schema.json"},
+    "restructured": {"$ref": "analysis-record.schema.json"},
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "whole_response_deltas",
+        "target_deltas",
+        "content_preservation_screen",
+        "disclaimer"
+      ],
+      "properties": {
+        "direction": {"const": "restructured_minus_original"},
+        "whole_response_deltas": {"type": "object"},
+        "target_deltas": {"type": "object"},
+        "content_preservation_screen": {
+          "type": "object",
+          "required": [
+            "method",
+            "original_token_count",
+            "restructured_token_count",
+            "token_recall_from_original",
+            "token_precision_against_original",
+            "token_jaccard",
+            "exact_token_multiset_match",
+            "possible_omissions",
+            "possible_additions",
+            "semantic_equivalence_verified",
+            "manual_review_required",
+            "disclaimer"
+          ],
+          "properties": {
+            "method": {"const": "normalized_content_token_multiset"},
+            "original_token_count": {"type": "integer", "minimum": 0},
+            "restructured_token_count": {"type": "integer", "minimum": 0},
+            "token_recall_from_original": {"type": ["number", "null"]},
+            "token_precision_against_original": {"type": ["number", "null"]},
+            "token_jaccard": {"type": "number"},
+            "exact_token_multiset_match": {"type": "boolean"},
+            "possible_omissions": {"type": "array", "items": {"$ref": "#/$defs/tokenCount"}},
+            "possible_additions": {"type": "array", "items": {"$ref": "#/$defs/tokenCount"}},
+            "semantic_equivalence_verified": {"const": false},
+            "manual_review_required": {"const": true},
+            "disclaimer": {"type": "string"}
+          }
+        },
+        "disclaimer": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "tokenCount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["token", "count"],
+      "properties": {
+        "token": {"type": "string"},
+        "count": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

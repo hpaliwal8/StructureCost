@@ -1,0 +1,415 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "hobbies-constrained-decision-01",
+  "prompt": "Someone has one free hour and limited supplies. How can they choose a satisfying creative project?",
+  "collected_at": "2026-11-05T03:15:34.480Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:58:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The best way to choose a satisfying creative project with just one free hour and limited supplies is to focus on ",
+            "type": "text"
+          },
+          {
+            "text": "enjoyment, simplicity, and a sense of accomplishment",
+            "type": "strong"
+          },
+          {
+            "text": " rather than creating something perfect.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Start with three quick questions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What am I in the mood for?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Something relaxing, playful, expressive, or challenging?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What supplies do I already have?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Paper, pens, old magazines, a phone, fabric scraps, or household objects?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What can I realistically finish in one hour?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Choose something small enough to complete or reach a satisfying stopping point.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Match the project to your mood",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open ระบายสีไม้ ระบายใจ เทคนิคระบายเรียบ",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Want to relax? Try doodling or pattern drawing.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Supplies: Paper and a pen.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Create a page of repeating shapes, flowers, or abstract designs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Sketchbook Collage",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Want to experiment? Make a mini collage.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Supplies: Scrap paper, magazines, glue or tape.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Arrange colors, words, and images around a theme.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open 100 Poetry Prompts for Teens: Creative, Meaningful Ideas for the Secondary Classroom — Ink & Insights",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Want to express yourself? Write something short.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Supplies: Paper and a pen, or a phone.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Write a six-line poem, a tiny story, or a letter to your future self.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Furukawa Shiko Yuiyui Mino Washi Origami Paper Set - Maru Komon\n – Paper Whisper",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Want a hands-on challenge? Try paper folding.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Supplies: A few sheets of paper.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Make an origami figure, paper sculpture, or decorative object.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Use a simple one-hour plan",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose and prepare",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Create without overthinking",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "45 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Add finishing touches and reflect",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "10 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Make the final choice",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A good project should meet three criteria: it uses supplies already available, feels appealing right now, and has a manageable scope.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If several ideas sound equally interesting, choose the one that can be started in under five minutes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key:",
+            "type": "strong"
+          },
+          {
+            "text": " A satisfying creative hour isn't necessarily about producing something impressive. It's about enjoying the process, making something personally meaningful, and finishing with a sense that the time was well spent.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

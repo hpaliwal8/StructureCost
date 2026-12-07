@@ -1,0 +1,249 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-rules-interpretation-01",
+  "prompt": "What should someone check in a store's return policy before buying an appliance?",
+  "collected_at": "2026-10-24T16:42:44-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before buying an appliance, it's important to understand the store's ",
+            "type": "text"
+          },
+          {
+            "text": "return and exchange policy",
+            "type": "strong"
+          },
+          {
+            "text": " to avoid unexpected costs or problems.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the key things to check:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Return window:",
+            "type": "strong"
+          },
+          {
+            "text": " How many days do you have to return the appliance—14, 30, 60, or more? Does the period begin on the purchase or delivery date?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Return eligibility:",
+            "type": "strong"
+          },
+          {
+            "text": " Can you return the appliance after opening, installing, or using it? Some stores only accept unused appliances.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Refund or store credit:",
+            "type": "strong"
+          },
+          {
+            "text": " Will you receive a full refund to your original payment method, store credit, or an exchange?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Restocking fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the store charge a restocking fee for returned appliances? This could be a percentage of the purchase price.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Return shipping and pickup costs:",
+            "type": "strong"
+          },
+          {
+            "text": " If the appliance is large, such as a refrigerator or washing machine, will the store pick it up? Who pays the transportation costs?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Damaged or defective appliances:",
+            "type": "strong"
+          },
+          {
+            "text": " What happens if the appliance arrives damaged or doesn't work properly? How quickly must you report the problem?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Original packaging requirements:",
+            "type": "strong"
+          },
+          {
+            "text": " Do you need to keep the box, receipt, accessories, and manuals to qualify for a return?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Exceptions and final-sale items:",
+            "type": "strong"
+          },
+          {
+            "text": " Are clearance, special-order, built-in, or floor-model appliances excluded from returns?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "9. ",
+            "type": "text"
+          },
+          {
+            "text": "Warranty versus return policy:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the store allow a defective appliance to be returned, or will you have to contact the manufacturer for warranty repairs?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "10. ",
+            "type": "text"
+          },
+          {
+            "text": "Installation and delivery fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Are these charges refundable if you return the appliance?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most important:",
+            "type": "strong"
+          },
+          {
+            "text": " Before making a purchase, confirm that you can return or exchange the appliance ",
+            "type": "text"
+          },
+          {
+            "text": "if it doesn't fit, doesn't work, or doesn't meet your expectations.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "It's also a good idea to get the return policy in writing or save a copy of it at the time of purchase.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

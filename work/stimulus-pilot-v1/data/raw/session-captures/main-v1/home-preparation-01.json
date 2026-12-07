@@ -1,0 +1,893 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "home-preparation-01",
+  "prompt": "How should someone prepare their home before leaving for a two-week vacation?",
+  "collected_at": "2026-11-05T01:57:49.452Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:03:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before leaving for a two-week vacation, the goal is to make sure your home is ",
+            "type": "text"
+          },
+          {
+            "text": "secure, clean, energy-efficient, and protected against unexpected problems",
+            "type": "strong"
+          },
+          {
+            "text": " like water leaks, power outages, or spoiled food.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's a practical checklist you can use before heading out.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": " Two-week vacation home checklist",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Your departure checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 28 done",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Security & safety",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Lock all exterior doors, windows, garage doors, and sliding doors.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Lock all exterior doors, windows, garage doors, and sliding doors.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Set your security alarm and test cameras or smart locks.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Set your security alarm and test cameras or smart locks.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Put a few lights on automatic timers to make the home look occupied.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Put a few lights on automatic timers to make the home look occupied.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Arrange for a trusted neighbor or friend to check on the house periodically.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Arrange for a trusted neighbor or friend to check on the house periodically.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Pause mail and deliveries, or arrange for someone to collect them.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Pause mail and deliveries, or arrange for someone to collect them.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Avoid publicly posting that you're away until you return.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Avoid publicly posting that you're away until you return.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Water & plumbing",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Shut off the main water supply if it's safe for your home's plumbing and heating systems.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Shut off the main water supply if it's safe for your home's plumbing and heating systems.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "If you can't shut off the main supply, turn off the supply valves to the washing machine and other leak-prone appliances.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "If you can't shut off the main supply, turn off the supply valves to the washing machine and other leak-prone appliances.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Check under sinks, around toilets, and near the water heater for leaks.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Check under sinks, around toilets, and near the water heater for leaks.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Make sure sump pumps and water-leak detectors are working.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Make sure sump pumps and water-leak detectors are working.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Kitchen & food",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Throw away or use up perishable food that will expire while you're gone.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Throw away or use up perishable food that will expire while you're gone.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Take out all garbage, recycling, and compost.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Take out all garbage, recycling, and compost.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Run and empty the dishwasher; don't leave dirty dishes in the sink.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Run and empty the dishwasher; don't leave dirty dishes in the sink.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Wipe countertops and clean the sink to discourage pests.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Wipe countertops and clean the sink to discourage pests.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Keep the refrigerator running if food remains inside.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Keep the refrigerator running if food remains inside.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Electricity & appliances",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Unplug nonessential electronics, countertop appliances, and chargers.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Unplug nonessential electronics, countertop appliances, and chargers.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Turn off the oven, stovetop, and other heat-producing appliances.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Turn off the oven, stovetop, and other heat-producing appliances.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Leave power on for essential systems such as the refrigerator, security system, sump pump, and HVAC.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Leave power on for essential systems such as the refrigerator, security system, sump pump, and HVAC.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Check that smoke and carbon monoxide detectors are working.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Check that smoke and carbon monoxide detectors are working.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Heating, cooling & weather",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Set the thermostat to an energy-saving temperature appropriate for the season.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Set the thermostat to an energy-saving temperature appropriate for the season.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "During freezing weather, maintain enough heat to protect plumbing; around 55°F (13°C) is a common minimum, but some homes need warmer settings.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "During freezing weather, maintain enough heat to protect plumbing; around 55°F (13°C) is a common minimum, but some homes need warmer settings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Close and secure windows, including basement windows and skylights.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Close and secure windows, including basement windows and skylights.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Check the forecast and secure patio furniture, umbrellas, and other loose outdoor items.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Check the forecast and secure patio furniture, umbrellas, and other loose outdoor items.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Cleaning, plants & pets",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Wash dishes, remove damp laundry, and empty the washing machine.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Wash dishes, remove damp laundry, and empty the washing machine.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Flush toilets and run water through infrequently used drains before leaving.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Flush toilets and run water through infrequently used drains before leaving.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Arrange for someone to water indoor and outdoor plants.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Arrange for someone to water indoor and outdoor plants.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Confirm pet care arrangements and leave emergency veterinary information if needed.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Confirm pet care arrangements and leave emergency veterinary information if needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Change bedsheets and do a quick general tidy-up for an easier return.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Change bedsheets and do a quick general tidy-up for an easier return.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Reset",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Copy checklist",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What to do right before leaving",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Some tasks are best completed just before walking out the door.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2–3 days before",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Arrange house checks, suspend deliveries, handle perishables, confirm plant and pet care, and check the weather forecast.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The night before",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Finish laundry, clean the kitchen, take out most garbage, program light timers, and adjust the thermostat.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The morning you leave",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Take out remaining trash, deal with the main water valve if appropriate, unplug unnecessary devices, check the stove, lock every door and window, and arm the security system.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Five precautions that matter most",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "If you're pressed for time, prioritize these:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prevent water damage.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " A small plumbing leak can cause major damage over two weeks.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prevent break-ins.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Lock everything, use exterior lighting, and arrange occasional house checks.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Protect against temperature extremes.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Keep enough heat on during winter and appropriate cooling or ventilation in hot, humid weather.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prevent odors and pests.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Remove garbage, perishables, and dirty dishes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prepare for emergencies.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Leave a trusted contact with a key, your contact details, and instructions for handling urgent problems.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "One additional precaution: check your homeowners insurance policy. Some policies have requirements for homes left unattended, particularly during freezing weather, and shutting off water isn't appropriate for every heating or fire-sprinkler setup.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "My biggest recommendation for a two-week absence:",
+            "type": "strong"
+          },
+          {
+            "text": " Have someone you trust check the property at least once or twice during the trip, especially if the weather is severe. Even a well-prepared home can develop unexpected issues.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

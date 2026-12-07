@@ -1,0 +1,731 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-preparation-01",
+  "prompt": "How should someone prepare for their first overnight train journey?",
+  "collected_at": "2026-11-05T02:33:22.040Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:01:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Taking your first overnight train journey can be a wonderful experience. You get to relax, watch the scenery change, and wake up somewhere new. The key to enjoying it is to ",
+            "type": "text"
+          },
+          {
+            "text": "pack thoughtfully, plan for sleep, and know what to expect onboard.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's a practical guide to help you prepare.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Choose the right accommodation",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Ons land heeft er een nieuwe treinverbinding bij: eerste nachttrein uit Berlijn aangekomen in Brussel-Zuid | VRT NWS: nieuws",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Sleeper cabin",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best for privacy and comfort. Usually includes a bed, bedding, and sometimes a private bathroom. Ideal for a first overnight journey if your budget allows.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Nightjet Train Guide | Routes, Tickets & Classes",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Couchette or shared sleeper",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A more affordable option with basic bunks in a shared compartment. Bring earplugs and an eye mask.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open 50 millioner skulle sikre flere soveplasser på togene. Disse liggestolene kan bli testet neste sommer. - fvn.no",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Reclining seat",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Usually the cheapest option, but sleeping can be difficult. A travel pillow, blanket, and comfortable layers will help.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Pack a small overnight bag",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Keep your essentials in a compact bag that you can reach without opening your main suitcase.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Overnight packing checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 8 packed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Ticket, identification and any required travel documents",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Ticket, identification and any required travel documents",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Phone, charger and power bank",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Phone, charger and power bank",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Earplugs, eye mask and travel pillow",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Earplugs, eye mask and travel pillow",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Toothbrush, toothpaste and face wipes",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Toothbrush, toothpaste and face wipes",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Comfortable sleepwear, socks and an extra layer",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Comfortable sleepwear, socks and an extra layer",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Water bottle and light snacks",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Water bottle and light snacks",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Medications and personal essentials",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Medications and personal essentials",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Hand sanitizer and tissues",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Hand sanitizer and tissues",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Reset checklist",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Prepare for a comfortable night's sleep",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Wear loose, breathable clothing and bring a light sweater because train temperatures can vary.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use earplugs or noise-canceling headphones to reduce sounds from the tracks and other passengers.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Bring an eye mask because corridor lights and station lighting may interrupt your sleep.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid too much caffeine or alcohol before bed.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Set an alarm 30–45 minutes before your destination so you have time to freshen up and gather your belongings.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Don't expect the same quality of sleep as a hotel, especially if you're in a seat rather than a sleeper cabin.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Check the train's facilities before departure",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Not all overnight trains provide the same services. Check your operator's website for:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Food and drinks:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Is there a dining car, café, or meal service? Are meals included in your ticket?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Bathrooms and showers:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are they shared or private? Are towels provided?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Power outlets and Wi-Fi:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Don't assume the internet will work throughout the trip.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Luggage storage:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Find out where large bags can be kept and whether baggage limits apply.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, Amtrak provides bedding and towels in its sleeper accommodations, while European Nightjet services have different amenities depending on your compartment type. Amtrak Vacations®+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Arrive early and get settled",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Aim to arrive at the station around 30–60 minutes before departure, unless your operator specifies otherwise.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Once onboard, locate your seat or cabin, find the nearest bathroom, and ask the attendant about meals, bedding, and your arrival station. Keep your ticket and identification accessible.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For security, keep your passport, wallet, and phone close to you, lock your compartment when possible, and avoid leaving valuables unattended. Amtrak Vacations®+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Make the most of the journey",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Sechs Nachtzüge für den Sommer 2025",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Vlakem zdarma do lázní? Užijte si odpočinek bez starostí  | ProPrarodiče.cz",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Как я ходила в вагон-ресторан и сколько это стоило: завтрак от 220 рублей, обед от 400 — делюсь личным опытом",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "An overnight train isn't just transportation; it can be part of the holiday itself. Download a few movies, podcasts, or books before boarding, spend some time watching the scenery, and enjoy a relaxed evening without needing to drive or navigate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "7. Prepare for the morning",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Keep a change of clothes and toiletries within easy reach. Check your expected arrival time, allow for possible delays, and avoid making tightly scheduled plans immediately after reaching your destination.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "My top tip for a first-time traveler:",
+            "type": "strong"
+          },
+          {
+            "text": " Spend a little extra on a proper sleeping berth if possible, and pack one small bag containing everything you'll need overnight. Those two choices can make a big difference to your comfort.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Are you planning an overnight train journey in ",
+            "type": "text"
+          },
+          {
+            "text": "the United States, Europe, India, or somewhere else?",
+            "type": "strong"
+          },
+          {
+            "text": " I can share more specific advice about what to expect on that type of train.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

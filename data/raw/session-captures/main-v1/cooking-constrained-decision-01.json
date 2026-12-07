@@ -1,0 +1,347 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-constrained-decision-01",
+  "prompt": "Someone has eggs, spinach, rice, and thirty minutes. What dinner could they make with those ingredients?",
+  "collected_at": "2026-11-05T02:26:38.425Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:45:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "They could make a ",
+            "type": "text"
+          },
+          {
+            "text": "Spinach and Egg Fried Rice",
+            "type": "strong"
+          },
+          {
+            "text": " — a quick, filling dinner ready in about 20–25 minutes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Fried Rice",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "href": "https://www.qoqa.ch/de/posts/1989?utm_source=chatgpt.com",
+            "text": "qoqa.ch",
+            "type": "link"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Spinach and Egg Fried Rice",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "20–25 minutes",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Easy",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1–2 servings",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Ingredients",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "2–3 eggs",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "2 cups cooked rice",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "2 handfuls fresh spinach",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "1 tablespoon oil or butter",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Salt and pepper",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Optional: soy sauce, garlic, chili flakes, or sesame oil",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Instructions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prepare the rice (0–5 minutes):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If using leftover rice, break up any clumps. If using uncooked rice, start cooking it first according to package instructions.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Scramble the eggs (5–8 minutes):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Heat oil in a large frying pan. Beat the eggs, pour them in, and scramble until just cooked. Remove and set aside.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Cook the spinach (8–11 minutes):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Add spinach to the same pan and sauté until wilted, about 2–3 minutes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Fry the rice (11–16 minutes):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Add cooked rice and stir-fry for 3–5 minutes. Season with salt, pepper, and soy sauce if available.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Combine (16–20 minutes):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Return the eggs to the pan and mix everything together until heated through.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Extra tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Add a fried egg on top or sprinkle with chili flakes for extra flavor.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The result is a balanced, satisfying meal with ",
+            "type": "text"
+          },
+          {
+            "text": "protein from the eggs, vegetables from the spinach, and carbohydrates from the rice",
+            "type": "strong"
+          },
+          {
+            "text": " — using just a few inexpensive ingredients.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If starting with uncooked rice, the entire meal can still fit into approximately 30 minutes when using quick-cooking white rice.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

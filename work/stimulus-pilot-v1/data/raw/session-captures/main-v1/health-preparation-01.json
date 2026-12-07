@@ -1,0 +1,457 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-preparation-01",
+  "prompt": "How should someone prepare for their first beginner group fitness class?",
+  "collected_at": "2026-11-05T02:46:32.854Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:43:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Preparing for your first beginner group fitness class is all about ",
+            "type": "text"
+          },
+          {
+            "text": "feeling comfortable, staying safe, and having fun!",
+            "type": "strong"
+          },
+          {
+            "text": " You don't need to be in shape before you start. Beginner classes are designed to help you build confidence and fitness over time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Before the class",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Fitness accessories concept. Top view photo of white sports shoes over green exercise mat and pink bottle of water on isolated pastel purple background",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "1. Wear comfortable workout clothes",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose breathable clothing that allows you to move easily, supportive athletic shoes appropriate for the class, and bring a water bottle and small towel.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open כמה זמן צריך להמתין בין האימון לארוחה האחרונה שאכלתם?",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Eat and hydrate appropriately",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Drink water throughout the day. If you're hungry, have a light snack such as a banana or yogurt 30–60 minutes before class. Avoid eating a large meal immediately beforehand.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open A smiling female fitness instructor warmly welcomes a new participant to the training session, greeting her with an enthusiastic high five as they kick off the workout with positive energy.",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Arrive 10–15 minutes early",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Give yourself time to check in, find your space, learn about the equipment, and introduce yourself to the instructor. Mention that it's your first class and let them know about any injuries or movement limitations.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "During the class",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Start slowly.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Focus on learning the movements rather than keeping up with everyone else.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Follow the instructor's guidance.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Ask for modifications whenever an exercise feels too difficult.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Listen to your body.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Taking breaks is completely fine. Stop if you experience pain, dizziness, or unusual shortness of breath.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Don't compare yourself to others.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Everyone has a different fitness level and experience.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Enjoy yourself!",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " The goal is to move your body and become familiar with the class.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "First-class packing checklist",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Ready-to-go checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 6 packed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Water bottle",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Water bottle",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Comfortable workout clothes",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Comfortable workout clothes",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Appropriate athletic shoes",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Appropriate athletic shoes",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Small towel",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Small towel",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Yoga mat (if required)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Yoga mat (if required)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Any necessary personal medication",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Any necessary personal medication",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "After the class",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Take a few minutes to cool down, hydrate, and let your heart rate return toward normal. Mild muscle soreness over the next day or two can be normal, especially when trying new movements. Give yourself time to recover.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most importantly:",
+            "type": "strong"
+          },
+          {
+            "text": " Remember that your first class isn't a test of how fit you are. It's an opportunity to learn, build confidence, and take a positive step toward better health.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A great goal for your first class is simply to ",
+            "type": "text"
+          },
+          {
+            "text": "show up, try the movements safely, and leave feeling proud that you started.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "home-scenario-response-01",
+  "prompt": "What should someone do if a water leak appears under the kitchen sink late at night?",
+  "collected_at": "2026-11-05T02:23:15.986Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:26:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If a water leak appears under the kitchen sink late at night, the priority is to ",
+            "type": "text"
+          },
+          {
+            "text": "stop the water, prevent damage, and make the area safe",
+            "type": "strong"
+          },
+          {
+            "text": ". You don't necessarily need to fix the leak immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Turn off the water supply",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Faucet Line Connector Braided 304 Stainless Steel Supply Hose 1/2\" I.P. Female Thread to 1/2\" I.P. Female Straight Thread Faucet Hose Replacement (One Pair) - Walmart.com",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Open the cabinet beneath the sink and locate the shutoff valves, usually attached to the hot and cold water pipes. Turn them ",
+            "type": "text"
+          },
+          {
+            "text": "clockwise",
+            "type": "strong"
+          },
+          {
+            "text": " until closed. Don't force a stuck valve.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If water continues leaking, or the valves aren't working, turn off the home's main water supply.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Contain the leak",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Place a bucket, bowl, or towels under the leaking area.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Remove cleaning supplies and other items from the cabinet.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Dry up standing water to prevent damage to flooring and cabinets.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Check for electrical hazards",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "If water is near electrical outlets, a garbage disposal, or electrical appliances, avoid touching wet electrical equipment. If necessary, shut off the affected circuit at the breaker panel, but only if you can reach it safely.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Identify where the leak is coming from",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Look for dripping connections, damaged pipes, or water coming from the drain.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Supply pipe leak:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Keep the water valves closed.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Drainpipe leak:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Stop using the sink and dishwasher.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Garbage disposal leak:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Avoid operating the disposal until it's inspected.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Don't attempt complicated repairs late at night, especially if the area is wet or poorly lit.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Decide whether to call an emergency plumber",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Call an emergency plumber tonight if:",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Water continues flowing despite shutting off the valves, flooding is spreading, or you cannot safely contain the leak.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "It may be safe to wait until morning if:",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The water is completely shut off, the leak has stopped, and you've dried the area and confirmed there is no ongoing damage.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "6. Document the damage",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Take photos of the leak and any affected cabinets or flooring. If you're renting, notify your landlord or building's emergency maintenance service promptly.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Shut off the water first, contain the mess, avoid electrical hazards, and call an emergency plumber if the leak cannot be controlled. A small, contained leak can often wait until morning once the water is safely off.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

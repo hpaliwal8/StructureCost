@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/pair-analysis.schema.json",
+  "title": "Structure Costs paired stimulus analysis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pair_id",
+    "prompt",
+    "target",
+    "metadata",
+    "original",
+    "restructured",
+    "comparison"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.2.0"},
+    "pair_id": {"type": "string"},
+    "prompt": {"type": ["string", "null"]},
+    "target": {"type": "object"},
+    "metadata": {"type": "object"},
+    "original": {"$ref": "analysis-record.schema.json"},
+    "restructured": {"$ref": "analysis-record.schema.json"},
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "whole_response_deltas",
+        "target_deltas",
+        "content_preservation_screen",
+        "semantic_edit_screen",
+        "structure_source",
+        "disclaimer"
+      ],
+      "properties": {
+        "direction": {"const": "restructured_minus_original"},
+        "whole_response_deltas": {"type": "object"},
+        "target_deltas": {"type": "object"},
+        "content_preservation_screen": {
+          "type": "object",
+          "required": [
+            "method",
+            "original_token_count",
+            "restructured_token_count",
+            "token_recall_from_original",
+            "token_precision_against_original",
+            "token_jaccard",
+            "exact_token_multiset_match",
+            "exact_token_sequence_match",
+            "exact_content_text_match",
+            "possible_omissions",
+            "possible_additions",
+            "semantic_equivalence_verified",
+            "manual_review_required",
+            "disclaimer"
+          ],
+          "properties": {
+            "method": {"const": "analyzed_content_tokens_v2"},
+            "original_token_count": {"type": "integer", "minimum": 0},
+            "restructured_token_count": {"type": "integer", "minimum": 0},
+            "token_recall_from_original": {"type": ["number", "null"]},
+            "token_precision_against_original": {"type": ["number", "null"]},
+            "token_jaccard": {"type": "number"},
+            "exact_token_multiset_match": {"type": "boolean"},
+            "exact_token_sequence_match": {"type": "boolean"},
+            "exact_content_text_match": {"type": "boolean"},
+            "possible_omissions": {"type": "array", "items": {"$ref": "#/$defs/tokenCount"}},
+            "possible_additions": {"type": "array", "items": {"$ref": "#/$defs/tokenCount"}},
+            "semantic_equivalence_verified": {"const": false},
+            "manual_review_required": {"const": true},
+            "disclaimer": {"type": "string"}
+          }
+        },
+        "semantic_edit_screen": {
+          "type": ["object", "null"],
+          "required": ["method", "content_and_other_fields_preserved", "applied_heading_promotions", "pending_heading_promotions", "all_planned_edits_applied", "status", "semantic_equivalence_verified", "manual_review_required"],
+          "properties": {
+            "method": {"const": "exact_semantic_tree_except_declared_heading_promotions"},
+            "content_and_other_fields_preserved": {"const": true},
+            "applied_heading_promotions": {"type": "array"},
+            "pending_heading_promotions": {"type": "array"},
+            "all_planned_edits_applied": {"type": "boolean"},
+            "status": {"enum": ["awaiting_manual_edit", "partially_edited", "ready_for_manual_review"]},
+            "semantic_equivalence_verified": {"const": false},
+            "manual_review_required": {"const": true}
+          }
+        },
+        "structure_source": {"enum": ["captured_semantic_dom", "markdown"]},
+        "disclaimer": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "tokenCount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["token", "count"],
+      "properties": {
+        "token": {"type": "string"},
+        "count": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

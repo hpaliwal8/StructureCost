@@ -1,0 +1,956 @@
+[
+      {
+        "segments": [
+          {
+            "text": "A traveler with one free afternoon and a limited budget should choose activities based on ",
+            "type": "text"
+          },
+          {
+            "text": "cost, available time, personal interests, and convenience",
+            "type": "strong"
+          },
+          {
+            "text": ". The goal is to get the most enjoyable and memorable experience without overspending or feeling rushed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Compare the activities",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A simple comparison table can help:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Activity",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Estimated cost",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Time needed",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Main benefit",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Visit a local park",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Free",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1–2 hours",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Relaxation and scenery",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Explore a museum",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$10–$20",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "2–3 hours",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Culture and learning",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Join a guided tour",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$20–$40",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "2–3 hours",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Local history and insights",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Explore a local market",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Free–$15",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1–2 hours",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Food and local culture",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Walk through a historic neighborhood",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Free",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1–2 hours",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Sightseeing and photography",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Costs are illustrative and vary by destination.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Prioritize what matters most",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "The traveler should consider:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Budget:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Include admission fees, transportation, food, and any additional expenses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Time:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Choose activities that fit comfortably into the afternoon, including travel time.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Interests:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Prioritize activities that match their preferences, such as history, nature, food, or art.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Location:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Favor nearby activities to reduce transportation costs and wasted time.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Value:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Consider how unique, enjoyable, or memorable each experience will be.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Use a simple decision tool",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Rate each activity from 1 (poor) to 5 (excellent). Give more weight to affordability and personal interest.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Interactive activity comparison",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Adjust the ratings to match your own preferences and circumstances.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Local park",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4.45 / 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Personal interest",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Affordability",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "5",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Time efficiency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Convenience",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "5",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Museum",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3.50 / 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Personal interest",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Affordability",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "3",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Time efficiency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "3",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Convenience",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Guided tour",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3.40 / 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Personal interest",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "5",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Affordability",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "2",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Time efficiency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "3",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Convenience",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "3",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Local market",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4.35 / 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Personal interest",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Affordability",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "4",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Time efficiency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "5",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Convenience",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5/5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Slider",
+        "role": "slider",
+        "type": "control",
+        "value": "5",
+        "value_max": "5",
+        "value_min": "1"
+      },
+      {
+        "segments": [
+          {
+            "text": "Highest-scoring activity",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Local park",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Weighted score: 4.45 out of 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Reset ratings",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Make a realistic afternoon plan",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, with four hours and a $25 budget, the traveler could spend two hours exploring a historic neighborhood, one hour browsing a nearby market, and the remaining time enjoying an inexpensive snack or relaxing in a park.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "They should also verify opening hours, travel times, and any reservation requirements before leaving. Free attractions and discounted admission periods are worth checking. T. Rowe Price+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Final recommendation:",
+            "type": "strong"
+          },
+          {
+            "text": " Choose one high-priority activity that offers a memorable local experience, then add a nearby free or inexpensive activity if time allows. The best choice isn't necessarily the cheapest—it's the one offering the greatest enjoyment and value within the traveler's budget and available time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ]

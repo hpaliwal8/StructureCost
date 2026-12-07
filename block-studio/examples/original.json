@@ -1,0 +1,399 @@
+[
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "If a room keeps smelling musty even after it's been thoroughly cleaned, it usually means "
+          },
+          {
+            "type": "strong",
+            "text": "the source of the odor is hidden, moisture-related, or embedded in something that ordinary cleaning can't reach."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Here are the most common causes and how to identify them."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "segments": [
+          {
+            "type": "text",
+            "text": "7 possible causes of a persistent musty smell"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "1. "
+          },
+          {
+            "type": "strong",
+            "text": "Hidden mold or mildew."
+          },
+          {
+            "type": "text",
+            "text": " Mold can grow behind walls, under flooring, beneath carpets, around windows, or behind furniture. You might smell it without seeing any visible mold."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "2. "
+          },
+          {
+            "type": "strong",
+            "text": "High humidity or poor ventilation."
+          },
+          {
+            "type": "text",
+            "text": " When moisture stays trapped in a room, it can create a stale, damp smell even when everything looks clean. Humidity above 60% makes mold growth more likely."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "3. "
+          },
+          {
+            "type": "strong",
+            "text": "Carpet, rugs, or upholstery."
+          },
+          {
+            "type": "text",
+            "text": " Soft materials can absorb moisture, pet odors, and mildew smells. Even after surface cleaning, the padding underneath may retain moisture."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "4. "
+          },
+          {
+            "type": "strong",
+            "text": "Air conditioning or HVAC problems."
+          },
+          {
+            "type": "text",
+            "text": " Dirty air filters, damp ductwork, clogged condensate drains, or moisture inside an air-conditioning unit can circulate musty odors throughout a room."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "5. "
+          },
+          {
+            "type": "strong",
+            "text": "Water damage or hidden leaks."
+          },
+          {
+            "type": "text",
+            "text": " A small leak behind a wall, under a window, around plumbing, or through the roof can cause a persistent odor long before visible water damage appears."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "6. "
+          },
+          {
+            "type": "strong",
+            "text": "Furniture or mattresses."
+          },
+          {
+            "type": "text",
+            "text": " Mattresses, upholstered furniture, wooden dressers, and even stored clothing can absorb moisture and develop musty odors."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "7. "
+          },
+          {
+            "type": "strong",
+            "text": "Old building materials."
+          },
+          {
+            "type": "text",
+            "text": " Drywall, wood, insulation, and subflooring can retain odors from previous moisture problems, especially if they never dried completely."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "segments": [
+          {
+            "type": "text",
+            "text": "How to figure out where the smell is coming from"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Try these simple checks:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "start": 1,
+        "items": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Smell near the walls and baseboards."
+                  },
+                  {
+                    "type": "text",
+                    "text": " A stronger smell in one area could indicate hidden moisture."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Check closets and behind furniture."
+                  },
+                  {
+                    "type": "text",
+                    "text": " These areas often have limited airflow."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Look around windows and ceilings."
+                  },
+                  {
+                    "type": "text",
+                    "text": " Watch for discoloration, peeling paint, bubbling, or water stains."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Check the room's humidity."
+                  },
+                  {
+                    "type": "text",
+                    "text": " A hygrometer can tell you whether moisture is contributing. Ideally, keep indoor humidity around 30–50%."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Turn the AC or heat off briefly."
+                  },
+                  {
+                    "type": "text",
+                    "text": " If the odor changes noticeably, the ventilation system may be involved."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Remove rugs or upholstered items temporarily."
+                  },
+                  {
+                    "type": "text",
+                    "text": " See whether the smell improves."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "segments": [
+          {
+            "type": "text",
+            "text": "What actually gets rid of the smell?"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "The solution depends on the source. A dehumidifier can help with moisture, ventilation can improve stale air, and washing or replacing affected fabrics may eliminate trapped odors."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "However, "
+          },
+          {
+            "type": "strong",
+            "text": "if the odor is caused by hidden mold or an active leak, air fresheners, scented sprays, and repeated cleaning won't permanently fix it."
+          },
+          {
+            "type": "text",
+            "text": " The moisture source needs to be corrected."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Avoid disturbing suspected moldy drywall or insulation, especially if the affected area is extensive."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "segments": [
+          {
+            "type": "text",
+            "text": "A few questions that can help me narrow it down"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "start": 1,
+        "items": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "What kind of room is it?"
+                  },
+                  {
+                    "type": "text",
+                    "text": " Bedroom, living room, basement, or something else?"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "What does the smell resemble?"
+                  },
+                  {
+                    "type": "text",
+                    "text": " Damp towels, wet basement, mildew, old clothes, or a sour/stale odor?"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "segments": [
+                  {
+                    "type": "strong",
+                    "text": "Does the smell come back immediately after cleaning, or after a few hours or days?"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "segments": [
+          {
+            "type": "text",
+            "text": "With those details, I can help you identify the most likely cause and what to check first, including problems that aren't visible."
+          }
+        ]
+      }
+    ]

@@ -1,0 +1,461 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-troubleshooting-01",
+  "prompt": "What can a team try when meetings repeatedly end without clear decisions?",
+  "collected_at": "2026-11-05T02:56:54.679Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:54:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When meetings repeatedly end without clear decisions, the team may need to change ",
+            "type": "text"
+          },
+          {
+            "text": "how decisions are made",
+            "type": "strong"
+          },
+          {
+            "text": ", not simply how meetings are run.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are seven practical things to try:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Define the decision before the meeting.",
+            "type": "strong"
+          },
+          {
+            "text": " Every meeting should have a clear objective, such as “Decide which vendor to select,” rather than “Discuss vendor options.”",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Assign a decision-maker.",
+            "type": "strong"
+          },
+          {
+            "text": " Clarify who has final authority, who provides input, and whether the team needs consensus. This prevents discussions from going in circles.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Share information in advance.",
+            "type": "strong"
+          },
+          {
+            "text": " Send relevant data, options, and recommendations before the meeting so participants arrive prepared to decide.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Use a structured decision process.",
+            "type": "strong"
+          },
+          {
+            "text": " Compare options against agreed criteria, such as cost, impact, risk, and feasibility. A simple decision matrix can help.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Time-box discussions.",
+            "type": "strong"
+          },
+          {
+            "text": " Set a deadline for deliberation. For example, allow 15 minutes to evaluate options and 5 minutes to reach a decision.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "End with a decision recap.",
+            "type": "strong"
+          },
+          {
+            "text": " Reserve the final five minutes to confirm what was decided, who owns the next step, and when it must happen. If no decision was reached, explicitly identify what's blocking it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Keep a decision log.",
+            "type": "strong"
+          },
+          {
+            "text": " Document decisions, owners, deadlines, and unresolved issues in a shared location to prevent the same discussions from recurring.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A simple meeting structure to test",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "30-minute decision meeting",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0–5 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Frame the decision",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "State the question, decision-maker, and criteria.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5–15 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Review options",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Present evidence and trade-offs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "15–25 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Discuss and decide",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Address concerns and make the call.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "25–30 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Confirm next steps",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Record the decision, owner, and deadline.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What if the team still cannot decide?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Look for the underlying cause:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Problem",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "What to try",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Too many opinions",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Name one accountable decision-maker",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Fear of making the wrong choice",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Agree on a reversible, small-scale experiment",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Lack of information",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Identify exactly what evidence is missing and assign someone to obtain it",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Unspoken disagreement",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Ask each participant to state their main concern",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Unclear authority",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Establish decision rights before discussing options",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Repeated reopening of decisions",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Agree on conditions that would justify revisiting them",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful rule:",
+            "type": "strong"
+          },
+          {
+            "text": " Every decision-focused meeting should end with one of three outcomes: a decision, a clearly assigned action to resolve a blocker, or an explicit escalation to someone with decision authority.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The team could test this approach for ",
+            "type": "text"
+          },
+          {
+            "text": "three consecutive meetings",
+            "type": "strong"
+          },
+          {
+            "text": " and track how many end with documented decisions or clear next steps. That provides a simple way to see whether the changes are working.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

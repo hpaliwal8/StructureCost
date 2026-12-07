@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-12-06T05:57:33.006249+00:00",
+  "status": "pairs_exported_pending_review",
+  "edit_actor": "Codex",
+  "edit_method": "deterministic changes to declared block type and heading level",
+  "pairs_exported": 3,
+  "heading_promotions_applied": 15,
+  "semantic_fields_changed": 30,
+  "exact_content_and_other_fields_preserved": true,
+  "all_targets_unique_in_both_conditions": true,
+  "condition_deltas_computed": true,
+  "human_content_review": "pending",
+  "nvda_validation": false,
+  "participant_ready": false,
+  "baseline_frozen_files_checked": 187,
+  "baseline_frozen_file_drift": [],
+  "original_template_archive_preserved": true,
+  "implementation_unchanged": true,
+  "implementation_files_verified": 47,
+  "last_full_test_suite": {
+    "tests_passed": 96,
+    "scope": "Same unchanged implementation; current data additionally passed complete pair validation and export checks."
+  },
+  "artifact_sha256": {
+    "outputs/development-pairs-v1/analysis.jsonl": "b2a7d6ad4bfce34f498ccf0dd31460b15dfb34ac03cd25c31b1abef76f6841c7",
+    "outputs/development-pairs-v1/pairs.jsonl": "fa2eb3b829f02f07c6abd11da6b137b4ad144aeb2e465d04e91a9ebc931f3841",
+    "outputs/development-pairs-v1/README.md": "e07f8dcc76358a7ad2f1102ded070dc4832a5323229eba926d3ecb85ce6e0615",
+    "outputs/development-pairs-v1/validation.json": "d104b202e982d7834828a52c851b7f83ac23a5fa239865c0df2f9af6be257879"
+  },
+  "selection_sha256": "99eba115ea508f9e4eabb7f6c2637d47c407b01d4199a27c8f68d90ce1b9d175",
+  "edit_receipt": "outputs/edit-history/20261206T055312096994Z/edit-receipt.json"
+}

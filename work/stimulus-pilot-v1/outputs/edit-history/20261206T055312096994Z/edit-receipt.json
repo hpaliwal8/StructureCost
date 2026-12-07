@@ -1,0 +1,166 @@
+{
+  "operation": "apply_declared_heading_promotions",
+  "actor": "Codex",
+  "actor_type": "assistant",
+  "authorization": "User: Execute on my behalf",
+  "method": "Deterministic edits to declared block type and heading level; no response text generation",
+  "started_at": "2026-12-06T05:53:12.114868+00:00",
+  "status": "validated_and_exported",
+  "original_template_archive": "/Users/hitanshpaliwal/Uni/Academics/CSE518 HCI/structure-cost/work/stimulus-pilot-v1.zip",
+  "original_template_archive_sha256": "050efaad5cbbd8308ae55b757567403d4a452988bcebf2fb86e248021dff475d",
+  "source_code_sha256": {
+    "src/structure_costs/__init__.py": "546bc5d53f11fc57065f400b6c351f08c3891bc4753788592b9a4da41fce44c0",
+    "src/structure_costs/__main__.py": "0f7d54f3fbb1f79a85eb8110f11793db99da6f3c61ee979de5abe9a1b5f3fdb3",
+    "src/structure_costs/audit.py": "11ddf8a2b7d860bac4aa37c4dfbabff04110ff8185e41bec324594748c50c08c",
+    "src/structure_costs/cli.py": "e7be690a5bb4e14af6f1063e83471e059b5da33b709e6af6387eb2b27aaaae21",
+    "src/structure_costs/collection_freeze.py": "45f95fc80f6a8a2fc8a98e1f255064eff1895e76bf4a1bab03ec4da572fa18dc",
+    "src/structure_costs/comparison.py": "ee32302c118155e7eede0994f2a2ac55e5a7df4935f812bc93f97897858bff2a",
+    "src/structure_costs/corpus.py": "7ab5a997ad89efed51c09c03cb7088cb8f4e49a82f6efcfaf8424e5e8100672a",
+    "src/structure_costs/corpus_amendment.py": "7bf1e76064f431ec9a04655a6734c97535399e9d1506465f2275a5fd592f87a7",
+    "src/structure_costs/corpus_cli.py": "9e71896d609ec27d35cede55d5994d9ce4858a648eed26bf4997d61264aeee72",
+    "src/structure_costs/metrics.py": "b2724b261092e9b1d7dffd302a0fdb11ff34435e70b86cfc1c285b5dea430360",
+    "src/structure_costs/models.py": "7153dd76ae0788d318dd76baffef2a10c48a0c848e740e6206b15ceea2622717",
+    "src/structure_costs/pair_cli.py": "5e611c181f6ef4e0d8707392ef2aa76c29eeda14bcee294d44b378c03210f5f4",
+    "src/structure_costs/pair_preservation.py": "33e3145694089693b88a26c4da8a6ffc81cd1e69682b7b8a61bdbfba2b264a58",
+    "src/structure_costs/parser.py": "ff0392e29229eee050f09dee23865b91ccd2dd00f7429de82a9134139f05d593",
+    "src/structure_costs/pipeline.py": "95d1065d18a113469af6987bf0647c5cf0ba2dd6b437438ffaf75499ac931635",
+    "src/structure_costs/prepare_pilot.py": "59fd4347a16031786b8c826ba3e9fac0eb3fe9bdb74504685fd5fb8206388212",
+    "src/structure_costs/review.py": "8c1b34e88dfb5a40566ffb08c8778697d8667aaffb9c50da8cc5d49da3e6d2c4",
+    "src/structure_costs/semantic_parser.py": "89302fb9a3e127e56b30424616191fceba3b6100457b97c8ce8d3018402e202c",
+    "src/structure_costs/session_capture.py": "78ba9c1153c74818511e3b3067216290063df0503dbbccf891d91babec035562",
+    "src/structure_costs/session_capture_cli.py": "48be7f8235a0bd8e31b8fdb4dd646772b937bc12ebd984e71fb77b653b648856",
+    "src/structure_costs/simulator.py": "50c8e094e60298244d2cd6bc61ab9fe37b69878c4a751f0277b829e4753d2cd0"
+  },
+  "cases": [
+    {
+      "pair_id": "dev-01-roasting-space",
+      "file": "stimuli/development-v1/dev-01-roasting-space/restructured.manual.json",
+      "before_sha256": "c34fe18ee41033740e2801fd96381730fb8285bf637fa56414be86a507b9f0ee",
+      "after_sha256": "5e6d5acce80918b2ccba27aa1f883de05c8273a6ac3ae4410aaec56df70da343",
+      "heading_promotions": [
+        {
+          "path": "/blocks/6",
+          "level": 3
+        },
+        {
+          "path": "/blocks/10",
+          "level": 3
+        },
+        {
+          "path": "/blocks/14",
+          "level": 3
+        },
+        {
+          "path": "/blocks/18",
+          "level": 3
+        }
+      ],
+      "changed_json_paths": [
+        "/blocks/6/level",
+        "/blocks/6/type",
+        "/blocks/10/level",
+        "/blocks/10/type",
+        "/blocks/14/level",
+        "/blocks/14/type",
+        "/blocks/18/level",
+        "/blocks/18/type"
+      ]
+    },
+    {
+      "pair_id": "dev-02-headphones-mac",
+      "file": "stimuli/development-v1/dev-02-headphones-mac/restructured.manual.json",
+      "before_sha256": "4606750abf8ba156e2edf0ec78a7ef256b3e8ef3c9a373db8896ef1541071f5b",
+      "after_sha256": "72676f63b364fe1f6a3bb07381defc5a7811e58f25ce18f64c701a47d58a2778",
+      "heading_promotions": [
+        {
+          "path": "/blocks/6",
+          "level": 3
+        },
+        {
+          "path": "/blocks/8",
+          "level": 3
+        },
+        {
+          "path": "/blocks/10",
+          "level": 3
+        },
+        {
+          "path": "/blocks/12",
+          "level": 3
+        }
+      ],
+      "changed_json_paths": [
+        "/blocks/6/level",
+        "/blocks/6/type",
+        "/blocks/8/level",
+        "/blocks/8/type",
+        "/blocks/10/level",
+        "/blocks/10/type",
+        "/blocks/12/level",
+        "/blocks/12/type"
+      ]
+    },
+    {
+      "pair_id": "dev-03-bedroom-rug",
+      "file": "stimuli/development-v1/dev-03-bedroom-rug/restructured.manual.json",
+      "before_sha256": "b40c77e958a7861b0e00ebd2465fabae75ff3b8e16de17235afe33eedafe018a",
+      "after_sha256": "b0519dc1b2137f0869331a447cabc88b0e1b4cdf81f66cfd92f6993cef5a366f",
+      "heading_promotions": [
+        {
+          "path": "/blocks/5",
+          "level": 3
+        },
+        {
+          "path": "/blocks/11",
+          "level": 3
+        },
+        {
+          "path": "/blocks/16",
+          "level": 3
+        },
+        {
+          "path": "/blocks/21",
+          "level": 3
+        },
+        {
+          "path": "/blocks/26",
+          "level": 3
+        },
+        {
+          "path": "/blocks/32",
+          "level": 3
+        },
+        {
+          "path": "/blocks/37",
+          "level": 3
+        }
+      ],
+      "changed_json_paths": [
+        "/blocks/5/level",
+        "/blocks/5/type",
+        "/blocks/11/level",
+        "/blocks/11/type",
+        "/blocks/16/level",
+        "/blocks/16/type",
+        "/blocks/21/level",
+        "/blocks/21/type",
+        "/blocks/26/level",
+        "/blocks/26/type",
+        "/blocks/32/level",
+        "/blocks/32/type",
+        "/blocks/37/level",
+        "/blocks/37/type"
+      ]
+    }
+  ],
+  "completed_at": "2026-12-06T05:53:12.123591+00:00",
+  "human_review_status": "pending",
+  "verified_at": "2026-12-06T05:57:33.006249+00:00",
+  "export_artifact_sha256": {
+    "outputs/development-pairs-v1/analysis.jsonl": "b2a7d6ad4bfce34f498ccf0dd31460b15dfb34ac03cd25c31b1abef76f6841c7",
+    "outputs/development-pairs-v1/pairs.jsonl": "fa2eb3b829f02f07c6abd11da6b137b4ad144aeb2e465d04e91a9ebc931f3841",
+    "outputs/development-pairs-v1/README.md": "e07f8dcc76358a7ad2f1102ded070dc4832a5323229eba926d3ecb85ce6e0615",
+    "outputs/development-pairs-v1/validation.json": "d104b202e982d7834828a52c851b7f83ac23a5fa239865c0df2f9af6be257879"
+  },
+  "baseline_frozen_files_unchanged": true
+}

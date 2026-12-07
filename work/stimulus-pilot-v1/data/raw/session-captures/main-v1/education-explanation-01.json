@@ -1,0 +1,199 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-explanation-01",
+  "prompt": "Why can rereading notes feel productive even when the information is not remembered later?",
+  "collected_at": "2026-11-05T02:48:33.658Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:46:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Rereading notes can feel productive because it creates a ",
+            "type": "text"
+          },
+          {
+            "text": "sense of familiarity",
+            "type": "strong"
+          },
+          {
+            "text": ", which the brain can mistake for actual learning. This is known as the ",
+            "type": "text"
+          },
+          {
+            "text": "illusion of competence",
+            "type": "strong"
+          },
+          {
+            "text": " or illusion of knowing.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "When you reread notes, several things happen:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Familiarity feels like understanding.",
+            "type": "strong"
+          },
+          {
+            "text": " Because you've seen the information before, it becomes easier to recognize. Your brain interprets this ease as evidence that you've learned it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Recognition is easier than recall.",
+            "type": "strong"
+          },
+          {
+            "text": " When the answer is right in front of you, you may feel like you know it. But remembering that same information during a test, without looking at your notes, requires a different skill.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Rereading requires relatively little mental effort.",
+            "type": "strong"
+          },
+          {
+            "text": " The information is already organized and available, so reviewing it feels smooth and comfortable. This creates a sense of progress even when long-term retention is limited.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Immediate understanding doesn't guarantee long-term memory.",
+            "type": "strong"
+          },
+          {
+            "text": " You might understand something while reading it but struggle to retrieve it days later because you haven't practiced recalling it independently.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "How to make studying more effective",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Instead of only rereading, use ",
+            "type": "text"
+          },
+          {
+            "text": "active recall",
+            "type": "strong"
+          },
+          {
+            "text": ": close your notes and try to explain what you learned from memory. Then check your notes to identify gaps.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You can also use ",
+            "type": "text"
+          },
+          {
+            "text": "spaced repetition",
+            "type": "strong"
+          },
+          {
+            "text": ", reviewing information at increasing intervals rather than repeatedly in one sitting.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key difference:",
+            "type": "strong"
+          },
+          {
+            "text": " Rereading primarily strengthens familiarity, while active recall helps strengthen your ability to retrieve information when you actually need it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "In short, ",
+            "type": "text"
+          },
+          {
+            "text": "rereading feels productive because information seems easy to understand when it's visible, but true learning is demonstrated by what you can remember when it's no longer in front of you.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/corpus-audit-record.schema.json",
+  "title": "Structure Costs corpus audit record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source_line",
+    "record_id",
+    "corpus_version",
+    "computed_response_sha256",
+    "declared_hash_matches",
+    "automated_status",
+    "analysis_generated",
+    "review_priority",
+    "diagnostics",
+    "manual_review"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "source_line": {"type": "integer", "minimum": 1},
+    "record_id": {"type": ["string", "null"]},
+    "corpus_version": {"type": ["string", "null"]},
+    "computed_response_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "declared_hash_matches": {"type": ["boolean", "null"]},
+    "automated_status": {"enum": ["pass", "review_required", "error"]},
+    "analysis_generated": {"type": "boolean"},
+    "review_priority": {"enum": ["routine", "medium", "high"]},
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "severity", "message", "line_start", "line_end"],
+        "properties": {
+          "code": {"type": "string"},
+          "severity": {"enum": ["info", "warning", "error"]},
+          "message": {"type": "string"},
+          "line_start": {"type": ["integer", "null"]},
+          "line_end": {"type": ["integer", "null"]}
+        }
+      }
+    },
+    "manual_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "personal_data",
+        "capture_accuracy",
+        "interactive_elements",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": ["pending", "approved", "needs_changes", "excluded"]
+        },
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": ["string", "null"], "format": "date-time"},
+        "personal_data": {"enum": ["pending", "none", "found"]},
+        "capture_accuracy": {"enum": ["pending", "pass", "issue"]},
+        "interactive_elements": {
+          "enum": ["pending", "pass", "issue", "not_applicable"]
+        },
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

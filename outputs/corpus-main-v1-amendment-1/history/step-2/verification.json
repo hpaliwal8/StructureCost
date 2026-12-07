@@ -1,0 +1,109 @@
+{
+  "scope": "step_2_rebuild_and_audit",
+  "completed_at": "2026-12-06T05:13:01.881852+00:00",
+  "release_acceptance": "not_performed",
+  "corpus_path": "data/raw/corpus-main-v1-amendment-1.jsonl",
+  "corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "manifest_path": "data/main-v1-amendment-1.json",
+  "manifest_sha256": "b63a4ac519ce08936a10b951b4ff19895108a5be90f7f1a983b94cb1b6598808",
+  "manifest_status": "built_human_review_complete",
+  "records_analyzed": 90,
+  "human_review_status_counts": {
+    "approved": 90
+  },
+  "automated_status_counts": {
+    "pass": 89,
+    "review_required": 1
+  },
+  "blocking_errors": 0,
+  "checks": {
+    "rebuilt_records_equal_reviewed_input": true,
+    "all_reviews_valid_and_preserved": true,
+    "all_capture_content_matches": true,
+    "all_manifest_hashes_match": true,
+    "frozen_base_corpus_unchanged": true,
+    "original_deviation_log_unchanged": true,
+    "all_source_capture_files_unchanged_by_rebuild": true,
+    "prompt_bank_restored_to_original_frozen_hash": true
+  },
+  "artifact_sha256": {
+    "outputs/corpus-main-v1-amendment-1/analysis.jsonl": "fee410989ec272c2ec0761885bd2ddd8ac2a6c74506abd1e3dba92059d4161b3",
+    "outputs/corpus-main-v1-amendment-1/audit.jsonl": "e372fad2b63f46dd9798f5a6f1376d98c3b87f7fdc00f5ed5cedfb655df3ff80",
+    "outputs/corpus-main-v1-amendment-1/summary.json": "e28bd4d1135cf05dfe888f2e72627392e9f2eb0dc3dfeb94b8e389ccfef0aae5"
+  },
+  "code_sha256": {
+    "src/structure_costs/__init__.py": "546bc5d53f11fc57065f400b6c351f08c3891bc4753788592b9a4da41fce44c0",
+    "src/structure_costs/__main__.py": "0f7d54f3fbb1f79a85eb8110f11793db99da6f3c61ee979de5abe9a1b5f3fdb3",
+    "src/structure_costs/audit.py": "76983cabb9cf5ff543fdbcc889148886c6eb1b71ec2b1ec3056145d7adba5457",
+    "src/structure_costs/cli.py": "e7be690a5bb4e14af6f1063e83471e059b5da33b709e6af6387eb2b27aaaae21",
+    "src/structure_costs/collection_freeze.py": "45f95fc80f6a8a2fc8a98e1f255064eff1895e76bf4a1bab03ec4da572fa18dc",
+    "src/structure_costs/comparison.py": "547fa8725fc4bec2c922eff78cf3b968f4961e411b149f3c3e469ebdf6072212",
+    "src/structure_costs/corpus.py": "d02606cab593618f744f17998f6facea0ae78f0b2ec342cfb5db54ef146484e6",
+    "src/structure_costs/corpus_amendment.py": "7bf1e76064f431ec9a04655a6734c97535399e9d1506465f2275a5fd592f87a7",
+    "src/structure_costs/corpus_cli.py": "9e71896d609ec27d35cede55d5994d9ce4858a648eed26bf4997d61264aeee72",
+    "src/structure_costs/metrics.py": "b2724b261092e9b1d7dffd302a0fdb11ff34435e70b86cfc1c285b5dea430360",
+    "src/structure_costs/models.py": "e30f9fba8a6c189d6fc4d39a89683e051fcd3da070789c2c3a6dcce28592becd",
+    "src/structure_costs/pair_cli.py": "203220b4bb08a814df156c2a67bb7cf05faa792d0d71136116c93f5667d9d101",
+    "src/structure_costs/parser.py": "f5fa46d401bf15745f51394855b7174ecf257b4184e200f331cf84c2156e9697",
+    "src/structure_costs/pipeline.py": "5b04d5ee8de3a2ab02e1430672496626bbc80ea0e9f6e33de72acc6c1edb82fb",
+    "src/structure_costs/review.py": "8c1b34e88dfb5a40566ffb08c8778697d8667aaffb9c50da8cc5d49da3e6d2c4",
+    "src/structure_costs/session_capture.py": "78ba9c1153c74818511e3b3067216290063df0503dbbccf891d91babec035562",
+    "src/structure_costs/session_capture_cli.py": "48be7f8235a0bd8e31b8fdb4dd646772b937bc12ebd984e71fb77b653b648856",
+    "src/structure_costs/simulator.py": "572cf851bd4f011a0e27ad688971793d4f7d879d8eebd42446de933516701522"
+  },
+  "test_validation": {
+    "passed": 38,
+    "modules": [
+      "tests.test_corpus_amendment",
+      "tests.test_corpus",
+      "tests.test_session_capture",
+      "tests.test_prompt_bank"
+    ]
+  },
+  "open_findings": [
+    {
+      "record_id": "work-procedure-01",
+      "source": "automated_audit",
+      "status": "open",
+      "code": "unsupported_thematic_break",
+      "corpus_line": 56,
+      "markdown_line": 33,
+      "description": "Horizontal rule is outside the supported Markdown subset; inspect its parsed representation before release acceptance."
+    },
+    {
+      "record_id": "technology-planning-01",
+      "source": "additional_capture_to_analysis_check",
+      "status": "open",
+      "code": "multiline_checkbox_controls_not_parsed",
+      "captured_checkbox_controls": 5,
+      "parsed_control_nodes": 0,
+      "automated_audit_status": "pass",
+      "description": "Five checkbox names contain blank lines; derived control markers span multiple lines and are not recognized as control nodes. Resolve or document this limitation before using control metrics."
+    }
+  ],
+  "input_repairs": [
+    {
+      "path": "data/prompt-bank-main-v1.jsonl",
+      "change": "Removed one leading backslash; restored exact prompt bank bytes matching prior manifest SHA-256.",
+      "before_sha256": "1b734c8568d488e5e81710c9cc84b6fc17fd0ba2e9270bc0398894904b517017",
+      "after_sha256": "b580c702b3292e19c38193ed8e91c32e51367eb954b53e3cf0caa297cf59b8cc",
+      "prior_manifest_sha256": "b580c702b3292e19c38193ed8e91c32e51367eb954b53e3cf0caa297cf59b8cc"
+    }
+  ],
+  "preexisting_input_differences": [
+    {
+      "path": "data/main-v1-supplemental-retry-2026-11-04.md",
+      "prior_manifest_sha256": "11cb57230d74d0795ae04a9b708127fd1bc1badc5a4fd4aebf6d2b3c48c276c8",
+      "current_sha256": "336d08bc69cff204f3eabad553c12585a44b4227c64d1fff35dc0795728c282c",
+      "matching_prefixes": [
+        {
+          "original_prefix_lines": 29,
+          "appended_text": "\nThe captures are included only in the separately versioned [`corpus-main-v1-amendment-1`](main-v1-amendment-1.md) release.\n"
+        }
+      ],
+      "modified_by_this_run": false
+    }
+  ],
+  "backup_receipt": "/Users/hitanshpaliwal/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/work/corpus-rebuild/20261206T050933654916Z/receipt.json",
+  "validated_against_nvda": false
+}

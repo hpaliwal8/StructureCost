@@ -1,0 +1,327 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-improvement-01",
+  "prompt": "How can someone make it easier to remember to drink water during a busy day?",
+  "collected_at": "2026-11-05T02:47:03.788Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:44:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The easiest way to remember to drink water during a busy day is to ",
+            "type": "text"
+          },
+          {
+            "text": "make drinking water part of your existing routine",
+            "type": "strong"
+          },
+          {
+            "text": ", rather than relying on memory alone.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are some simple, practical strategies:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Keep water within reach.",
+            "type": "strong"
+          },
+          {
+            "text": " Place a reusable water bottle on your desk, in your bag, or wherever you spend most of your day. Seeing it acts as a visual reminder.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Set gentle reminders.",
+            "type": "strong"
+          },
+          {
+            "text": " Use your phone, smartwatch, or a hydration app to remind you to drink water every 60–90 minutes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Link water to daily habits.",
+            "type": "strong"
+          },
+          {
+            "text": " Take a few sips after waking up, before meals, after bathroom breaks, or whenever you finish a meeting.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Use a bottle with time markers.",
+            "type": "strong"
+          },
+          {
+            "text": " A bottle labeled with times throughout the day can help you track your progress without constantly thinking about it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Make water more appealing.",
+            "type": "strong"
+          },
+          {
+            "text": " Add lemon, cucumber, mint, or berries if plain water feels boring.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Take small, frequent sips.",
+            "type": "strong"
+          },
+          {
+            "text": " You don't need to drink a large glass all at once. Sipping regularly can feel more manageable during a hectic schedule.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Track your progress.",
+            "type": "strong"
+          },
+          {
+            "text": " A simple checklist or hydration app can provide motivation and help establish a habit.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Try this simple daily routine",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Daily hydration checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Drink a glass of water after waking up",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Drink a glass of water after waking up",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Take a few sips when starting work",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Take a few sips when starting work",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Drink water with lunch",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Drink water with lunch",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Take a water break in the afternoon",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Take a water break in the afternoon",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Have water with dinner",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Have water with dinner",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Reset checklist",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "The most effective tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Keep a filled water bottle visible and connect drinking water to something you already do regularly, like checking your email or taking a break.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Remember, hydration needs vary with activity level, weather, and individual health. You don't need to force yourself to drink a fixed amount every day; drinking regularly and paying attention to thirst are good starting points.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

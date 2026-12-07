@@ -1,0 +1,271 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-scenario-response-01",
+  "prompt": "How can someone adjust their routine if mild muscle soreness makes their usual workout uncomfortable?",
+  "collected_at": "2026-11-05T02:47:53.979Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:45:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If mild muscle soreness makes a usual workout uncomfortable, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "reduce intensity, modify movements, and allow the muscles time to recover",
+            "type": "strong"
+          },
+          {
+            "text": " rather than pushing through discomfort.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are some practical ways to adjust the routine:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Try active recovery.",
+            "type": "strong"
+          },
+          {
+            "text": " Replace strenuous exercise with gentle activities such as walking, easy cycling, swimming, or light yoga. These promote circulation and may help reduce stiffness.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Lower workout intensity.",
+            "type": "strong"
+          },
+          {
+            "text": " Use lighter weights, perform fewer repetitions or sets, or shorten the workout. For example, reduce a 45-minute workout to 20–30 minutes at an easier pace.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Focus on different muscle groups.",
+            "type": "strong"
+          },
+          {
+            "text": " If the legs are sore, consider a light upper-body workout, provided those muscles feel comfortable.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Extend the warm-up.",
+            "type": "strong"
+          },
+          {
+            "text": " Spend 5–10 minutes performing gentle movements and dynamic stretches to gradually increase blood flow and assess how the muscles feel.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Prioritize recovery.",
+            "type": "strong"
+          },
+          {
+            "text": " Get adequate sleep, stay hydrated, eat balanced meals with sufficient protein, and allow sore muscles time to recover.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Listen to the body.",
+            "type": "strong"
+          },
+          {
+            "text": " Mild soreness that improves as you move may be manageable, but pain that worsens during exercise is a signal to stop or modify the activity.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "How to choose the right adjustment",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "How the muscles feel",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Recommended approach",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Mild stiffness that eases with movement",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Continue with a lighter workout",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Soreness that makes normal exercises uncomfortable",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Switch to active recovery or train unaffected muscles",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Soreness that limits normal movement",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Take a rest day and reassess",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Sharp pain, significant swelling, or weakness",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Stop the activity and seek medical advice",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " Mild muscle soreness, especially delayed-onset muscle soreness (DOMS), is common after unfamiliar or challenging exercise and typically improves within a few days. Maintaining gentle movement while temporarily reducing workout demands can support recovery without completely interrupting an exercise routine.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The goal is to ",
+            "type": "text"
+          },
+          {
+            "text": "stay active without making the soreness worse",
+            "type": "strong"
+          },
+          {
+            "text": ", allowing a gradual return to normal workouts as comfort and strength improve.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

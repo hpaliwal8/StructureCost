@@ -1,0 +1,83 @@
+{
+  "pair_id": "dev-02-headphones-mac",
+  "record_id": "technology-troubleshooting-01",
+  "title": "Bluetooth headphone output",
+  "task_question": "According to the answer, which Mac settings page should you open to select the headphone output?",
+  "answer_key": "System Settings → Sound.",
+  "scoring_rule": "Accept System Settings, Sound or an equivalent statement naming the Sound page within System Settings. Bluetooth settings alone is incorrect.",
+  "answer_block_pointer": "/blocks/13/items/0/blocks/0",
+  "answer_segment_pointer": "/blocks/13/items/0/blocks/0/segments/0",
+  "selection_reason": "Medium-length response with several genuine ordered lists and a table; no captured controls.",
+  "planned_heading_promotions": [
+    {
+      "path": "/blocks/6",
+      "level": 3
+    },
+    {
+      "path": "/blocks/8",
+      "level": 3
+    },
+    {
+      "path": "/blocks/10",
+      "level": 3
+    },
+    {
+      "path": "/blocks/12",
+      "level": 3
+    }
+  ],
+  "parent_heading": {
+    "path": "/blocks/4",
+    "level": 2,
+    "text": "2. Verify the audio output device"
+  },
+  "source_words": 445,
+  "source_element_counts": {
+    "heading": 7,
+    "list": 8,
+    "list_item": 30,
+    "paragraph": 13,
+    "table": 1,
+    "table_cell": 10,
+    "table_row": 5
+  },
+  "domain": "consumer_technology",
+  "prompt_task_type": "troubleshooting",
+  "original_prompt": "What should someone check when Bluetooth headphones connect but no sound plays?",
+  "target": {
+    "target_id": "dev-02-headphones-mac-target",
+    "exact_text": "Open System Settings → Sound.",
+    "occurrence": 1
+  },
+  "source_response_sha256": "b73fd5ee5b266b9d12d75d42782d72be0e064d93d423d78d9bcca826b55fe0f1",
+  "source_semantic_dom_sha256": "1fc4b40acca19f5a293ca89c2fc9d0c1f01b50078b30eb20d68d2f4c472427fe",
+  "status": "awaiting_manual_edit",
+  "content_equivalence_review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "original_file": "dev-02-headphones-mac/original.semantic.json",
+  "manual_file": "dev-02-headphones-mac/restructured.manual.json",
+  "target_section_label": "On Mac:",
+  "section_labels": [
+    {
+      "path": "/blocks/6",
+      "text": "On Windows:"
+    },
+    {
+      "path": "/blocks/8",
+      "text": "On iPhone or iPad:"
+    },
+    {
+      "path": "/blocks/10",
+      "text": "On Android:"
+    },
+    {
+      "path": "/blocks/12",
+      "text": "On Mac:"
+    }
+  ],
+  "manipulation_rationale": "Promote every peer label in the selected existing h2 section, including labels unrelated to the task; preserve all other blocks. This changes one structural feature without identifying the answer section as the only new heading."
+}

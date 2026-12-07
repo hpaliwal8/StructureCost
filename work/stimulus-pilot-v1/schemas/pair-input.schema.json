@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/pair-input.schema.json",
+  "title": "Structure Costs paired stimulus input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pair_id", "target", "original", "restructured"],
+  "properties": {
+    "pair_id": {"type": "string", "minLength": 1},
+    "prompt": {"type": ["string", "null"]},
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["exact_text"],
+      "properties": {
+        "target_id": {"type": ["string", "null"]},
+        "exact_text": {"type": "string", "minLength": 1},
+        "occurrence": {"type": "integer", "minimum": 1, "default": 1}
+      }
+    },
+    "original": {"$ref": "#/$defs/variant"},
+    "restructured": {"$ref": "#/$defs/variant"},
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "allowed_heading_promotions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["path", "level"],
+            "properties": {
+              "path": {"type": "string", "pattern": "^/"},
+              "level": {"type": "integer", "minimum": 1, "maximum": 6}
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [{
+    "if": {"properties": {"original": {"required": ["response_semantic_dom"]}}},
+    "then": {"properties": {"restructured": {"required": ["response_semantic_dom"]}}},
+    "else": {"properties": {"restructured": {"not": {"required": ["response_semantic_dom"]}}}}
+  }],
+  "$defs": {
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["response_markdown"],
+      "properties": {
+        "response_markdown": {"type": "string"},
+        "response_semantic_dom": {"$ref": "session-capture.schema.json#/$defs/semanticDom"},
+        "metadata": {"type": "object"}
+      }
+    }
+  }
+}

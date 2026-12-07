@@ -1,0 +1,394 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-preparation-01",
+  "prompt": "How should someone prepare an old phone before giving it to a family member?",
+  "collected_at": "2026-11-05T03:04:35.048Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:04:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before giving an old phone to a family member, you should ",
+            "type": "text"
+          },
+          {
+            "text": "back up your data, remove your personal accounts, and factory reset the phone",
+            "type": "strong"
+          },
+          {
+            "text": ". This protects your privacy and allows the new owner to set it up as their own.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's a step-by-step checklist.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": " Preparing an old phone",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "1. Back up important data. Save photos, contacts, messages, documents, and other files to iCloud, Google, a computer, or your new phone.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "1. Back up important data.",
+            "type": "strong"
+          },
+          {
+            "text": " Save photos, contacts, messages, documents, and other files to iCloud, Google, a computer, or your new phone.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "2. Transfer anything you still need. Check that your contacts, photos, authenticator apps, passwords, and important conversations are accessible on your new device.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Transfer anything you still need.",
+            "type": "strong"
+          },
+          {
+            "text": " Check that your contacts, photos, authenticator apps, passwords, and important conversations are accessible on your new device.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "3. Remove SIM cards and handle eSIMs. Take out your physical SIM and transfer or delete your eSIM as appropriate. Make sure your phone number works on your new device.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Remove SIM cards and handle eSIMs.",
+            "type": "strong"
+          },
+          {
+            "text": " Take out your physical SIM and transfer or delete your eSIM as appropriate. Make sure your phone number works on your new device.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "4. Unpair connected devices. Disconnect smartwatches and other accessories, especially an Apple Watch.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "4. Unpair connected devices.",
+            "type": "strong"
+          },
+          {
+            "text": " Disconnect smartwatches and other accessories, especially an Apple Watch.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "5. Sign out of personal accounts. Remove your Apple Account or Google Account and disable device-finding or activation protections as part of the official transfer process.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "5. Sign out of personal accounts.",
+            "type": "strong"
+          },
+          {
+            "text": " Remove your Apple Account or Google Account and disable device-finding or activation protections as part of the official transfer process.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "6. Perform a factory reset. Erase all personal content and settings using the phone's built-in reset feature.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "6. Perform a factory reset.",
+            "type": "strong"
+          },
+          {
+            "text": " Erase all personal content and settings using the phone's built-in reset feature.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "7. Check that the phone is ready. It should display the initial welcome/setup screen without asking for your old account credentials.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "7. Check that the phone is ready.",
+            "type": "strong"
+          },
+          {
+            "text": " It should display the initial welcome/setup screen without asking for your old account credentials.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "8. Clean and inspect the phone. Wipe it with a soft cloth, check the battery and charging port, and include a compatible charger if available.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "8. Clean and inspect the phone.",
+            "type": "strong"
+          },
+          {
+            "text": " Wipe it with a soft cloth, check the battery and charging port, and include a compatible charger if available.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Where to factory reset the phone",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open iPhone 12 Starlight | eBay",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "iPhone",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Settings → General → Transfer or Reset iPhone → Erase All Content and Settings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Follow Apple's prompts to remove Activation Lock and erase any eSIM being transferred away. Apple Support (IE)+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open All Samsung Galaxy Unlocked Phones in Unlocked Samsung Phones - Walmart.com",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Android",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Settings → System → Reset options → Erase all data (factory reset).",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Menu names vary by manufacturer. Remove Google and manufacturer accounts before resetting to prevent account-lock problems. Asurion",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Important:",
+            "type": "strong"
+          },
+          {
+            "text": " Don't manually delete individual photos or contacts while they're still syncing with iCloud or Google. You could accidentally delete them from your other devices. Use the phone's factory-reset feature instead.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, check that the phone is carrier-compatible or unlocked, and let your family member sign in using ",
+            "type": "text"
+          },
+          {
+            "text": "their own account",
+            "type": "strong"
+          },
+          {
+            "text": ", not yours.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The most important rule is simple: ",
+            "type": "text"
+          },
+          {
+            "text": "Back up first, sign out second, factory reset last.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

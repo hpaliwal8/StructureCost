@@ -1,0 +1,864 @@
+{
+  "amendment_version": "corpus-amendment-v1",
+  "amendment_id": "main-v1-amendment-1",
+  "created_at": "2026-12-06T05:10:38.045050Z",
+  "base_corpus_version": "corpus-main-v1",
+  "new_corpus_version": "corpus-main-v1-amendment-1",
+  "status": "built_human_review_complete",
+  "rationale": "Include one user-directed supplemental response for each of the two prompts excluded from the frozen main-v1 attempt window, without changing main-v1.",
+  "protocol_change": {
+    "scope": [
+      "home-procedure-01",
+      "home-comparison-01"
+    ],
+    "change": "Allow exactly one post-completion supplemental attempt for each scoped prompt under the unchanged visible collection condition.",
+    "original_failure_history_retained": true,
+    "base_corpus_mutated": false
+  },
+  "records_total": 90,
+  "source_capture_counts": {
+    "main-v1": 88,
+    "main-v1-supplemental-2026-11-04": 2
+  },
+  "human_review_status_counts": {
+    "approved": 90
+  },
+  "inputs": {
+    "prompt_bank": {
+      "path": "data/prompt-bank-main-v1.jsonl",
+      "sha256": "b580c702b3292e19c38193ed8e91c32e51367eb954b53e3cf0caa297cf59b8cc"
+    },
+    "collection_settings": {
+      "path": "data/session-collection-settings-main-v1.json",
+      "sha256": "8f77892042fd532d30f0a6ae1751c36c30194f74346aa1184edb30f95602e9ea"
+    },
+    "base_corpus": {
+      "path": "data/raw/corpus-main-v1.jsonl",
+      "sha256": "917ae67f9699cec9cc09bea95451004e2e2971a99687b60b764691625dac1a2c"
+    },
+    "base_deviation_log": {
+      "path": "data/raw/collection-deviations-main-v1.jsonl",
+      "sha256": "e7e5b812782fde27293520f572e827dfcb4abcdbc9fd6001f2d28975e6b43838"
+    },
+    "supplemental_attempt_record": {
+      "path": "data/main-v1-supplemental-retry-2026-11-04.md",
+      "sha256": "336d08bc69cff204f3eabad553c12585a44b4227c64d1fff35dc0795728c282c"
+    }
+  },
+  "output": {
+    "path": "data/raw/corpus-main-v1-amendment-1.jsonl",
+    "sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236"
+  },
+  "captures": [
+    {
+      "prompt_id": "home-procedure-01",
+      "source_capture_batch": "main-v1-supplemental-2026-11-04",
+      "path": "data/raw/session-captures/main-v1-supplemental-2026-11-04/home-procedure-01.json",
+      "file_sha256": "7db83b438d9ffa7bdde7e40eb3f37f8fd3e034e0b69b0d0297b67035385cfaac",
+      "response_semantic_dom_sha256": "c512070cc455be4e996a51fee6bdcef5a7fe0a0302fc8591fddf14377ec13ff5",
+      "collected_at": "2026-11-05T03:35:25.245Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-comparison-01",
+      "source_capture_batch": "main-v1-supplemental-2026-11-04",
+      "path": "data/raw/session-captures/main-v1-supplemental-2026-11-04/home-comparison-01.json",
+      "file_sha256": "2340cbe8dfa3c86d9b755b6cefdec4bc8eb1b017bc602d5df3de06bb19c5ff4e",
+      "response_semantic_dom_sha256": "c65c924a2e05f5b1e1daaa7960d537ace3f69959ab28144206e996b2545ea769",
+      "collected_at": "2026-11-05T03:36:16.628Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-planning-01.json",
+      "file_sha256": "99481610daabb822bd65f13d8f234d903eb4219cac96492a15f767949ac13078",
+      "response_semantic_dom_sha256": "9753751fe0b5795ce3e21987e6db2e56195d223deea328c801681b632f2bdd4b",
+      "collected_at": "2026-11-04T20:32:13-05:00",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-troubleshooting-01.json",
+      "file_sha256": "42b7775f89d3b6805b656d563890f028876d242e1a1feaa265b9cbdf2d33a6f8",
+      "response_semantic_dom_sha256": "4b51180d4a7a525ddedccab7d419bb5ca376062f13160cc549d8f06a4a4ef24d",
+      "collected_at": "2026-11-04T20:36:01-05:00",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-constrained-decision-01.json",
+      "file_sha256": "46e17af28139cf80e298b861d4d421becf52bb9be609184c55847a634a55a31d",
+      "response_semantic_dom_sha256": "c85df8412d211ad463dd8bf3541069ecbf0ee90c00db6c3bbe2b05df465ca150",
+      "collected_at": "2026-11-04T20:44:03-05:00",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-preparation-01.json",
+      "file_sha256": "788603e0c0f76da7dc6c2a59e73df77f8e7efefe65919a514a392c6212e99675",
+      "response_semantic_dom_sha256": "69dc09d78c527a32ac2cff4d0c932191251fbab71472cdaae25f28cf840e143a",
+      "collected_at": "2026-11-05T01:57:49.452Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-improvement-01.json",
+      "file_sha256": "0bd76a33f79e0910836c071d2206779522915237ad1fcbf7dd9243800a07c075",
+      "response_semantic_dom_sha256": "1cd7cb923a39fd57b49f020fc06f3a870b57777e686f03af6f21d7b967bef0a4",
+      "collected_at": "2026-11-05T02:22:24.392Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-rules-interpretation-01.json",
+      "file_sha256": "050ee0569c77e08507347449f113b254a4b8d4f297d817362d896da407305bb9",
+      "response_semantic_dom_sha256": "45bab060e01d1fab2453f50db04410c08197feb5fa5f72ce70f31061906db98e",
+      "collected_at": "2026-11-05T02:22:50.089Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "home-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/home-scenario-response-01.json",
+      "file_sha256": "5605a48dc3825ad250e33182fe886cec0c1a1edf1ef75c719b2172601dea7b2e",
+      "response_semantic_dom_sha256": "0a52ee05bdae8872bc81ac6e1b0f8c641d043fe5f9ac7c63568ca18c25b6e8f0",
+      "collected_at": "2026-11-05T02:23:15.986Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-explanation-01.json",
+      "file_sha256": "e1a4f376a49b9524fc7482e44235a17e3a2d6705872f83c24b08c110e3a74821",
+      "response_semantic_dom_sha256": "3ec695d621e583e7f48162b0f8b2ac377fc4e73216e04327f07c09f1c3458cf1",
+      "collected_at": "2026-11-05T02:24:06.866Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-comparison-01.json",
+      "file_sha256": "3238008a3e1ba77130a6d49f9e161b81ff6fa571fa76f690a97eb503b9667686",
+      "response_semantic_dom_sha256": "8216924ff124756c964bde854d7e303d2dbaa7fcf0bb34fa2cf57da2ae9bfbdd",
+      "collected_at": "2026-11-05T02:24:42.165Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-planning-01.json",
+      "file_sha256": "758b364a129dfc1559064c3bcce3a6e6122955075155935afb3778bf8e8f7ed5",
+      "response_semantic_dom_sha256": "e4be4eaf1db7e4499a2f70622e1b5eda4c0cb5e522c3289b638357b3edc706f6",
+      "collected_at": "2026-11-05T02:25:41.107Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-troubleshooting-01.json",
+      "file_sha256": "84bb6f0f6c14181ccf7771644f23c88f168c6b1a3bf0ab767b4e826cf2ecb3ee",
+      "response_semantic_dom_sha256": "2ead29178f530368b99d99953b09df8b13324b8ae3a71d90e4fa03176c420460",
+      "collected_at": "2026-11-05T02:26:10.370Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-constrained-decision-01.json",
+      "file_sha256": "ebfd6911f2d1ee4cb6a57b45ff94151a0e395628f108aee47a6fb20979c44bc8",
+      "response_semantic_dom_sha256": "674332fafabe33eb5bc9b85f8f1d981aa46bfa15b97e6a69069ece138aa3cbec",
+      "collected_at": "2026-11-05T02:26:38.425Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-preparation-01.json",
+      "file_sha256": "9fb8b927528cf239059c1c8f8ed6c5cf90d01277f90a8c8b74dfefcbcbdcbd39",
+      "response_semantic_dom_sha256": "733aa3d19639b418315a78e84c3bf1b80a07f95807d7c32726127c09e873f3c2",
+      "collected_at": "2026-11-05T02:27:18.488Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-improvement-01.json",
+      "file_sha256": "66f8800b62f378ff66269c73d1e067f7bb5ecbf297e038bae769e08b23c905c0",
+      "response_semantic_dom_sha256": "ee572ebecc3348eb2dd9b1af9c202b86f26104bcce4078f0eee7b92f19291d56",
+      "collected_at": "2026-11-05T02:27:57.451Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-rules-interpretation-01.json",
+      "file_sha256": "97c84dd1e9ffe5ca57cda9f5adaf9c18ef93414c0e8d80b2cbbad6a8ea547f9e",
+      "response_semantic_dom_sha256": "8aa3079db0c82d55eaae5c61d6c0d29916984f82db8046843fb09924b41222f8",
+      "collected_at": "2026-11-05T02:28:31.222Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "cooking-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/cooking-scenario-response-01.json",
+      "file_sha256": "f144db97ab93e94037e33980df2c4ac1687bf77bde48c39623728f13ed3c9b59",
+      "response_semantic_dom_sha256": "6923f105ac0564b750d874d326de91c1cad6012b0f5e5c77b61cde11c41d9b3e",
+      "collected_at": "2026-11-05T02:28:50.157Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-explanation-01.json",
+      "file_sha256": "9784503ea23fa2bb316fc9a85494463ee3f7c928ec511a42ca294ef89ce40f25",
+      "response_semantic_dom_sha256": "de9cb148050e695fc52e1c7724019f188a9032aa54a81dc13c45d83df40e49c4",
+      "collected_at": "2026-11-05T02:29:31.955Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-procedure-01.json",
+      "file_sha256": "210e672e6f9bc64115ba1b19c7daa42b5bd27e7ad72650c82b9ed49e6978ad3a",
+      "response_semantic_dom_sha256": "c66434623133e1e7f270c01eb657146e7a73a911861dbdcca91f03f407656832",
+      "collected_at": "2026-11-05T02:30:04.624Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-planning-01.json",
+      "file_sha256": "9fda998602064f7343ea1c21309674cf980a92ef262ea5ad89186ea9bee428ba",
+      "response_semantic_dom_sha256": "0649262e6f133c22b6a8602e181d3c6e056a7c6701f0e9fc6ef320e9b51c42e9",
+      "collected_at": "2026-11-05T02:30:49.358Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-troubleshooting-01.json",
+      "file_sha256": "e0d88c153ed94b9ce97d7baba37b7e27ccb35110fdc4191b565e03ed4ec79e05",
+      "response_semantic_dom_sha256": "111410e9b68ca118c0594f5e86bea5f889409db90bc4052402615c9ddf3abf37",
+      "collected_at": "2026-11-05T02:31:10.594Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-constrained-decision-01.json",
+      "file_sha256": "6f90378543a486e365eb49c3318fac34705b7332a30697e1740367b1e3684fc3",
+      "response_semantic_dom_sha256": "2244fa0baeabd2f0ad2061a6b904ccd18298d760596e5fbc4a13e9f299bdc310",
+      "collected_at": "2026-11-05T02:31:55.707Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-preparation-01.json",
+      "file_sha256": "d8a2bfd6497d91cb69f4ead0e3dae99607bace01f5a62fa16584e7f210f8941d",
+      "response_semantic_dom_sha256": "4f062da8d6d0ffca6156e39fb992558252fbbc4d11bfadad1c0c2144f9eed29f",
+      "collected_at": "2026-11-05T02:33:22.040Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-improvement-01.json",
+      "file_sha256": "4cb63a4839135a20a963243e9e1adc86b0f76c61afc51e9af1d9215ab08ec262",
+      "response_semantic_dom_sha256": "431768bf87e5743aaf021a5d3a30db10f05c33cdc6764159850d2249eccc6c1b",
+      "collected_at": "2026-11-05T02:34:01.662Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-rules-interpretation-01.json",
+      "file_sha256": "58008f0763b7c18d4a01cde273cab9d0c06d5c3b2ff03ecdb0918d99732d1974",
+      "response_semantic_dom_sha256": "970dcdc44c9abd4fed58d32cffd2f2b6068d305f33d6cc16d45cc988d10cd6fa",
+      "collected_at": "2026-11-05T02:34:39.482Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "travel-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/travel-scenario-response-01.json",
+      "file_sha256": "3a0af89b96c38b16f099576a3cc5cbde18541ac044a1fcc91b098e4e001b1659",
+      "response_semantic_dom_sha256": "6eacc629b549946c540c04c0279e8fd1195b194253131894748710f3435563cb",
+      "collected_at": "2026-11-05T02:35:04.209Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-explanation-01.json",
+      "file_sha256": "4293cfb29f3724c516f1e1226e675341ca841d3e3e48638a1f696bb534dc99a2",
+      "response_semantic_dom_sha256": "ead09c1f0b11e03b369d7fcd10d85b0f8359cebd999bd114cef1806646e701a9",
+      "collected_at": "2026-11-05T02:35:43.569Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-procedure-01.json",
+      "file_sha256": "b7971cdc7200688a7724e49b2beac8a1b3f8cdcf19e930d9dc2c315b413810f3",
+      "response_semantic_dom_sha256": "db647d35875a6bf01b26fd78fa58b7a6db0e10113ba937c5f70bb4e82f14127d",
+      "collected_at": "2026-11-05T02:36:19.534Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-comparison-01.json",
+      "file_sha256": "0bd2568b05576dac3d1d64b3bbcc9abfc22889dc7816278b0a4b78624d546f98",
+      "response_semantic_dom_sha256": "f055f857bde77d063303a45750ffc906688665433204a77eaab7e262c3972a1c",
+      "collected_at": "2026-11-05T02:36:55.198Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-troubleshooting-01.json",
+      "file_sha256": "02ae0f04b3e5d1284671928a3fdccc7b48a6381078530173f3a219f9b6cf0f0a",
+      "response_semantic_dom_sha256": "7a03a3df6efa3a3eec8109c521f7c96bb9000ddede142c1b82f0c894d7954c85",
+      "collected_at": "2026-11-05T02:37:23.305Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-constrained-decision-01.json",
+      "file_sha256": "868ff510cdf36b44bf9f822e8fcd543ad53172282728ae89312f7f7ded16b7a0",
+      "response_semantic_dom_sha256": "cd1cd727c194223c126552a004cb0c887a1b33d088eee8983af755deefb760b3",
+      "collected_at": "2026-11-05T02:37:58.855Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-preparation-01.json",
+      "file_sha256": "4de5dc87bf2e014aa0d442099bf97c5df60e8d6c3aec0bb4f7786343c6c7bd87",
+      "response_semantic_dom_sha256": "b4c9c751b3ad37acf325046040295ba74e518d546f903d8b66d14950ba243a1a",
+      "collected_at": "2026-11-05T02:39:00.663Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-improvement-01.json",
+      "file_sha256": "7a208e4141157188ca3c265508d8c95f19442733c222c28a8089e0715fde4aa6",
+      "response_semantic_dom_sha256": "907b48a421fcf5547eec5e2cb4c03895e9f9616b0ad69f67b49100fe19817b2c",
+      "collected_at": "2026-11-05T02:39:46.830Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-rules-interpretation-01.json",
+      "file_sha256": "9fa6820a3ac2f78662379f87753d6f4b66ce36a3413aab734edc05021f645e2c",
+      "response_semantic_dom_sha256": "0c2ac92a6f136771c340a6124ea469e7e425709d6c3be22d1bef9ab44d5ab815",
+      "collected_at": "2026-11-05T02:40:19.744Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "finance-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/finance-scenario-response-01.json",
+      "file_sha256": "45ca5fb1f71ff9509e66cae8abceb7acc9e8b1a75b60dac6cd55b93c05223f27",
+      "response_semantic_dom_sha256": "910e2784150e02c424454628b26102c1eec5989979744b6db03c38304db82bd9",
+      "collected_at": "2026-11-05T02:41:20.492Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-explanation-01.json",
+      "file_sha256": "846fec353c80ffdeae1d438b3b69800beb1028ba6a08c16e262f266e27917233",
+      "response_semantic_dom_sha256": "163543452646bba16a0ce7dd615c4284be008a9cdda1690ecc7dc538bebdb92d",
+      "collected_at": "2026-11-05T02:42:39.736Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-procedure-01.json",
+      "file_sha256": "0bfa14b7e6a9034289604bcaa9eedace477436d44983053dc3b2659bd77413e9",
+      "response_semantic_dom_sha256": "8b27cf1501b5a4d7ff73eccf0d6cb4b9c973341e1db6c532e87b76c2c276b81d",
+      "collected_at": "2026-11-05T02:43:23.473Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-comparison-01.json",
+      "file_sha256": "97aa9a1ebb912ebe5265c4e47e6713291e8fb13b97233762219291b1bb4c2cf9",
+      "response_semantic_dom_sha256": "5184f4d5d381a33328462245d7e90be3b11ab910400954dfcb85c528eddd68cd",
+      "collected_at": "2026-11-05T02:44:23.582Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-planning-01.json",
+      "file_sha256": "c526184b89a376d9f883acbb9114449c7f9ca26e8cc39678b2f544bf76fca299",
+      "response_semantic_dom_sha256": "c08f1ef80fd709027ce57ff1dddbcc8cba642b9cedd8331efe44702b22c92328",
+      "collected_at": "2026-11-05T02:45:12.139Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-constrained-decision-01.json",
+      "file_sha256": "85adb969ccd8cac04bdb868462708d29ee52774ad27c0da68b682565e29620d7",
+      "response_semantic_dom_sha256": "25b5e89025e5613697239956646bac76bea75c8e3209474cf43ba5b4a9c6ea79",
+      "collected_at": "2026-11-05T02:45:52.909Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-preparation-01.json",
+      "file_sha256": "788c9c1a03af7ffe80befe7e1c4809e30abc94337f442f75f89fe12f53599e8f",
+      "response_semantic_dom_sha256": "ccee5cb25a373fc72f1af328f8f100ebd3b5ecc57db47bdd4a1c8db1c9195a41",
+      "collected_at": "2026-11-05T02:46:32.854Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-improvement-01.json",
+      "file_sha256": "c043290291d9d16a21bdd7fe7b63cc88926cd2ea75b6b63d2248949f8c3441fc",
+      "response_semantic_dom_sha256": "3809372273668c8f903f7d0ce6e56e793932c112ac0c8a583cd73dcd53de1053",
+      "collected_at": "2026-11-05T02:47:03.788Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-rules-interpretation-01.json",
+      "file_sha256": "bb8ccf7f42d4043f67ea76316f7daa06d88e92a6e00c3101d34c507d6cf8cb19",
+      "response_semantic_dom_sha256": "214b98ca4a83659eefc5b11bb638dcb53235af483a1f2d3fef2deb8c1a36248d",
+      "collected_at": "2026-11-05T02:47:25.557Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "health-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/health-scenario-response-01.json",
+      "file_sha256": "b3829f33a9860cbb31e437e820394a021e840bb1363e0034fa7b3ba45f8f8aab",
+      "response_semantic_dom_sha256": "052853aa30ddf58e1c460b2eba9362213395538e05ad6d8d4f46e781dfab1a42",
+      "collected_at": "2026-11-05T02:47:53.979Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-explanation-01.json",
+      "file_sha256": "ba653ef9e1f4c953e3dd8d10ee1828c2b87d954de76efaf604f1a3c83b972fc8",
+      "response_semantic_dom_sha256": "7d82525617b548fba846381e1107a303281defecc03e9556a506f643c2d0c8d7",
+      "collected_at": "2026-11-05T02:48:33.658Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-procedure-01.json",
+      "file_sha256": "d9cab19a20fae139013246eff63aa966899f4c7d983c15b684d266428476e707",
+      "response_semantic_dom_sha256": "c57263e73434b8b9d919b383770bfa8acdc7e84e7a1f34251bc759ad75368678",
+      "collected_at": "2026-11-05T02:49:54.714Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-comparison-01.json",
+      "file_sha256": "bde9dadc667c840ad1066884de6d97528346554cf3c882ba0a407c2d0942bb71",
+      "response_semantic_dom_sha256": "6c2569e6ce6e20a54b08b713348433002485a65599562bd942674f07307db61d",
+      "collected_at": "2026-11-05T02:50:45.371Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-planning-01.json",
+      "file_sha256": "0dd5d6799af821b5f6c3351988955de6f1c14818735c0a922debf88045ca0add",
+      "response_semantic_dom_sha256": "8ad3699a76a6b13e351784ad9f0532fc31d1df5424333f12855b8e8e79b0f480",
+      "collected_at": "2026-11-05T02:51:21.529Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-troubleshooting-01.json",
+      "file_sha256": "2f89272041b77269b2b013ac120d237dfd954461c10b50671924339c4f59901c",
+      "response_semantic_dom_sha256": "2cd83c978d4dd7814ce7a998c36a22400672a72844f8b0d40e6d06b7e9850291",
+      "collected_at": "2026-11-05T02:51:55.852Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-preparation-01.json",
+      "file_sha256": "e834912c5e8ba9637063ea2e547ba9aef5c3794ee3734cada7b5744c014778b8",
+      "response_semantic_dom_sha256": "0f8082d7da601ca46cbb967f9ef142d91941b3f9530e7977d74efabb4fd26f84",
+      "collected_at": "2026-11-05T02:52:18.751Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-improvement-01.json",
+      "file_sha256": "43c1137a2d1bbd569c1ad9b34a7ec08c58733fe235c25bfe3d85d3e4a72c0b78",
+      "response_semantic_dom_sha256": "2259cc81bea7998d8a738d3299b6c820ff34705a2a0575698fe3aaf4023ded27",
+      "collected_at": "2026-11-05T02:52:48.376Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-rules-interpretation-01.json",
+      "file_sha256": "3068f63d733df8df37b0a2634f7b765b4ec1c6a2af2c06504b54851cdfe610e6",
+      "response_semantic_dom_sha256": "2764e2090edaddec0092cf701634e2e5eda8b289f85b612d4c61e7db883986ea",
+      "collected_at": "2026-11-05T02:53:18.382Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "education-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/education-scenario-response-01.json",
+      "file_sha256": "547153fd8b620abe883137f74061e45eb88fd5bb8c727ecd2268c86d1fc0acf0",
+      "response_semantic_dom_sha256": "f4fde17cc02d9bdff09f807bcf7badd4d746f46ac15f029710ad3861bddcd289",
+      "collected_at": "2026-11-05T02:53:44.074Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-explanation-01.json",
+      "file_sha256": "c7e8d7c9fe1faff2355a8a501f50f338424e3cbbe77ae9049235065c508f8a6b",
+      "response_semantic_dom_sha256": "dba8c1ce7b3749c4836546961995d1c8572c07f9b4c534111b144db066d9d640",
+      "collected_at": "2026-11-05T02:54:22.672Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-procedure-01.json",
+      "file_sha256": "0bd958ab36f004f17eac4951b70b959ae46fd10ba9c0d2e6c3ffb04cf51ebf66",
+      "response_semantic_dom_sha256": "b3d727d677d973e7299858194fbb2c0ad8316f2c4791f82102d57d58b1a0ea20",
+      "collected_at": "2026-11-05T02:54:55.010Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-comparison-01.json",
+      "file_sha256": "5a106038f974587784f36fae83c7ee34cdefe314e4dc64516e6878d1cd4fc84c",
+      "response_semantic_dom_sha256": "e5d82830d15d20c0522f572aa7f87345e9df32b49ceab781db52d2f54f42ab8b",
+      "collected_at": "2026-11-05T02:55:30.185Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-planning-01.json",
+      "file_sha256": "d8bb079ece4ad1372826ff2bfcba6aaffa7ae6c2f267a374c1053be6b4fe511f",
+      "response_semantic_dom_sha256": "e58f0d5393e7e2a4265a85b7d032de9b1836f72a27ab2d9aa95d0ca8ebeecedd",
+      "collected_at": "2026-11-05T02:56:15.709Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-troubleshooting-01.json",
+      "file_sha256": "d70277c8b088978e37f7960380bf50a3e223752c013684497dfe4f475aea08d2",
+      "response_semantic_dom_sha256": "0ec1097f1c9c89c4dc8909370564540a64dc825a81350769fd7683a9b93d16fd",
+      "collected_at": "2026-11-05T02:56:54.679Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-constrained-decision-01.json",
+      "file_sha256": "627ad944dc83fc61fa9518362f40ed6d57dc7d400521f99cbab8910886413d09",
+      "response_semantic_dom_sha256": "1fab3ad03191545b56169f8891982784884a380dad5b4b6e921a3f978533419f",
+      "collected_at": "2026-11-05T02:57:24.864Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-improvement-01.json",
+      "file_sha256": "5f6b1337714df09ccf92c07c884e272827c5c8530df4e329d12cf7f7348f8929",
+      "response_semantic_dom_sha256": "88528c163ddb78779f59b6daace73d8423f211c5803d15b84887abc5b0ac9e3c",
+      "collected_at": "2026-11-05T02:58:07.564Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-rules-interpretation-01.json",
+      "file_sha256": "8dd4836c810843942126f04be9bf1322816c3d22df3059cdb2ee07f3da51c616",
+      "response_semantic_dom_sha256": "75da487d0223329a286b4acde8df1a8b21e7fa28b4bc531f925d189604febb5e",
+      "collected_at": "2026-11-05T02:58:29.984Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "work-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/work-scenario-response-01.json",
+      "file_sha256": "0b98ef73da15c99d758c11e82cd937d3472f76b3eeca96c583fc0940c9364031",
+      "response_semantic_dom_sha256": "2997d4f8c71a342998552776fc777d4ed0aaaa0a77d5b524e9c2c12e13576da1",
+      "collected_at": "2026-11-05T02:58:54.223Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-explanation-01.json",
+      "file_sha256": "30fced7efc6f14247f1400adebab74d3e1e89ca8a06667954bd107ae6cadd3cf",
+      "response_semantic_dom_sha256": "32ec1e62f4c73bce6da2e1adfd127bc237e8fdb32221478c4e181be348391c29",
+      "collected_at": "2026-11-05T02:59:59.657Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-procedure-01.json",
+      "file_sha256": "e6ba9ddaa774110baed6733d076ca2efe8e391c7b1835ef39775a2be7b5c1659",
+      "response_semantic_dom_sha256": "246fd0b4edb8ae6d674afae00fda9d26d85556a723917f9a3417e3f09698def3",
+      "collected_at": "2026-11-05T03:00:40.597Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-comparison-01.json",
+      "file_sha256": "407952eeb2d9c5cb5160421a8030e561d9da55e126a5adddd079d95446b572e9",
+      "response_semantic_dom_sha256": "8241b629c4cddf52a6931f80560b653012415558cedd0d0d9d47ceed66632d96",
+      "collected_at": "2026-11-05T03:01:50.866Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-planning-01.json",
+      "file_sha256": "f1429a9cf1edd71b18c4cea215f23f93111caac1b3ab65c54d487441a4a9d305",
+      "response_semantic_dom_sha256": "769e964f8108d847f731eb1a827d5dd694ab82f689952b916f2aaec633b30a2d",
+      "collected_at": "2026-11-05T03:02:41.608Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-troubleshooting-01.json",
+      "file_sha256": "c7cc1023d38cab62e42ae10cc6d1043a3b878a72e155fc62396462718d366c5e",
+      "response_semantic_dom_sha256": "1fc4b40acca19f5a293ca89c2fc9d0c1f01b50078b30eb20d68d2f4c472427fe",
+      "collected_at": "2026-11-05T03:03:25.033Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-constrained-decision-01.json",
+      "file_sha256": "b5aa55a6fb8af7a6417492e9e6f276b653c46c809df8b4a3b1058d0b6e42877e",
+      "response_semantic_dom_sha256": "db4a0cd11970752eb80ae786ef7ae189358793a09b632934f063728fffa00814",
+      "collected_at": "2026-11-05T03:03:55.921Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-preparation-01.json",
+      "file_sha256": "f0d9017765a7586c81b76d6bf9e57bc84ee46180e8832cc7b521b73d37b2ed38",
+      "response_semantic_dom_sha256": "b01f86d951b6c72850fcda67c15f009f90ecd15e6725171caa70783f5835b9ea",
+      "collected_at": "2026-11-05T03:04:35.048Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-rules-interpretation-01.json",
+      "file_sha256": "b9827624a857d16cbbbbfb1c3ec2139486f493b68b22c15dad7cc3bba8e0f0fc",
+      "response_semantic_dom_sha256": "66d8aa6d75a2bffcc122d08378420f7a38ab98f1b0038e11c4b409ff03177d81",
+      "collected_at": "2026-11-05T03:05:04.457Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "technology-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/technology-scenario-response-01.json",
+      "file_sha256": "d29b806d17ff76ef25c7c03ad5585c5033bb9d1fc76c0fb47d3a1db5337c83a4",
+      "response_semantic_dom_sha256": "1866ed8270a753e0023797a3cd03d3d6b815c0c8102ba3d8285c5c7ccd7ced1f",
+      "collected_at": "2026-11-05T03:05:29.679Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-explanation-01.json",
+      "file_sha256": "04f6d5ce1667343b88f7bfd5e2094473e7b7a2b10592f51bf650e46e25e4b89b",
+      "response_semantic_dom_sha256": "6b33a55abb49c55a59ff439fa58b27dda4e71cfd431a74351a4870df1643b18e",
+      "collected_at": "2026-11-05T03:06:14.487Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-procedure-01.json",
+      "file_sha256": "7eff55b17b27859b3a74071a923d822a8120a5236ee4ceec1a0e1a870d18adf3",
+      "response_semantic_dom_sha256": "8e7c4699d1ae91fcbe032fc3065dc012bd86ab956554dfe669ddcd9c44fd5921",
+      "collected_at": "2026-11-05T03:07:00.019Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-comparison-01.json",
+      "file_sha256": "e8463b0f6de023245816a50bdd8a8281503c1999ca5c0d5960d3989bda62b59e",
+      "response_semantic_dom_sha256": "89294200f7cef40f526c8e92ee7a2894a8e6e8395362ad2b9de31a4dfb8147e6",
+      "collected_at": "2026-11-05T03:08:15.041Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-planning-01.json",
+      "file_sha256": "40120e7e3995992953019dd98d30cfb42b262a74ffa33890893efa0cea2967ea",
+      "response_semantic_dom_sha256": "3954d42087e6c1bf203b741f712948390ddb296502862cd083349a247e90e2c9",
+      "collected_at": "2026-11-05T03:09:11.583Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-troubleshooting-01.json",
+      "file_sha256": "9b7211cc351f18ebd53547ab4b23d0eb8285f2e57481e5020dbc2868bdb3d109",
+      "response_semantic_dom_sha256": "ed0fed58e088cb1022d985bd15283a431c61b5c201cf736d27b675a8da209c46",
+      "collected_at": "2026-11-05T03:09:37.447Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-constrained-decision-01.json",
+      "file_sha256": "fe2eb7d3e1b02ec9ebb6b80b1ab7050955f8793c8cc13255f6c9535e80b868da",
+      "response_semantic_dom_sha256": "43bf4f314a10c6cbe185a92de1f53c3023de5f0d147b44ac3e3a5a0dc4a571b1",
+      "collected_at": "2026-11-05T03:09:54.478Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-preparation-01.json",
+      "file_sha256": "c67d25dbc56610ed3e75f6db8c8e0abc1f20c3d291aea9839c6ff84a1c70a720",
+      "response_semantic_dom_sha256": "77ff66118db9f7effdf7a7cba975088e2b05d880e577bc04b58c3dcbf549927a",
+      "collected_at": "2026-11-05T03:10:35.851Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-improvement-01.json",
+      "file_sha256": "a9915e667e56c8265d1a381d0146c6e0a104e220540710d0d7f0418c37a28f1b",
+      "response_semantic_dom_sha256": "3ed6f878643cea4b3d7cd966b3c3d258baa7199c73be6cad8aca952cb7a20b01",
+      "collected_at": "2026-11-05T03:11:06.548Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "shopping-scenario-response-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/shopping-scenario-response-01.json",
+      "file_sha256": "53fc8d9ae1e8b04728285b7459f9e28db5bd29718e1619010cddf398d46196e5",
+      "response_semantic_dom_sha256": "c3f62e2f3e37b72f1d33dc49266f3fb2df758597cab9ca0f13a52844829f537e",
+      "collected_at": "2026-11-05T03:11:27.584Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-explanation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-explanation-01.json",
+      "file_sha256": "d7c4d231d556244b5f63fe552ed5d196bfa251e05974807ef2d5c93c800d6987",
+      "response_semantic_dom_sha256": "be423657f27ace8c3252d4a73bdff19f4c88ea94993cbb416602e78e34141fc3",
+      "collected_at": "2026-11-05T03:12:07.533Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-procedure-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-procedure-01.json",
+      "file_sha256": "54eb2a4639593e128c2acffde7352ac3609f5f3d567c359568c0c745c2cf55c0",
+      "response_semantic_dom_sha256": "1e878ac3e79679b91c2c982b8f7a71a9da20dbec22a90627776a80384c8d433e",
+      "collected_at": "2026-11-05T03:12:55.158Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-comparison-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-comparison-01.json",
+      "file_sha256": "99ff4d87e373c8a1674d9da06bd050f1752ce80cd98fb21c04188b3d9411481c",
+      "response_semantic_dom_sha256": "a1e96a37a6f5d60a957cb9df24fc74e498f8ae8ed95ba2fdc958984ad65cf119",
+      "collected_at": "2026-11-05T03:13:39.891Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-planning-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-planning-01.json",
+      "file_sha256": "5e8b614a974518ddd07a1ff2e9068845092bd77ff4f61c3f228a008e08afa458",
+      "response_semantic_dom_sha256": "4091566e2b9b9a15af41140a6fa7335b63a82c8115f38d6db8ac28fe3a77abed",
+      "collected_at": "2026-11-05T03:14:13.948Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-troubleshooting-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-troubleshooting-01.json",
+      "file_sha256": "0ea51da62b65ff314ce9a4d220d59a0bc01471e43e4748e8a447bb493535c55e",
+      "response_semantic_dom_sha256": "ac6d0c32fdc14e4bd93dbcbb2cf65921c99294e6a6a5129be3754f36264b5995",
+      "collected_at": "2026-11-05T03:14:59.962Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-constrained-decision-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-constrained-decision-01.json",
+      "file_sha256": "1752fd840a42c9ed896943479dd18cdfc94f17befb748ed816e5a3e6d4dbd920",
+      "response_semantic_dom_sha256": "c0572b65956b9d62cdab08f8322f65db38ded6b2179c73eff14a3dacb285d783",
+      "collected_at": "2026-11-05T03:15:34.480Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-preparation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-preparation-01.json",
+      "file_sha256": "a953782a83c9322c18799666f52421ffc3506226d8c77bf675ddb98550887bc6",
+      "response_semantic_dom_sha256": "c04679076a03ba6e7e2052b444bd4fc4ea876486cb48d2970aaa8d6daf906ea8",
+      "collected_at": "2026-11-05T03:16:16.963Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-improvement-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-improvement-01.json",
+      "file_sha256": "8a6340ed06c73922fd9d12454a0372d035beb5a4785c62feaf0c9342cb59c195",
+      "response_semantic_dom_sha256": "74264f6f3cc2d68dc43adc5efe0bd872aa104ee7b9e8d1b96bcf96dfb5d706a1",
+      "collected_at": "2026-11-05T03:17:06.913Z",
+      "human_review_status": "approved"
+    },
+    {
+      "prompt_id": "hobbies-rules-interpretation-01",
+      "source_capture_batch": "main-v1",
+      "path": "data/raw/session-captures/main-v1/hobbies-rules-interpretation-01.json",
+      "file_sha256": "9341bc194c6dae7adecb8c55f742c8527e62dd8db90a39d984b14455bd6ba532",
+      "response_semantic_dom_sha256": "eba131e43537ef78e4b4d958d223995c20b79ad7f2fc1c0f788287e2636db806",
+      "collected_at": "2026-11-05T03:17:28.516Z",
+      "human_review_status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "home-rules-interpretation-01",
+  "prompt": "What should someone check in apartment rules before hanging shelves or painting a room?",
+  "collected_at": "2026-11-05T02:22:50.089Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:03:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before hanging shelves or painting a room in an apartment, someone should review their ",
+            "type": "text"
+          },
+          {
+            "text": "lease agreement, building rules, and any renovation policies",
+            "type": "strong"
+          },
+          {
+            "text": " to make sure the changes are allowed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the most important things to check:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Rules for hanging shelves",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Drilling and holes:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does the landlord allow drilling into walls or installing screws and anchors?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Wall restrictions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are there rules against drilling into tile, concrete, brick, or certain walls?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Weight limits:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are there restrictions on how much weight wall-mounted shelves can hold?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Required permission:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does installing permanent shelving require written approval?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Wall repairs:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Must holes be patched and walls restored before moving out?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Rules for painting",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Painting permission:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does the landlord require approval before changing wall colors?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Approved colors:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are tenants limited to neutral shades or specific paint colors?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Paint requirements:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Must tenants use certain finishes or low-VOC paints?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Professional painters:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does the building require painting to be done by approved contractors?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Restoration:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Must walls be repainted to their original color before moving out?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Other important rules",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Security deposits:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Could unauthorized changes result in deductions from the deposit?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Noise restrictions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are drilling and renovation activities limited to certain hours?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Safety restrictions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are there rules about avoiding electrical wiring, plumbing, or fire-rated walls?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Written approval:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Is an email from the landlord sufficient, or is a formal authorization required?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. What to do before starting",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Read the lease sections labeled Alterations, Modifications, Maintenance, or Tenant Responsibilities.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Ask the landlord or property manager about anything unclear.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Get permission ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "in writing",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " before making changes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Take photos of the walls before starting.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep records of approvals and receipts.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " The biggest things to confirm are whether drilling and painting are permitted, whether written approval is required, and whether the apartment must be returned to its original condition when moving out. Checking these rules beforehand can help avoid repair charges, security deposit deductions, and lease violations.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

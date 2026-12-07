@@ -1,0 +1,946 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-improvement-01",
+  "prompt": "How can someone make home Wi-Fi more reliable without immediately buying a new router?",
+  "collected_at": "2026-10-24T16:41:46-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "version": "chatgpt-session-semantic-dom-v1",
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "You can often make home Wi-Fi ",
+            "type": "text"
+          },
+          {
+            "text": "significantly more reliable without buying a new router",
+            "type": "strong"
+          },
+          {
+            "text": ". The biggest improvements usually come from better router placement, reducing interference, adjusting settings, and identifying what's actually causing the connection problems.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the most effective fixes, starting with the easiest and cheapest.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Move your router to a better location",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "disabled": false,
+        "name": "Open Reduce Wi‑Fi Interference for Steam Deck: Placement First - PulseGeek",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Better placement",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Elevated, open, and centrally located.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Hiding a Wi-Fi router in a cabinet or placing it at one end of the house can weaken coverage, because walls, distance, and nearby electronics can reduce or interfere with the signal before it reaches your devices",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Poor placement",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Enclosed, obstructed, or tucked away.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Router placement can have a surprisingly large impact on signal strength.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Put it near the center of your home, if possible.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Position it on a shelf or table rather than on the floor.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep it away from thick walls, metal cabinets, microwaves, and large appliances.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid hiding it inside cabinets or behind TVs.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Even moving the router a few feet can improve reception in problem areas.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Restart your modem and router",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Routers sometimes develop temporary connection problems after running continuously.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Unplug the modem and router, wait about 30 seconds, reconnect the modem, and let it come online before reconnecting the router. If you have a combined modem/router, restart that single device.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A restart may clear temporary issues, but needing frequent restarts can indicate an underlying problem.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Choose the right Wi-Fi frequency",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most modern routers offer 2.4 GHz and 5 GHz networks, and some support 6 GHz.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Frequency",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Best for",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Trade-off",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "2.4 GHz",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Distant rooms, smart-home devices",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Longer range, slower and more interference",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "5 GHz",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Streaming, gaming, laptops",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Faster, but shorter range",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "6 GHz",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Nearby compatible devices",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Less congestion, but more limited coverage",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "If your router lets you select bands manually, try connecting distant devices to 2.4 GHz and nearby high-performance devices to 5 GHz. Automatic band selection can also work well, so compare results before changing it permanently.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Reduce interference and congestion",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Wi-Fi shares radio frequencies with neighboring networks and some household electronics.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You can improve reliability by:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Trying a less congested Wi-Fi channel through the router's settings.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Using channels 1, 6, or 11 on 2.4 GHz, preferably with a 20 MHz channel width.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keeping the router away from wireless interference sources.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Connecting stationary devices such as gaming consoles, desktop computers, and TVs through Ethernet when possible.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For 5 GHz, automatic channel selection is often a good starting point. If devices suffer frequent dropouts, try a stable non-DFS channel supported in your region.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Update your router's firmware",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Firmware updates may fix connection bugs, improve stability, and address security vulnerabilities.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Open your router's management app or web interface, locate the firmware or software update section, and install any available official update.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Enable automatic security updates if your router supports them.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Check whether Wi-Fi is actually the problem",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Sometimes the wireless connection is fine, but your internet provider's connection is unstable.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try this simple comparison:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Quick connection diagnostic",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Test internet performance close to the router and in the room where problems occur, ideally using the same device.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "type": "control",
+        "role": "radio",
+        "name": "Works well near the router, poorly farther away",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": true
+      },
+      {
+        "segments": [
+          {
+            "text": "Works well near the router, poorly farther away",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "type": "control",
+        "role": "radio",
+        "name": "Unreliable everywhere in the home",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Unreliable everywhere in the home",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "type": "control",
+        "role": "radio",
+        "name": "Only one device has problems",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Only one device has problems",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "type": "control",
+        "role": "radio",
+        "name": "Slows down mainly when many devices are active",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Slows down mainly when many devices are active",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Likely Wi-Fi coverage or interference issue",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Prioritize router placement, frequency selection, and reducing obstacles between the router and that room.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "7. Make a few more router adjustments",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "If the simpler fixes haven't worked, consider these:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Enable QoS or Smart Queue Management:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Can help keep video calls and gaming responsive during large downloads or uploads.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review connected devices:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Look for unknown connections or devices consuming excessive bandwidth.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check security settings:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Use WPA2-AES or WPA3 where supported, with a strong Wi-Fi password.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid unnecessarily wide channels:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " On 2.4 GHz, 20 MHz is usually more reliable in crowded environments.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check overheating:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Ensure the router has ventilation and isn't sitting on hot electronics.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Best order to try these fixes",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Wi-Fi improvement checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 7 complete",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Move the router into an open, elevated position",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Move the router into an open, elevated position",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Restart the modem and router",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Restart the modem and router",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Compare Wi-Fi performance near and far from the router",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Compare Wi-Fi performance near and far from the router",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Try 2.4 GHz versus 5 GHz",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Try 2.4 GHz versus 5 GHz",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Update the router's firmware",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Update the router's firmware",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Check interference and channel settings",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Check interference and channel settings",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Test with an Ethernet connection",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Test with an Ethernet connection",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Start with router placement, a restart, and a comparison of wired versus wireless performance. Those steps often reveal the real cause before you spend anything.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If your Wi-Fi is unreliable, the most useful question is: ",
+            "type": "text"
+          },
+          {
+            "text": "Does it disconnect completely, become slow, or only perform poorly in certain rooms?",
+            "type": "strong"
+          },
+          {
+            "text": " Each symptom points toward a different fix.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ]
+  }
+}

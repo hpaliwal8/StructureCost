@@ -1,0 +1,373 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-constrained-decision-01",
+  "prompt": "A laptop has very little free space. How should someone decide what to remove or move elsewhere?",
+  "collected_at": "2026-11-05T03:03:55.921Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:03:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a laptop has very little free space, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "identify what is taking up space, decide what is important, and remove or move files without risking valuable data.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Find out what is using the storage",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Start by checking the laptop’s storage settings to see which categories use the most space.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Windows:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Settings → System → Storage",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Mac:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " System Settings → General → Storage",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Look for large categories such as videos, photos, applications, downloads, and temporary files.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Decide what to do with each type of file",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Type of file",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Recommended action",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Temporary files and caches",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Delete if safe to do so",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Files in Downloads",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Delete unnecessary files",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Duplicate files",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Keep one copy and remove extras",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Applications rarely used",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Uninstall if no longer needed",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Old photos and videos",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Move to external storage or cloud storage",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Important documents",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Keep or back up securely",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "System and operating system files",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Leave alone unless using an approved cleanup tool",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Ask three questions before removing anything",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Do I still need this?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If not, delete it.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Will I need it occasionally?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If so, move it to external storage or the cloud.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Is it important or difficult to replace?",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If so, keep it and make a backup.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Prioritize the biggest space savings",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Deleting a few large videos or uninstalling an unused game may free more space than deleting hundreds of small documents. Sort files by size to find the biggest opportunities.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Check before and after cleaning",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Make sure important files have been backed up, confirm that moved files can be opened from their new location, and empty the Recycle Bin or Trash when it is safe.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The main rule:",
+            "type": "strong"
+          },
+          {
+            "text": " Delete files that are unnecessary, move files that are valuable but rarely used, and keep frequently used files and essential software on the laptop.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Aim to maintain roughly ",
+            "type": "text"
+          },
+          {
+            "text": "10–20% free storage space",
+            "type": "strong"
+          },
+          {
+            "text": ", where practical, to help the laptop operate smoothly and accommodate updates.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

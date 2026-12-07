@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/session-collection-deviation-v2.schema.json",
+  "title": "Structure Costs session collection deviation v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "deviation_version",
+    "corpus_version",
+    "prompt_id",
+    "prompt",
+    "attempt_number",
+    "trigger",
+    "occurred_at",
+    "surface",
+    "selected_model",
+    "reasoning_effort",
+    "generation_mode",
+    "chat_mode",
+    "personalization",
+    "stage",
+    "outcome",
+    "visible_message",
+    "retry_performed",
+    "replacement_used",
+    "disposition"
+  ],
+  "properties": {
+    "deviation_version": {"const": "session-collection-deviation-v2"},
+    "corpus_version": {"type": "string", "minLength": 1},
+    "prompt_id": {"type": "string", "minLength": 1},
+    "prompt": {"type": "string", "minLength": 1},
+    "attempt_number": {"type": "integer", "minimum": 1, "maximum": 2},
+    "trigger": {"enum": ["initial_collection", "protocol_retry"]},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "surface": {"const": "Chat"},
+    "selected_model": {"const": "GPT-6"},
+    "reasoning_effort": {"const": "Medium"},
+    "generation_mode": {"const": "standard"},
+    "chat_mode": {"const": "temporary_chat"},
+    "personalization": {"const": "unpersonalized"},
+    "stage": {"enum": ["response_generation", "response_capture"]},
+    "outcome": {
+      "enum": [
+        "response_failed_to_load",
+        "response_interrupted",
+        "response_connection_failure",
+        "response_blocked_by_interface",
+        "response_completed",
+        "capture_failed",
+        "capture_validation_failed"
+      ]
+    },
+    "visible_message": {"type": "string", "minLength": 1},
+    "retry_performed": {"type": "boolean"},
+    "replacement_used": {"const": false},
+    "disposition": {
+      "enum": ["retry_allowed", "captured", "excluded"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"trigger": {"const": "initial_collection"}},
+        "required": ["trigger"]
+      },
+      "then": {
+        "properties": {
+          "attempt_number": {"const": 1},
+          "retry_performed": {"const": false}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"trigger": {"const": "protocol_retry"}},
+        "required": ["trigger"]
+      },
+      "then": {
+        "properties": {
+          "attempt_number": {"const": 2},
+          "retry_performed": {"const": true}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"disposition": {"const": "retry_allowed"}},
+        "required": ["disposition"]
+      },
+      "then": {
+        "properties": {
+          "attempt_number": {"const": 1},
+          "stage": {"const": "response_generation"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"outcome": {"const": "response_completed"}},
+        "required": ["outcome"]
+      },
+      "then": {
+        "properties": {
+          "stage": {"const": "response_generation"},
+          "disposition": {"const": "captured"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"disposition": {"const": "captured"}},
+        "required": ["disposition"]
+      },
+      "then": {
+        "properties": {"outcome": {"const": "response_completed"}}
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "outcome": {
+            "enum": ["capture_failed", "capture_validation_failed"]
+          }
+        },
+        "required": ["outcome"]
+      },
+      "then": {
+        "properties": {
+          "stage": {"const": "response_capture"},
+          "disposition": {"const": "excluded"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stage": {"const": "response_capture"}
+        },
+        "required": ["stage"]
+      },
+      "then": {
+        "properties": {
+          "outcome": {
+            "enum": ["capture_failed", "capture_validation_failed"]
+          },
+          "disposition": {"const": "excluded"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "attempt_number": {"const": 1},
+          "outcome": {
+            "enum": [
+              "response_failed_to_load",
+              "response_interrupted",
+              "response_connection_failure",
+              "response_blocked_by_interface"
+            ]
+          }
+        },
+        "required": ["attempt_number", "outcome"]
+      },
+      "then": {
+        "properties": {
+          "stage": {"const": "response_generation"},
+          "disposition": {"const": "retry_allowed"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "attempt_number": {"const": 2},
+          "outcome": {
+            "enum": [
+              "response_failed_to_load",
+              "response_interrupted",
+              "response_connection_failure",
+              "response_blocked_by_interface"
+            ]
+          }
+        },
+        "required": ["attempt_number", "outcome"]
+      },
+      "then": {
+        "properties": {
+          "stage": {"const": "response_generation"},
+          "disposition": {"const": "excluded"}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "pair_id": "dev-03-bedroom-rug",
+  "record_id": "home-improvement-01",
+  "title": "Quieter rented bedroom",
+  "task_question": "What approximate price range does this answer give for adding a thick rug and rug pad?",
+  "answer_key": "$50–$150 or more.",
+  "scoring_rule": "Require the $50 lower amount and $150 upper reference; preserve the plus/open-ended qualification. Record answers omitting the plus qualification separately during task piloting.",
+  "answer_block_pointer": "/blocks/18",
+  "answer_segment_pointer": "/blocks/18/segments/0",
+  "selection_reason": "Longer response with a table and numerous captured controls. Its numbered section labels are paragraphs in the authoritative capture.",
+  "planned_heading_promotions": [
+    {
+      "path": "/blocks/5",
+      "level": 3
+    },
+    {
+      "path": "/blocks/11",
+      "level": 3
+    },
+    {
+      "path": "/blocks/16",
+      "level": 3
+    },
+    {
+      "path": "/blocks/21",
+      "level": 3
+    },
+    {
+      "path": "/blocks/26",
+      "level": 3
+    },
+    {
+      "path": "/blocks/32",
+      "level": 3
+    },
+    {
+      "path": "/blocks/37",
+      "level": 3
+    }
+  ],
+  "parent_heading": {
+    "path": "/blocks/2",
+    "level": 2,
+    "text": "7 renter-friendly ways to quiet your bedroom"
+  },
+  "source_words": 656,
+  "source_element_counts": {
+    "control": 18,
+    "heading": 4,
+    "paragraph": 40,
+    "table": 1,
+    "table_cell": 12,
+    "table_row": 6
+  },
+  "domain": "home_daily_life",
+  "prompt_task_type": "improvement",
+  "original_prompt": "How can a renter make a bedroom quieter without making permanent changes?",
+  "target": {
+    "target_id": "dev-03-bedroom-rug-target",
+    "exact_text": "$50–$150+",
+    "occurrence": 1
+  },
+  "source_response_sha256": "10beb8a16dee9071225b671d909da4226b104531d2a77aa75307573484204f1a",
+  "source_semantic_dom_sha256": "1cd7cb923a39fd57b49f020fc06f3a870b57777e686f03af6f21d7b967bef0a4",
+  "status": "human_review_recorded",
+  "content_equivalence_review": {
+    "status": "accepted",
+    "reviewer": "HP",
+    "reviewed_at": "2026-12-06",
+    "notes": "Yes, but in revised version, bulleted subheading \"Add a thick rug and rug pad\" was larger, and therefore easier to find.",
+    "first_answer": "$50 to $150+",
+    "score": "1/1. Same answer.",
+    "task_decision_verbatim": "Revise, because target subheading was more prominent and therefore easier to find.",
+    "source_sheets": "outputs/development-pairs-v1-r2/human-review"
+  },
+  "original_file": "dev-03-bedroom-rug/original.semantic.json",
+  "manual_file": "dev-03-bedroom-rug/restructured.manual.json",
+  "target_section_label": "3. Add a thick rug and rug pad",
+  "section_labels": [
+    {
+      "path": "/blocks/5",
+      "text": "1. Seal gaps around the door"
+    },
+    {
+      "path": "/blocks/11",
+      "text": "2. Hang heavy curtains"
+    },
+    {
+      "path": "/blocks/16",
+      "text": "3. Add a thick rug and rug pad"
+    },
+    {
+      "path": "/blocks/21",
+      "text": "4. Put a full bookcase against a shared wall"
+    },
+    {
+      "path": "/blocks/26",
+      "text": "5. Use a white-noise machine or fan"
+    },
+    {
+      "path": "/blocks/32",
+      "text": "6. Try freestanding acoustic panels"
+    },
+    {
+      "path": "/blocks/37",
+      "text": "7. Rearrange your furniture"
+    }
+  ],
+  "manipulation_rationale": "Promote every peer label in the selected existing h2 section, including labels unrelated to the task; preserve all other blocks. This changes one structural feature without identifying the answer section as the only new heading."
+}

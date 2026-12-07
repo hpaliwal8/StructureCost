@@ -1,0 +1,819 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-preparation-01",
+  "prompt": "How should someone prepare for their first meeting with a new project team?",
+  "collected_at": "2026-10-24T16:40:28-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "version": "chatgpt-session-semantic-dom-v1",
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Preparing for your first meeting with a new project team is an opportunity to make a positive first impression, build relationships, and establish a strong foundation for collaboration. The key is to ",
+            "type": "text"
+          },
+          {
+            "text": "come prepared, listen actively, and demonstrate a willingness to contribute.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are seven practical steps to prepare.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Understand the project",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Before the meeting, familiarize yourself with the project's background, goals, and expectations.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review available project documents, timelines, and deliverables.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Understand the project's purpose and desired outcomes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Identify key stakeholders and their responsibilities.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Note any questions or areas that need clarification.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Goal:",
+            "type": "strong"
+          },
+          {
+            "text": " Arrive with a basic understanding of what the team is trying to accomplish.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Learn about the team",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Take some time to understand who you'll be working with.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review team members' names, roles, and areas of expertise.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Identify the project manager or team leader.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Understand how your role fits into the larger team.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Goal:",
+            "type": "strong"
+          },
+          {
+            "text": " Show respect for your colleagues and begin building productive working relationships.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Prepare a brief introduction",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Be ready to introduce yourself confidently and professionally. Keep your introduction to approximately 30–60 seconds.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "blocks": [
+          {
+            "segments": [
+              {
+                "text": "\"Hi everyone, I'm excited to be joining this project. My background is in [your area of expertise], and I'll be supporting the team with [your responsibilities]. I'm looking forward to learning more about the project, collaborating with everyone, and contributing to our shared goals.\"",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          }
+        ],
+        "type": "quote"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Prepare thoughtful questions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Asking relevant questions demonstrates curiosity, engagement, and initiative.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Some useful questions include:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What are the project's top priorities right now?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What are the most important milestones and deadlines?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What challenges or risks is the team currently facing?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "How will success be measured?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "How does the team prefer to communicate and share updates?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What are the immediate expectations for my role?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Choose three or four questions that are most relevant rather than asking everything at once.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Clarify your role and responsibilities",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Make sure you understand how you can contribute.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Consider what skills, experience, and resources you bring to the project. Be prepared to discuss your strengths while remaining flexible about the team's needs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You should aim to understand what you are responsible for, who you will collaborate with, and what you need to accomplish first.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "6. Demonstrate professionalism and teamwork",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "During the meeting:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Arrive on time, ideally a few minutes early.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Listen attentively without interrupting.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Take notes on important decisions and action items.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Be open to different perspectives.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid making assumptions or criticizing existing processes before understanding them.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Communicate clearly and respectfully.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Remember:",
+            "type": "strong"
+          },
+          {
+            "text": " Your first meeting is as much about building trust as it is about understanding the work.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "7. Follow up after the meeting",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Preparation doesn't end when the meeting finishes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Review your notes, clarify any outstanding questions, and take action on your assigned responsibilities. If appropriate, send a brief follow-up message thanking the team and confirming your next steps.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Quick first-meeting checklist",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Preparation checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 7 completed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Review the project background and objectives",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Review the project background and objectives",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Learn team members' names and responsibilities",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Learn team members' names and responsibilities",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Prepare a brief professional introduction",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Prepare a brief professional introduction",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Write down 3–4 meaningful questions",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Write down 3–4 meaningful questions",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Identify your potential contributions",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Identify your potential contributions",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Check the meeting time, location, or video link",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Check the meeting time, location, or video link",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Have a notebook or note-taking tool ready",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Have a notebook or note-taking tool ready",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What should you aim to accomplish in the first meeting?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "By the end of the meeting, ideally you should have a clear understanding of three things:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "The project:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " What is the team trying to achieve?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "The people:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Who does what, and how does the team work together?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Your contribution:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " What is expected of you, and what should you do next?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Final advice:",
+            "type": "strong"
+          },
+          {
+            "text": " Don't feel pressured to prove everything you know in your first meeting. Focus on being prepared, approachable, curious, and dependable. A successful first meeting isn't about having all the answers—it's about asking good questions, understanding the team, and establishing yourself as someone others will enjoy working with.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ]
+  }
+}

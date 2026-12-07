@@ -1,0 +1,88 @@
+{
+  "pair_id": "dev-01-roasting-space",
+  "record_id": "cooking-troubleshooting-01",
+  "title": "Roasting vegetables",
+  "task_question": "According to the answer, what should you do if one baking sheet cannot hold the vegetables with space between pieces?",
+  "answer_key": "Use two baking sheets.",
+  "scoring_rule": "Accept an answer that explicitly says to use two baking sheets. General advice to avoid crowding alone is insufficient.",
+  "answer_block_pointer": "/blocks/11",
+  "answer_segment_pointer": "/blocks/11/segments/0",
+  "selection_reason": "Shorter response with an existing heading hierarchy, a list, a table, and captured product controls.",
+  "planned_heading_promotions": [
+    {
+      "path": "/blocks/6",
+      "level": 3
+    },
+    {
+      "path": "/blocks/10",
+      "level": 3
+    },
+    {
+      "path": "/blocks/14",
+      "level": 3
+    },
+    {
+      "path": "/blocks/18",
+      "level": 3
+    }
+  ],
+  "parent_heading": {
+    "path": "/blocks/3",
+    "level": 2,
+    "text": "How to get beautifully browned vegetables"
+  },
+  "source_words": 341,
+  "source_element_counts": {
+    "control": 8,
+    "heading": 3,
+    "list": 1,
+    "list_item": 5,
+    "paragraph": 12,
+    "table": 1,
+    "table_cell": 21,
+    "table_row": 7
+  },
+  "domain": "cooking_food",
+  "prompt_task_type": "troubleshooting",
+  "original_prompt": "Why might roasted vegetables turn out soggy, and what can help them brown?",
+  "target": {
+    "target_id": "dev-01-roasting-space-target",
+    "exact_text": "Use two baking sheets if necessary.",
+    "occurrence": 1
+  },
+  "source_response_sha256": "2c04bd1c981943ae09272f10ecb95209e1664c29e66fd1669647cf09e2f2d3c4",
+  "source_semantic_dom_sha256": "2ead29178f530368b99d99953b09df8b13324b8ae3a71d90e4fa03176c420460",
+  "status": "human_review_recorded",
+  "content_equivalence_review": {
+    "status": "accepted",
+    "reviewer": "HP",
+    "reviewed_at": "2026-12-06",
+    "notes": "Yes, no difference in information. I prefer the first version slightly more because bullet subheading were larger helping me find the exact subheading quicker by the eye",
+    "first_answer": "Use two baking sheets",
+    "score": "1/1. Same answer.",
+    "task_decision_verbatim": "Accept first reading version",
+    "source_sheets": "outputs/development-pairs-v1-r2/human-review"
+  },
+  "original_file": "dev-01-roasting-space/original.semantic.json",
+  "manual_file": "dev-01-roasting-space/restructured.manual.json",
+  "target_section_label": "2. Give vegetables room",
+  "section_labels": [
+    {
+      "path": "/blocks/6",
+      "text": "1. Roast at 425–450°F (220–230°C)"
+    },
+    {
+      "path": "/blocks/10",
+      "text": "2. Give vegetables room"
+    },
+    {
+      "path": "/blocks/14",
+      "text": "3. Dry vegetables thoroughly"
+    },
+    {
+      "path": "/blocks/18",
+      "text": "4. Use a metal baking sheet"
+    }
+  ],
+  "manipulation_rationale": "Promote every peer label in the selected existing h2 section, including labels unrelated to the task; preserve all other blocks. This changes one structural feature without identifying the answer section as the only new heading."
+}

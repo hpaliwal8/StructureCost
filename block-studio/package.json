@@ -1,0 +1,11 @@
+{
+  "name": "block-studio",
+  "version": "1.4.0",
+  "private": true,
+  "description": "A dependency-free JSON block renderer and live document playground.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/core.test.cjs"
+  },
+  "engines": { "node": ">=18" }
+}

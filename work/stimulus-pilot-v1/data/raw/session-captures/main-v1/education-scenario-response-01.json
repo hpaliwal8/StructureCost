@@ -1,0 +1,192 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-scenario-response-01",
+  "prompt": "What should a student do if a group-project member misses an agreed deadline?",
+  "collected_at": "2026-11-05T02:53:44.074Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:51:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If a group-project member misses an agreed deadline, the student should handle the situation ",
+            "type": "text"
+          },
+          {
+            "text": "calmly, respectfully, and responsibly",
+            "type": "strong"
+          },
+          {
+            "text": ", while making sure the project stays on track.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are some steps to follow:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Communicate with the group member.",
+            "type": "strong"
+          },
+          {
+            "text": " Politely ask why they missed the deadline. There may be a valid reason, such as an emergency or misunderstanding.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Show understanding.",
+            "type": "strong"
+          },
+          {
+            "text": " Avoid blaming or embarrassing the person. Give them a chance to explain the situation.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Set a new deadline.",
+            "type": "strong"
+          },
+          {
+            "text": " Agree on a realistic deadline for completing the unfinished work, keeping the project's final due date in mind.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Make a backup plan.",
+            "type": "strong"
+          },
+          {
+            "text": " If necessary, redistribute tasks fairly among group members so the project can move forward.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Keep the group informed.",
+            "type": "strong"
+          },
+          {
+            "text": " Communicate any changes to responsibilities or timelines so everyone knows what to expect.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Ask the teacher for help if needed.",
+            "type": "strong"
+          },
+          {
+            "text": " If the member repeatedly misses deadlines or refuses to participate, explain the situation to the teacher with specific examples.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example of a respectful message",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "blocks": [
+          {
+            "segments": [
+              {
+                "text": "\"Hey, we noticed your part of the project wasn't finished by the deadline we agreed on. Is everything okay? We need to make sure the project stays on schedule. Can you let us know when you'll be able to finish it?\"",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          }
+        ],
+        "type": "quote"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " A student should address the problem directly but kindly, encourage accountability, and work with the group to find a fair solution rather than immediately blaming the member.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

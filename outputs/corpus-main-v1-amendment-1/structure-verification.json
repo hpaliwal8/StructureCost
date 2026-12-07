@@ -1,0 +1,2625 @@
+{
+  "method": "independent_capture_to_analysis_comparison_v1",
+  "reviewer_type": "automated",
+  "corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "analysis_sha256": "e6de47304245e8f4df07b904c6b117b35e466edc2154e56780be5c275b660ff4",
+  "records_checked": 90,
+  "records_passed": 90,
+  "records": [
+    {
+      "record_id": "home-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 54,
+        "headings": 5,
+        "lists": 0,
+        "tables": 1,
+        "controls": 18,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 92,
+        "headings": 8,
+        "lists": 0,
+        "tables": 2,
+        "controls": 8,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 85,
+        "headings": 8,
+        "lists": 1,
+        "tables": 2,
+        "controls": 14,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 27,
+        "headings": 4,
+        "lists": 2,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 52,
+        "headings": 5,
+        "lists": 0,
+        "tables": 1,
+        "controls": 13,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 86,
+        "headings": 3,
+        "lists": 1,
+        "tables": 0,
+        "controls": 30,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 74,
+        "headings": 4,
+        "lists": 0,
+        "tables": 1,
+        "controls": 18,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 26,
+        "headings": 4,
+        "lists": 4,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "home-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 26,
+        "headings": 6,
+        "lists": 2,
+        "tables": 0,
+        "controls": 2,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 49,
+        "headings": 4,
+        "lists": 2,
+        "tables": 1,
+        "controls": 7,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 51,
+        "headings": 3,
+        "lists": 0,
+        "tables": 1,
+        "controls": 4,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 73,
+        "headings": 4,
+        "lists": 1,
+        "tables": 1,
+        "controls": 15,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 49,
+        "headings": 3,
+        "lists": 1,
+        "tables": 1,
+        "controls": 8,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 24,
+        "headings": 3,
+        "lists": 2,
+        "tables": 0,
+        "controls": 2,
+        "links": 1,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 51,
+        "headings": 6,
+        "lists": 4,
+        "tables": 1,
+        "controls": 6,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 41,
+        "headings": 6,
+        "lists": 4,
+        "tables": 0,
+        "controls": 6,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 36,
+        "headings": 3,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "cooking-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 9,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 17,
+        "headings": 3,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 48,
+        "headings": 6,
+        "lists": 3,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 40,
+        "headings": 6,
+        "lists": 2,
+        "tables": 0,
+        "controls": 6,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 11,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 103,
+        "headings": 5,
+        "lists": 1,
+        "tables": 1,
+        "controls": 17,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 66,
+        "headings": 7,
+        "lists": 2,
+        "tables": 0,
+        "controls": 21,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 51,
+        "headings": 3,
+        "lists": 1,
+        "tables": 0,
+        "controls": 19,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 25,
+        "headings": 2,
+        "lists": 0,
+        "tables": 0,
+        "controls": 5,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "travel-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 11,
+        "headings": 1,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 26,
+        "headings": 6,
+        "lists": 2,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 82,
+        "headings": 7,
+        "lists": 1,
+        "tables": 2,
+        "controls": 1,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 55,
+        "headings": 6,
+        "lists": 2,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 34,
+        "headings": 5,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 27,
+        "headings": 8,
+        "lists": 2,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 1,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 73,
+        "headings": 7,
+        "lists": 1,
+        "tables": 1,
+        "controls": 8,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 14,
+        "headings": 0,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "finance-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 21,
+        "headings": 3,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 47,
+        "headings": 3,
+        "lists": 1,
+        "tables": 0,
+        "controls": 17,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 84,
+        "headings": 7,
+        "lists": 0,
+        "tables": 1,
+        "controls": 4,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 55,
+        "headings": 6,
+        "lists": 1,
+        "tables": 0,
+        "controls": 3,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 31,
+        "headings": 3,
+        "lists": 1,
+        "tables": 0,
+        "controls": 11,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 39,
+        "headings": 4,
+        "lists": 1,
+        "tables": 0,
+        "controls": 12,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 25,
+        "headings": 1,
+        "lists": 0,
+        "tables": 0,
+        "controls": 6,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "health-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 21,
+        "headings": 1,
+        "lists": 0,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 11,
+        "headings": 1,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 37,
+        "headings": 4,
+        "lists": 0,
+        "tables": 1,
+        "controls": 3,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 65,
+        "headings": 5,
+        "lists": 2,
+        "tables": 1,
+        "controls": 8,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 38,
+        "headings": 6,
+        "lists": 3,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 26,
+        "headings": 1,
+        "lists": 1,
+        "tables": 0,
+        "controls": 3,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 18,
+        "headings": 1,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 8,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "education-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 11,
+        "headings": 1,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 1,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 14,
+        "headings": 2,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 42,
+        "headings": 3,
+        "lists": 4,
+        "tables": 0,
+        "controls": 7,
+        "links": 0,
+        "quotes": 0,
+        "separators": 1
+      }
+    },
+    {
+      "record_id": "work-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 44,
+        "headings": 3,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 59,
+        "headings": 6,
+        "lists": 2,
+        "tables": 0,
+        "controls": 6,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 42,
+        "headings": 2,
+        "lists": 0,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 34,
+        "headings": 3,
+        "lists": 2,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 23,
+        "headings": 2,
+        "lists": 0,
+        "tables": 0,
+        "controls": 1,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "work-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 1,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 44,
+        "headings": 5,
+        "lists": 1,
+        "tables": 0,
+        "controls": 7,
+        "links": 2,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 35,
+        "headings": 5,
+        "lists": 2,
+        "tables": 0,
+        "controls": 9,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 105,
+        "headings": 8,
+        "lists": 1,
+        "tables": 2,
+        "controls": 7,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 46,
+        "headings": 5,
+        "lists": 0,
+        "tables": 1,
+        "controls": 5,
+        "links": 3,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 60,
+        "headings": 7,
+        "lists": 8,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 33,
+        "headings": 5,
+        "lists": 2,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 33,
+        "headings": 2,
+        "lists": 0,
+        "tables": 0,
+        "controls": 12,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 10,
+        "headings": 0,
+        "lists": 0,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "technology-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 8,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 40,
+        "headings": 3,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 52,
+        "headings": 10,
+        "lists": 3,
+        "tables": 0,
+        "controls": 7,
+        "links": 2,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 87,
+        "headings": 7,
+        "lists": 2,
+        "tables": 1,
+        "controls": 10,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 105,
+        "headings": 4,
+        "lists": 1,
+        "tables": 1,
+        "controls": 32,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 35,
+        "headings": 8,
+        "lists": 6,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 7,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 55,
+        "headings": 6,
+        "lists": 2,
+        "tables": 0,
+        "controls": 16,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 29,
+        "headings": 2,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "shopping-scenario-response-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 9,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-explanation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 22,
+        "headings": 6,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-procedure-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 75,
+        "headings": 6,
+        "lists": 1,
+        "tables": 1,
+        "controls": 22,
+        "links": 1,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-comparison-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 80,
+        "headings": 5,
+        "lists": 4,
+        "tables": 1,
+        "controls": 17,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-planning-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 41,
+        "headings": 9,
+        "lists": 1,
+        "tables": 1,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-troubleshooting-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 63,
+        "headings": 7,
+        "lists": 1,
+        "tables": 1,
+        "controls": 11,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-constrained-decision-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 37,
+        "headings": 4,
+        "lists": 1,
+        "tables": 0,
+        "controls": 8,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-preparation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 51,
+        "headings": 5,
+        "lists": 1,
+        "tables": 0,
+        "controls": 12,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-improvement-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 58,
+        "headings": 7,
+        "lists": 2,
+        "tables": 0,
+        "controls": 11,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    },
+    {
+      "record_id": "hobbies-rules-interpretation-01",
+      "pass": true,
+      "checks": {
+        "content_units": true,
+        "headings": true,
+        "lists": true,
+        "tables": true,
+        "controls": true,
+        "links": true,
+        "quotes": true,
+        "separators": true,
+        "source_spans_in_bounds": true,
+        "unique_node_ids": true,
+        "captured_structure_used": true,
+        "markdown_unchanged": true,
+        "metadata_unchanged": true
+      },
+      "counts": {
+        "content_units": 8,
+        "headings": 0,
+        "lists": 1,
+        "tables": 0,
+        "controls": 0,
+        "links": 0,
+        "quotes": 0,
+        "separators": 0
+      }
+    }
+  ],
+  "limitations": [
+    "Not an independent human annotation or a live-page comparison.",
+    "Does not validate NVDA speech, commands, or participant outcomes.",
+    "Whitespace is normalized for prose and accessible names; code text is preserved exactly."
+  ]
+}

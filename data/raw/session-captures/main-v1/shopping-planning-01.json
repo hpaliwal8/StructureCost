@@ -1,0 +1,1034 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-planning-01",
+  "prompt": "How can someone plan grocery shopping for a week while reducing forgotten items and unused food?",
+  "collected_at": "2026-11-05T03:09:11.583Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:08:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The best way to plan grocery shopping for a week is to ",
+            "type": "text"
+          },
+          {
+            "text": "plan meals first, check what you already have, and create a grocery list based on what you will actually use.",
+            "type": "strong"
+          },
+          {
+            "text": " This reduces forgotten items, unnecessary purchases, food waste, and extra trips to the store.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A simple 7-step grocery planning system",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open L'Assiette Pacifique",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "1. Check your kitchen first",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Look through the refrigerator, freezer, and pantry. Note what is running low and identify foods that need to be eaten soon.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Beginner's Guide to Weekly Meal Planning",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Plan meals for the week",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose 3–5 main meals, including recipes that share ingredients. Leave room for leftovers, simple meals, or unexpected changes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open How to Be Frugal in 2025: Practical Tips, Apps & Checklist",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Make a categorized shopping list",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Organize items into produce, proteins, dairy, grains, frozen foods, and household supplies. Include quantities to avoid overbuying.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Individual holding smartphone while pushing shopping cart through grocery store aisle, showcasing modern shopping experience and technology integration",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "4. Use a shared digital checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Add items as soon as you notice they are running out. Check off products while shopping so nothing gets missed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Latchlok Click Rectangular Container - 900ml – Prepara",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "5. Buy realistic quantities",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Purchase perishables according to the meals and portions planned, rather than buying them simply because they are discounted.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open الدليل النهائي لتنظيف الثلاجة: خطوات بسيطة لبيئة طعام صحية ومنظمة | جيرمان سنتر | جيرمان سنتر",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "6. Store groceries strategically",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Put older foods toward the front, freeze ingredients you won't use soon, and keep a visible section for foods that should be eaten first.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Easy Vegetable Stir-Fry with Rice: Bold Flavors You’ll Love - My Tasteful Recipes",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "7. Review before the next shopping trip",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Check what was eaten, what was forgotten, and what was thrown away. Adjust next week's quantities and meal choices accordingly.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example weekly meal plan",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "This sample shows how ingredients can be reused across meals to reduce unused food.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Day",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Dinner",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Ingredient reuse",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Monday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Chicken, rice, broccoli",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Cook extra rice",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Tuesday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Chicken and vegetable wraps",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use leftover chicken",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Wednesday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Vegetable stir-fry",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use extra rice and broccoli",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Thursday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Pasta with tomato sauce and spinach",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use remaining spinach",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Friday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Bean and vegetable tacos",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use leftover wraps and vegetables",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Saturday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Leftovers or freezer meal",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Clear out prepared food",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Sunday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Soup or flexible meal",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use remaining suitable ingredients",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Interactive weekly grocery checklist",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here is a sample list you can check off as you shop. It assumes approximately two adults and should be adjusted for appetite, existing supplies, and planned meals.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Grocery shopping checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 15 checked",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Produce",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Broccoli (1 head)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Broccoli (1 head)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Bell peppers (3)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Bell peppers (3)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Spinach (1 bag)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Spinach (1 bag)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Onions (2)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Onions (2)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Fruit for snacks",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Fruit for snacks",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Protein & canned goods",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Chicken (1–1.5 lb)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Chicken (1–1.5 lb)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Beans (2 cans)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Beans (2 cans)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Eggs (1 carton)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Eggs (1 carton)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Grains & pantry",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Rice (1 bag, if needed)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Rice (1 bag, if needed)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Pasta (1 package)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Pasta (1 package)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Tortillas (1 package)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Tortillas (1 package)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Tomato sauce (1 jar)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Tomato sauce (1 jar)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Dairy & other",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Cheese (1 package)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Cheese (1 package)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Milk or preferred alternative",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Milk or preferred alternative",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Soup broth (1 carton)",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Soup broth (1 carton)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Additional items",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "textarea",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Copy list",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Reset",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Extra tips to prevent forgotten items and food waste",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep a running list:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Add items immediately when they run out instead of relying on memory.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use the “shop your kitchen” rule:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Check existing supplies before adding anything to the list.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Plan for leftovers:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Cook once and reuse ingredients in another meal.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Choose versatile foods:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Rice, eggs, carrots, beans, and frozen vegetables can be used in many dishes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid buying too much fresh produce:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Use delicate items earlier in the week and frozen or longer-lasting ingredients later.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Have a backup meal:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Keep ingredients for a simple pantry or freezer meal in case plans change.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "The most effective habit:",
+            "type": "strong"
+          },
+          {
+            "text": " Spend 10–15 minutes once a week checking your food, planning meals, and updating your list. A consistent routine is more useful than a complicated meal plan, because it helps you buy only what you need and remember what matters.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

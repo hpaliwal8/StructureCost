@@ -1,0 +1,718 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-procedure-01",
+  "prompt": "How can someone set up a simple system for tracking recurring household expenses?",
+  "collected_at": "2026-11-05T02:36:19.534Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:09:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A simple system for tracking recurring household expenses can be set up using a spreadsheet, a budgeting app, or even a notebook. The goal is to ",
+            "type": "text"
+          },
+          {
+            "text": "know what bills are coming, how much they cost, and whether they've been paid",
+            "type": "strong"
+          },
+          {
+            "text": ", without spending too much time managing the system.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. List all recurring household expenses",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Start by identifying bills that occur monthly, quarterly, or annually.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Category",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Example",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Frequency",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Housing",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Rent or mortgage",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Utilities",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Electricity, water, gas",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Communications",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Internet, phone",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Insurance",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Home, auto, renters",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly or annually",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Subscriptions",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Streaming, software",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly or annually",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Transportation",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Car payment, parking",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monthly",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Other",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "HOA fees, pest control",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Quarterly or annually",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Include both fixed expenses and bills that change from month to month.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Create a simple expense tracker",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Google Sheets or Excel works well because it's easy to update and customize.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's an example:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Expense",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Amount",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Due date",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Status",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Rent",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$1,500",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1st",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Paid",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Electricity",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$120",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "10th",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Pending",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Internet",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$65",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "15th",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Paid",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Car insurance",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$140",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "20th",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Upcoming",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Streaming",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$25",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "25th",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Upcoming",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Total",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "$1,850",
+                "type": "strong"
+              }
+            ],
+            [],
+            []
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative amounts only, not actual household expenses.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For a more complete tracker, add columns for payment method, automatic payment, billing frequency, and notes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Calculate the monthly cost",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For bills that aren't paid monthly, convert them to monthly equivalents to understand the true household budget.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Monthly cost calculator",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bill amount ($)",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "input",
+        "type": "control",
+        "value": "600",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Payment frequency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Annually",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Monthly budget equivalent",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "$50.00",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Set this amount aside each month to prepare for the bill.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Set up payment reminders",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Use your phone's calendar or a reminder app to schedule notifications a few days before each bill is due. For automatic payments, set reminders to confirm that enough money is available and that the payment went through.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Review expenses once a month",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A monthly review usually takes about 10–15 minutes. During this review:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Mark bills as paid.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Update variable expenses with actual amounts.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Look for price increases or unused subscriptions.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check upcoming quarterly and annual payments.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Compare the total with your household budget.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Keep the system easy to maintain",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "The best tracker is one that someone will actually use. Start with just four essential columns: ",
+            "type": "text"
+          },
+          {
+            "text": "expense, amount, due date, and payment status",
+            "type": "strong"
+          },
+          {
+            "text": ". Add more detail only when needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For most households, I recommend ",
+            "type": "text"
+          },
+          {
+            "text": "a Google Sheets tracker plus calendar reminders",
+            "type": "strong"
+          },
+          {
+            "text": ". It's inexpensive, easy to share with other household members, and requires very little maintenance once established.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If you'd like, I can also create a ready-to-use Excel household expense tracker with automatic monthly totals, due dates, and payment status tracking.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

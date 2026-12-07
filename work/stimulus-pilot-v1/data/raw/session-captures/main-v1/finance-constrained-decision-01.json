@@ -1,0 +1,399 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-constrained-decision-01",
+  "prompt": "A household has limited money left after essentials. How should it prioritize several nonurgent purchases?",
+  "collected_at": "2026-11-05T02:37:58.855Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:12:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a household has limited money left after paying for essentials, it should prioritize nonurgent purchases based on ",
+            "type": "text"
+          },
+          {
+            "text": "need, usefulness, affordability, and long-term financial stability",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Rank purchases by importance",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A practical way to decide is to divide purchases into three priority levels:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Priority",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Type of purchase",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Example",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "High",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Improves daily life, prevents future costs, or replaces something important",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Replacing worn-out work shoes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Medium",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Useful but can be postponed",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Upgrading a functioning appliance",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Low",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Mainly for entertainment, convenience, or luxury",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "New decorations or trendy gadgets",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Protect financial security first",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Before making nonurgent purchases, the household should make sure it has enough money for upcoming bills, irregular expenses, and unexpected emergencies. If emergency savings are limited, setting aside some money may be more valuable than buying something immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Compare the benefits and costs",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For each purchase, consider:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Necessity:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How important is it to everyday life?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Urgency:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " What happens if the purchase is delayed?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Value:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How much benefit will it provide relative to its cost?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Frequency of use:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Will it be used regularly?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Alternatives:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Could the household repair, borrow, buy secondhand, or wait?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Set a spending limit",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, suppose a household has $200 left after essentials.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative allocation of $200",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Emergency savings",
+            "type": "strong"
+          },
+          {
+            "text": "\n",
+            "type": "text"
+          },
+          {
+            "text": "$100",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Highest-priority purchase",
+            "type": "strong"
+          },
+          {
+            "text": "\n",
+            "type": "text"
+          },
+          {
+            "text": "$70",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Lower-priority discretionary spending",
+            "type": "strong"
+          },
+          {
+            "text": "\n",
+            "type": "text"
+          },
+          {
+            "text": "$30",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This is an example, not a required allocation. A household with no emergency savings may need to save more.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Delay lower-priority purchases",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Rather than buying everything at once, purchase the most valuable item first and save gradually for the others. Avoid using high-interest debt to finance nonessential purchases.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " The household should prioritize purchases that provide the greatest practical benefit, postpone less important wants, and preserve money for savings and unexpected expenses. The goal is to make the best use of limited resources without jeopardizing financial stability.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

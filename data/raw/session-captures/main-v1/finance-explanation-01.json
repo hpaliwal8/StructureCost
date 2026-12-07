@@ -1,0 +1,365 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-explanation-01",
+  "prompt": "Why can a bank account balance differ from the amount currently available to spend?",
+  "collected_at": "2026-11-05T02:35:43.569Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:07:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A bank account’s ",
+            "type": "text"
+          },
+          {
+            "text": "balance",
+            "type": "strong"
+          },
+          {
+            "text": " can differ from the ",
+            "type": "text"
+          },
+          {
+            "text": "amount available to spend",
+            "type": "strong"
+          },
+          {
+            "text": " because some transactions haven't fully processed yet, or the bank has temporarily restricted access to certain funds.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Two important types of balances",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Current balance (account balance):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " The amount of money officially recorded in your account, including transactions that have fully posted.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Available balance:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " The amount of money you can actually spend or withdraw right now, after accounting for pending transactions, holds, and other restrictions.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Common reasons for the difference",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Pending debit card purchases:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " You've made a purchase, but the money hasn't officially been deducted from your current balance yet.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Pending deposits:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " You've deposited a check, but the bank hasn't made all the funds available.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Temporary authorization holds:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Hotels, gas stations, and rental car companies may temporarily reserve more money than the final charge.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Scheduled or processing payments:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Some transfers or bill payments may affect your available balance before they officially post.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Bank holds or restrictions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " A bank may temporarily limit access to funds for security, fraud prevention, or other reasons.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "YOUR CHECKING ACCOUNT",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Current balance",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "$1,000",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Available to spend",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "$750",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Current balance",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "$1,000",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Pending debit card purchase",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "−$150",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Gas station authorization hold",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "−$100",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Available balance",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "$750",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Even though the account shows $1,000, only $750 is currently available because $250 is tied up in pending transactions and holds.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " When deciding how much you can safely spend, generally use your ",
+            "type": "text"
+          },
+          {
+            "text": "available balance",
+            "type": "strong"
+          },
+          {
+            "text": ", not your current balance. Also account for any upcoming payments or purchases that haven't yet been reflected in either balance, so you can avoid overdrafts or declined transactions.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

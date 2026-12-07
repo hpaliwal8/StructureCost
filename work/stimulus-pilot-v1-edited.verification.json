@@ -1,0 +1,17 @@
+{
+  "artifact": "/Users/hitanshpaliwal/Uni/Academics/CSE518 HCI/structure-cost/work/stimulus-pilot-v1-edited.zip",
+  "sha256": "071108aa9e61e1fdaec62bc9ff2899603cbe10cec15170ff56514ae3090988fb",
+  "bytes": 2169226,
+  "clean_extraction_pairs_validated": 3,
+  "heading_promotions_applied": 15,
+  "exported_files_reproduced_byte_identically": {
+    "pairs.jsonl": true,
+    "analysis.jsonl": true,
+    "validation.json": true
+  },
+  "frozen_baseline_files_unchanged": 187,
+  "original_template_archive_unchanged": true,
+  "independent_human_review": "pending",
+  "nvda_validation": false,
+  "verified_at": "2026-12-06T05:58:12.586454+00:00"
+}

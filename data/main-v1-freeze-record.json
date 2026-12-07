@@ -1,0 +1,18 @@
+{
+  "freeze_version": "session-collection-freeze-v1",
+  "corpus_version": "corpus-main-v1",
+  "frozen_at": "2026-11-04T01:22:02.333574Z",
+  "preflight_evidence": {
+    "preflight_version": "chatgpt-session-preflight-v1",
+    "verified_at": "2026-11-04T01:21:44.830Z",
+    "surface": "Chat",
+    "selected_model": "GPT-6",
+    "reasoning_effort": "Medium",
+    "generation_mode": "standard",
+    "chat_mode": "temporary_chat",
+    "personalization": "unpersonalized"
+  },
+  "browser": "Google Chrome 156.0.8078.80",
+  "operating_system": "macOS 26.5.2 (25F84)",
+  "settings_sha256": "8f77892042fd532d30f0a6ae1751c36c30194f74346aa1184edb30f95602e9ea"
+}

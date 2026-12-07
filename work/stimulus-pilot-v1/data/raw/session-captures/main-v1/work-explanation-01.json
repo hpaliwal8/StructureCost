@@ -1,0 +1,211 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-explanation-01",
+  "prompt": "Why can unclear ownership slow a project even when everyone is busy?",
+  "collected_at": "2026-11-05T02:54:22.672Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:51:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Unclear ownership can slow a project because ",
+            "type": "text"
+          },
+          {
+            "text": "being busy doesn't necessarily mean making progress.",
+            "type": "strong"
+          },
+          {
+            "text": " Everyone may be working hard, but if no one knows exactly who is responsible for specific tasks, decisions, or outcomes, work can become fragmented.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here’s why:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Tasks fall through the cracks.",
+            "type": "strong"
+          },
+          {
+            "text": " Everyone assumes someone else is handling an important responsibility, so it gets delayed or overlooked.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Work gets duplicated.",
+            "type": "strong"
+          },
+          {
+            "text": " Multiple people may spend time on the same task without realizing it, wasting effort and resources.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Decisions take longer.",
+            "type": "strong"
+          },
+          {
+            "text": " When no one knows who has the authority to make a decision, people wait for approval or repeatedly discuss the same issue.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Accountability becomes unclear.",
+            "type": "strong"
+          },
+          {
+            "text": " Without a clear owner, it's difficult to track progress, identify blockers, or ensure deadlines are met.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Dependencies create bottlenecks.",
+            "type": "strong"
+          },
+          {
+            "text": " One team may be waiting for another to deliver something, but nobody is clearly responsible for coordinating the handoff.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "People focus on activity instead of outcomes.",
+            "type": "strong"
+          },
+          {
+            "text": " Team members may complete individual tasks without ensuring their work contributes to the project's overall goals.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Imagine a team launching a new website. The designers are creating layouts, developers are writing code, and marketers are preparing content. Everyone is busy.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "However, nobody has been assigned responsibility for approving the final design. As a result, development stalls, revisions pile up, and the launch gets delayed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Key takeaway",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A project doesn't move faster simply because everyone is working hard. It moves faster when everyone knows what they own, who makes decisions, and how their work connects to the next step.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Clear ownership turns individual effort into coordinated progress.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

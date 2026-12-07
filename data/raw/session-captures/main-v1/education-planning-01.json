@@ -1,0 +1,466 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-planning-01",
+  "prompt": "How can a student plan work for two exams and a paper due in the same week?",
+  "collected_at": "2026-11-05T02:51:21.529Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:48:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a student has ",
+            "type": "text"
+          },
+          {
+            "text": "two exams and a paper due in the same week",
+            "type": "strong"
+          },
+          {
+            "text": ", the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "start early, prioritize tasks, and create a realistic study schedule",
+            "type": "strong"
+          },
+          {
+            "text": ". Breaking the work into smaller steps can help reduce stress and prevent last-minute cramming.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Prioritize assignments",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Write down the dates of both exams and the paper deadline.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Identify which exam requires more studying.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Estimate how much time the paper will take to complete.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Focus on the most urgent and challenging tasks first.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Create a weekly schedule",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here is an example of how a student could organize the week if the exams are on Wednesday and Friday and the paper is due Friday.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Day",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Study plan",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Monday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Study for Exam 1 (2 hours), research and outline paper (1 hour)",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Tuesday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Review Exam 1 (2 hours), write paper introduction and body (2 hours)",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Wednesday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Take Exam 1, study for Exam 2 (1 hour), continue paper (1 hour)",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Thursday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Study for Exam 2 (2 hours), finish and proofread paper (2 hours)",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Friday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Take Exam 2 and submit paper",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Saturday",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Rest and catch up on other responsibilities",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Use effective time management strategies",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Pomodoro Technique:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Study for 25 minutes, then take a 5-minute break.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Active recall:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Test yourself with flashcards or practice questions instead of simply rereading notes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Break down the paper:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Complete research, outlining, drafting, and editing as separate tasks.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid multitasking:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Focus on one assignment during each study session.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Get enough sleep:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Aim for 7–9 hours of sleep to support memory and concentration.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Set small daily goals",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Instead of saying, \"I need to study for two exams and write a paper,\" set specific goals such as:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Complete 20 practice questions for Exam 1.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review two chapters for Exam 2.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Write 500 words of the paper.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Proofread and check citations.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Leave time for unexpected problems",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Plan to finish the paper at least one day before the deadline whenever possible. This creates extra time for revisions, technical issues, or additional studying.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Key takeaway",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A student can successfully manage two exams and a paper in the same week by organizing deadlines, dividing large assignments into manageable tasks, and following a balanced daily schedule.",
+            "type": "strong"
+          },
+          {
+            "text": " The goal is to make steady progress on all three responsibilities rather than leaving everything until the last minute.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

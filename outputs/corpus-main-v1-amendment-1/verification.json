@@ -1,0 +1,107 @@
+{
+  "scope": "step_3_technical_closeout",
+  "completed_at": "2026-12-06T05:28:24.282601+00:00",
+  "release_status": "accepted_for_technical_use_with_documented_limits",
+  "corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "manifest_sha256": "b63a4ac519ce08936a10b951b4ff19895108a5be90f7f1a983b94cb1b6598808",
+  "records_analyzed": 90,
+  "human_review_status_counts": {
+    "approved": 90
+  },
+  "automated_status_counts": {
+    "pass": 90
+  },
+  "blocking_errors": 0,
+  "warnings": 0,
+  "source_structure": "captured_semantic_dom",
+  "simulator_version": "0.3.0",
+  "checks": {
+    "all_stage_2_protected_files_byte_identical": true,
+    "all_response_hashes_match": true,
+    "all_manifest_hashes_match": true,
+    "all_reviews_valid_and_preserved": true,
+    "independent_automated_structure_checks_passed": 90
+  },
+  "artifact_sha256": {
+    "outputs/corpus-main-v1-amendment-1/analysis.jsonl": "e6de47304245e8f4df07b904c6b117b35e466edc2154e56780be5c275b660ff4",
+    "outputs/corpus-main-v1-amendment-1/audit.jsonl": "00541e7d52ef3294c7afa6943519f30847a8d82e4378d08b04202f36a1b8b5ed",
+    "outputs/corpus-main-v1-amendment-1/summary.json": "3bf20e9233b1c032c3e903387ba8506fce136a11c0bb6f3df27386599a5c8bd4",
+    "outputs/corpus-main-v1-amendment-1/structure-verification.json": "47f168b28aae37c9d6a246f39ffda057a84ce8cb01707490706b7bc1fe265ac8"
+  },
+  "code_sha256": {
+    "src/structure_costs/__init__.py": "546bc5d53f11fc57065f400b6c351f08c3891bc4753788592b9a4da41fce44c0",
+    "src/structure_costs/__main__.py": "0f7d54f3fbb1f79a85eb8110f11793db99da6f3c61ee979de5abe9a1b5f3fdb3",
+    "src/structure_costs/audit.py": "11ddf8a2b7d860bac4aa37c4dfbabff04110ff8185e41bec324594748c50c08c",
+    "src/structure_costs/cli.py": "e7be690a5bb4e14af6f1063e83471e059b5da33b709e6af6387eb2b27aaaae21",
+    "src/structure_costs/collection_freeze.py": "45f95fc80f6a8a2fc8a98e1f255064eff1895e76bf4a1bab03ec4da572fa18dc",
+    "src/structure_costs/comparison.py": "547fa8725fc4bec2c922eff78cf3b968f4961e411b149f3c3e469ebdf6072212",
+    "src/structure_costs/corpus.py": "7ab5a997ad89efed51c09c03cb7088cb8f4e49a82f6efcfaf8424e5e8100672a",
+    "src/structure_costs/corpus_amendment.py": "7bf1e76064f431ec9a04655a6734c97535399e9d1506465f2275a5fd592f87a7",
+    "src/structure_costs/corpus_cli.py": "9e71896d609ec27d35cede55d5994d9ce4858a648eed26bf4997d61264aeee72",
+    "src/structure_costs/metrics.py": "b2724b261092e9b1d7dffd302a0fdb11ff34435e70b86cfc1c285b5dea430360",
+    "src/structure_costs/models.py": "7153dd76ae0788d318dd76baffef2a10c48a0c848e740e6206b15ceea2622717",
+    "src/structure_costs/pair_cli.py": "203220b4bb08a814df156c2a67bb7cf05faa792d0d71136116c93f5667d9d101",
+    "src/structure_costs/parser.py": "ff0392e29229eee050f09dee23865b91ccd2dd00f7429de82a9134139f05d593",
+    "src/structure_costs/pipeline.py": "95d1065d18a113469af6987bf0647c5cf0ba2dd6b437438ffaf75499ac931635",
+    "src/structure_costs/review.py": "8c1b34e88dfb5a40566ffb08c8778697d8667aaffb9c50da8cc5d49da3e6d2c4",
+    "src/structure_costs/semantic_parser.py": "89302fb9a3e127e56b30424616191fceba3b6100457b97c8ce8d3018402e202c",
+    "src/structure_costs/session_capture.py": "78ba9c1153c74818511e3b3067216290063df0503dbbccf891d91babec035562",
+    "src/structure_costs/session_capture_cli.py": "48be7f8235a0bd8e31b8fdb4dd646772b937bc12ebd984e71fb77b653b648856",
+    "src/structure_costs/simulator.py": "50c8e094e60298244d2cd6bc61ab9fe37b69878c4a751f0277b829e4753d2cd0"
+  },
+  "test_validation": {
+    "command": "PYTHONPATH=src python3 -m unittest discover -s tests",
+    "tests_passed": 80
+  },
+  "resolved_findings": [
+    {
+      "code": "unsupported_thematic_break",
+      "record_ids": [
+        "work-procedure-01"
+      ],
+      "status": "resolved",
+      "resolution": "Separator node and configurable synthetic separator announcement; captured separator count preserved."
+    },
+    {
+      "code": "multiline_checkbox_controls_not_parsed",
+      "record_ids": [
+        "technology-planning-01"
+      ],
+      "status": "resolved",
+      "resolution": "All five checkbox nodes and unchecked states preserved; Markdown fallback handles blank lines and capture audit checks ordered identities/states."
+    },
+    {
+      "code": "literal_numbered_paragraphs_inferred_as_lists",
+      "record_ids": [
+        "home-troubleshooting-01",
+        "travel-explanation-01",
+        "travel-rules-interpretation-01",
+        "finance-troubleshooting-01",
+        "finance-rules-interpretation-01",
+        "finance-scenario-response-01",
+        "health-explanation-01",
+        "health-improvement-01",
+        "health-scenario-response-01",
+        "education-explanation-01",
+        "education-procedure-01",
+        "education-troubleshooting-01",
+        "education-improvement-01",
+        "education-scenario-response-01",
+        "work-explanation-01",
+        "work-troubleshooting-01",
+        "work-improvement-01",
+        "work-rules-interpretation-01",
+        "technology-rules-interpretation-01",
+        "shopping-explanation-01",
+        "shopping-improvement-01"
+      ],
+      "status": "resolved",
+      "resolution": "Captured responses use authoritative semantic blocks; 116 actual lists replace 257 inferred lists."
+    }
+  ],
+  "open_technical_findings": [],
+  "human_annotation_boundary": "Capture approvals are preserved user reviews. Closeout tests and comparisons are automated; no independent human parser annotation or live-page replay is claimed.",
+  "validated_against_nvda": false,
+  "prior_step_2_verification": "outputs/corpus-main-v1-amendment-1/history/step-2/verification.json",
+  "backup_receipt": "/Users/hitanshpaliwal/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/work/corpus-closeout/20261206T051607107852Z/receipt.json"
+}

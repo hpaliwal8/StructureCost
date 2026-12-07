@@ -1,0 +1,249 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-rules-interpretation-01",
+  "prompt": "What should someone check when reading the terms of a no-fee checking account?",
+  "collected_at": "2026-11-05T02:40:19.744Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:16:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When reading the terms of a ",
+            "type": "text"
+          },
+          {
+            "text": "no-fee checking account",
+            "type": "strong"
+          },
+          {
+            "text": ", the most important thing is to verify what “no-fee” actually means. Some accounts have no monthly maintenance fee but still charge for certain transactions or services.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the key things to check:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Monthly maintenance fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Is the account truly free, or must you maintain a minimum balance, set up direct deposit, or meet other requirements to avoid fees?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Overdraft fees:",
+            "type": "strong"
+          },
+          {
+            "text": " What happens if you spend more money than you have? Check for overdraft charges, declined transaction fees, and optional overdraft protection.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "ATM fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Can you withdraw cash for free? Look for charges when using ATMs outside the bank's network and whether the bank reimburses those fees.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Minimum balance requirements:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the account require a minimum opening deposit or ongoing balance?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Transaction and service fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Check for fees associated with wire transfers, paper statements, replacement debit cards, cashier's checks, and foreign transactions.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Direct deposit requirements:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the bank require regular deposits to keep the account free or qualify for advertised benefits?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "FDIC or NCUA insurance:",
+            "type": "strong"
+          },
+          {
+            "text": " Verify that deposits are insured by the FDIC (banks) or NCUA (federally insured credit unions), subject to applicable limits.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Access to your money:",
+            "type": "strong"
+          },
+          {
+            "text": " Review ATM availability, mobile banking features, mobile check deposits, funds availability policies, and daily withdrawal limits.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "9. ",
+            "type": "text"
+          },
+          {
+            "text": "Interest and rewards:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the account earn interest or offer rewards? If so, are there conditions or limits?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "10. ",
+            "type": "text"
+          },
+          {
+            "text": "Account closure and inactivity:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether the institution charges fees for inactivity, closing the account early, or leaving it unused.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Important distinction:",
+            "type": "strong"
+          },
+          {
+            "text": " In the U.S., an account advertised specifically as “free” or “no cost” generally cannot impose monthly service fees or minimum-balance fees. However, it can still charge certain incidental fees, including overdraft and out-of-network ATM fees. Consumer Financial Protection Bureau+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Before opening the account, read the bank's fee schedule and deposit account agreement, not just the advertisement. Pay particular attention to overdraft policies, ATM charges, balance requirements, and any conditions that could lead to unexpected costs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

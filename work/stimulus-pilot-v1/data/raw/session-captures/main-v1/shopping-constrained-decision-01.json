@@ -1,0 +1,149 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-constrained-decision-01",
+  "prompt": "Two appliances cost the same, but one has a better warranty and the other uses less energy. How should a buyer choose?",
+  "collected_at": "2026-11-05T03:09:54.478Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:10:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A buyer should compare the ",
+            "type": "text"
+          },
+          {
+            "text": "long-term costs and benefits",
+            "type": "strong"
+          },
+          {
+            "text": " of both appliances rather than focusing only on the purchase price.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Better warranty:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Offers greater protection against repair costs and may provide peace of mind if the appliance breaks down.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Lower energy consumption:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Reduces electricity bills over time and is more environmentally friendly.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Reliability:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Consider customer reviews, expected lifespan, and how likely the appliance is to need repairs.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Total cost of ownership:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Estimate energy expenses and potential repair costs over the appliance's expected lifespan.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best choice:",
+            "type": "strong"
+          },
+          {
+            "text": " If the energy-efficient appliance saves a significant amount of money over time, it may be the better investment. However, if repairs are likely to be expensive and the warranty provides strong coverage, the appliance with the better warranty may be preferable.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The buyer should choose whichever offers the ",
+            "type": "text"
+          },
+          {
+            "text": "greatest long-term value",
+            "type": "strong"
+          },
+          {
+            "text": " based on their needs and priorities.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

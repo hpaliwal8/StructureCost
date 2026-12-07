@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading practice · What the Structure Costs</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<header><div class="mast"><span class="book" aria-hidden="true"></span><span>What the Structure Costs</span></div><span id="progress">Practice session</span></header>
+<main>
+<p id="notice" role="status"></p>
+<section id="setup">
+<h1 tabindex="-1">Reading practice</h1>
+<p class="intro">Read a question, find the detail in the passage, and submit your answer. After each task, you’ll record how you found it and how much effort it took.</p>
+<form id="setup-form">
+<div class="fields"><div><label for="scope">Practice tasks</label><select id="scope" name="scope"><option value="all">All three tasks</option></select></div>
+<div><label for="schedule">Assigned schedule</label><select id="schedule" name="schedule"><option>A</option><option>B</option></select></div></div>
+<button>Continue</button>
+</form>
+</section>
+<section id="ready" hidden><h1 tabindex="-1">Ready to read?</h1>
+<p class="intro">Starting the task opens the question and passage and starts the timer. Submit your answer when you’re finished.</p><button id="start">Start task</button></section>
+<section id="read" hidden><h1 id="question" tabindex="-1"></h1>
+<a class="jump" href="#answer">Go to answer</a>
+<article id="passage" aria-label="Passage"></article>
+<form id="answer-form"><label for="answer">Your answer</label><textarea id="answer" name="answer" rows="2" required></textarea>
+<div class="actions"><button>Submit answer</button><button type="button" id="unable" class="secondary">Couldn’t find it</button></div></form></section>
+<section id="reflect" hidden><h1 tabindex="-1">How did you find your answer?</h1>
+<form id="reflection-form"><label for="strategy">Navigation strategy</label>
+<textarea id="strategy" name="strategy" required rows="2" aria-describedby="strategy-hint"></textarea>
+<p class="hint" id="strategy-hint">Describe how you moved through the passage or what you tried.</p>
+<label for="effort">How much effort did this task take?</label>
+<select id="effort" required name="effort"><option value="">Choose a rating</option><option value="1">1 · Very little</option><option value="2">2 · Little</option><option value="3">3 · Moderate</option><option value="4">4 · High</option><option value="5">5 · Very high</option></select>
+<button>Save and continue</button></form></section>
+<section id="handoff" hidden><h1 tabindex="-1">Reading complete</h1><p class="intro">All responses are saved for this session. Pass the device to the facilitator for scoring.</p><button id="grade-start">Open scoring</button></section>
+<section id="grade" hidden><h1 tabindex="-1">Score the response</h1><p id="grade-question" class="lead"></p>
+<dl><dt>Recorded answer</dt><dd id="given"></dd><dt>Answer key</dt><dd id="key"></dd><dt>Scoring rule</dt><dd id="rule"></dd></dl>
+<form id="grade-form"><label for="score">Facilitator score</label><select id="score" name="score" required></select><button>Save score</button></form></section>
+<section id="finish" hidden><h1 tabindex="-1">Session complete</h1><p class="intro" id="result"></p>
+<div class="actions"><button id="download">Download session JSON</button><button id="again" hidden class="secondary">New practice session</button></div></section>
+<noscript>This runner requires JavaScript to display tasks and record responses.</noscript>
+</main>
+<script type="application/json" id="dataset"><!--DATA--></script>
+<script><!--RENDERER--></script>
+<script><!--APP--></script>
+</body></html>

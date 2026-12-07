@@ -1,0 +1,166 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-rules-interpretation-01",
+  "prompt": "What should a student check in a course syllabus before submitting a late assignment?",
+  "collected_at": "2026-11-05T02:53:18.382Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:50:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before submitting a late assignment, a student should check the course syllabus for the ",
+            "type": "text"
+          },
+          {
+            "text": "late submission policy",
+            "type": "strong"
+          },
+          {
+            "text": ", including:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Late penalties:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How many points or what percentage of the grade will be deducted for submitting late?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Submission deadlines:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Is there a grace period or a final cutoff date after which assignments are no longer accepted?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Extension policies:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Can students request an extension, and what reasons are considered acceptable?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Instructor communication:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does the student need to notify the instructor or obtain permission before submitting late?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Submission instructions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Should late assignments be submitted through the usual online platform or by another method?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Exceptions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are there special policies for illness, emergencies, or other extenuating circumstances?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most importantly:",
+            "type": "strong"
+          },
+          {
+            "text": " The student should confirm that the assignment can still be accepted and understand how submitting it late will affect their grade. If anything is unclear, they should contact the instructor before submitting.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

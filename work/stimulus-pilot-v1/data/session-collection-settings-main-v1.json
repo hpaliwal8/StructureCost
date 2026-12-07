@@ -1,0 +1,20 @@
+{
+  "settings_version": "session-collection-settings-v1",
+  "status": "frozen",
+  "corpus_version": "corpus-main-v1",
+  "source": "chatgpt_web_session",
+  "product": "ChatGPT",
+  "interface": "web",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "browser": "Google Chrome 156.0.8078.80",
+  "operating_system": "macOS 26.5.2 (25F84)",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "conversation_context": "fresh_temporary_unpersonalized_chat",
+  "response_selection": "first_complete_response",
+  "capture_method": "chatgpt_session_semantic_dom_v1",
+  "timezone": "America/New_York"
+}

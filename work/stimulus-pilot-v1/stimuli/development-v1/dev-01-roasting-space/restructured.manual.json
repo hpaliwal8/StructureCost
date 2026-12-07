@@ -1,0 +1,481 @@
+{
+  "blocks": [
+    {
+      "segments": [
+        {
+          "text": "Roasted vegetables usually turn out soggy because they ",
+          "type": "text"
+        },
+        {
+          "text": "steam instead of roast",
+          "type": "strong"
+        },
+        {
+          "text": ". For golden, crispy edges, the key is high heat, enough space, and controlling moisture.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "segments": [
+        {
+          "text": "Why vegetables turn out soggy",
+          "type": "text"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "items": [
+        {
+          "blocks": [
+            {
+              "segments": [
+                {
+                  "text": "Overcrowding the pan:",
+                  "type": "strong"
+                },
+                {
+                  "text": " Vegetables release moisture as they cook. When packed together, steam gets trapped, preventing browning.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "segments": [
+                {
+                  "text": "Oven temperature is too low:",
+                  "type": "strong"
+                },
+                {
+                  "text": " Low heat softens vegetables without creating much caramelization.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "segments": [
+                {
+                  "text": "Too much moisture:",
+                  "type": "strong"
+                },
+                {
+                  "text": " Wet vegetables, especially zucchini, mushrooms, and broccoli, release water during roasting.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "segments": [
+                {
+                  "text": "Too much oil:",
+                  "type": "strong"
+                },
+                {
+                  "text": " Excess oil can make vegetables greasy and soft rather than crisp.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ]
+        },
+        {
+          "blocks": [
+            {
+              "segments": [
+                {
+                  "text": "Uneven cutting:",
+                  "type": "strong"
+                },
+                {
+                  "text": " Smaller pieces overcook before larger pieces develop browned edges.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ]
+        }
+      ],
+      "ordered": false,
+      "start": 1,
+      "type": "list"
+    },
+    {
+      "level": 2,
+      "segments": [
+        {
+          "text": "How to get beautifully browned vegetables",
+          "type": "text"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Open Spiced Roasted Vegetables With Creamy Tahini",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Add to Favorites",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "segments": [
+        {
+          "text": "1. Roast at 425–450°F (220–230°C)",
+          "type": "strong"
+        }
+      ],
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "segments": [
+        {
+          "text": "High heat helps moisture evaporate quickly and promotes browning.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Open Baker's Secret Set of 3 Cookie Sheet Diamond Texture",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Add to Favorites",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "segments": [
+        {
+          "text": "2. Give vegetables room",
+          "type": "strong"
+        }
+      ],
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "segments": [
+        {
+          "text": "Spread them in a single layer with space between pieces. Use two baking sheets if necessary.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Open Broccoli Casserole Recipe: Avoid Soup Texture with Smart Spice Pairings",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Add to Favorites",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "segments": [
+        {
+          "text": "3. Dry vegetables thoroughly",
+          "type": "strong"
+        }
+      ],
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "segments": [
+        {
+          "text": "After washing, pat them dry. Surface water must evaporate before browning can begin.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Open Best Roasted Cauliflower Recipe - How to Cook Cauliflower",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "checked": null,
+      "disabled": false,
+      "name": "Add to Favorites",
+      "role": "button",
+      "type": "control",
+      "value": null,
+      "value_max": null,
+      "value_min": null
+    },
+    {
+      "segments": [
+        {
+          "text": "4. Use a metal baking sheet",
+          "type": "strong"
+        }
+      ],
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "segments": [
+        {
+          "text": "A bare metal sheet promotes good browning. Avoid deep dishes that trap moisture.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "segments": [
+        {
+          "text": "Quick roasting guide",
+          "type": "text"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "header_rows": 1,
+      "rows": [
+        [
+          [
+            {
+              "text": "Vegetable",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "Temperature",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "Approximate time",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Broccoli",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "425°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "20–25 min",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Cauliflower",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "425°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "25–30 min",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Carrots",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "425°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "25–35 min",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Brussels sprouts",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "425°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "20–30 min",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Zucchini",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "450°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "12–18 min",
+              "type": "text"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Potatoes",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "425°F",
+              "type": "text"
+            }
+          ],
+          [
+            {
+              "text": "30–40 min",
+              "type": "text"
+            }
+          ]
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "segments": [
+        {
+          "text": "Times vary depending on how large you cut the pieces.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "segments": [
+        {
+          "text": "Extra tip:",
+          "type": "strong"
+        },
+        {
+          "text": " Preheat your baking sheet in the oven before adding the vegetables. The hot surface helps them start browning immediately. Just be careful when adding oil-coated vegetables to the hot pan.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    },
+    {
+      "segments": [
+        {
+          "text": "The biggest game changer:",
+          "type": "strong"
+        },
+        {
+          "text": " Don't overcrowd the pan. Even perfectly seasoned vegetables will struggle to brown if they're sitting in a puddle of their own moisture.",
+          "type": "text"
+        }
+      ],
+      "type": "paragraph"
+    }
+  ],
+  "version": "chatgpt-session-semantic-dom-v1"
+}

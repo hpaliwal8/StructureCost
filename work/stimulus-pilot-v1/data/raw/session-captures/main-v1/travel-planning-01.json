@@ -1,0 +1,489 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-planning-01",
+  "prompt": "How can someone plan a three-day city trip without scheduling every hour?",
+  "collected_at": "2026-11-05T02:30:49.358Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:52:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The best way to plan a three-day city trip without scheduling every hour is to use a ",
+            "type": "text"
+          },
+          {
+            "text": "flexible itinerary",
+            "type": "strong"
+          },
+          {
+            "text": ": decide on a few must-see experiences, group activities by neighborhood, and leave plenty of room for spontaneous discoveries.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The goal is to have enough structure to avoid wasting time, but enough freedom to actually enjoy the city.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Give each day a loose theme",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Instead of planning everything by the clock, organize the trip around a general focus.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Lyon Sehenswürdigkeiten ᐅ Unsere 22 Tipps",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Day 1 — Explore and get oriented",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Wander the city center, visit one major landmark, stop at a café, and explore the streets around your accommodation.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open First Friday with San Jose Jazz | San José Museum of Art",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Day 2 — Main attractions and local culture",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Visit a museum or famous attraction, explore an interesting neighborhood, and enjoy a memorable dinner.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Weekly Markets in Almeria | Visiting Almeria",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Day 3 — Discover and unwind",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Visit a market, stroll through a park, shop locally, or revisit a favorite neighborhood before leaving.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Use the 1–2–1 rule",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For each day, choose:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "1 must-do activity",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " — something you definitely want to experience.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "2 optional activities",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " — nearby places to visit if you feel like it.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "1 flexible period",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " — several hours with nothing planned.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "This prevents the itinerary from becoming a checklist.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Organize by neighborhood, not by hour",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose one or two nearby areas to explore each day. This reduces unnecessary travel and leaves more time for wandering, eating, and discovering unexpected places.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, rather than crossing the city three times to visit different attractions, spend a morning exploring one neighborhood and an afternoon in an adjacent area.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Plan in broad time blocks",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's what a flexible day might look like:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Example: Day 2",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Only one fixed booking",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Morning — Museum visit",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Fixed: 10:00 AM entry ticket",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Midday — Lunch and wandering",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Flexible: Find a café near the museum",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Afternoon — Choose your adventure",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Optional: Park, shopping street, or another gallery",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Evening — Dinner and relaxation",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Flexible: Try a recommended restaurant or return to a favorite spot",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Book only what really needs booking",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Reserve accommodation, popular attractions with timed entry, and any special experiences you don't want to miss. Leave ordinary meals, walks, shopping, and casual sightseeing open.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Also, keep a short list of rainy-day alternatives so bad weather doesn't require rebuilding the itinerary.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Leave breathing room",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try planning only about ",
+            "type": "text"
+          },
+          {
+            "text": "60–70% of your available time",
+            "type": "strong"
+          },
+          {
+            "text": ", with the remaining 30–40% available for transport, breaks, surprises, and spontaneous experiences. justgoguides.com+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A short five-minute review each evening is enough to decide what matters most the following day.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key principle:",
+            "type": "strong"
+          },
+          {
+            "text": " Plan the essentials, not every moment. A successful three-day city trip isn't about seeing everything—it's about enjoying the places you do visit without feeling rushed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

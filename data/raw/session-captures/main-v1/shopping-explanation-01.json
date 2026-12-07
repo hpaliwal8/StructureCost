@@ -1,0 +1,473 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-explanation-01",
+  "prompt": "Why can two products with similar descriptions have very different warranties?",
+  "collected_at": "2026-11-05T03:06:14.487Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:06:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Two products with similar descriptions can have very different warranties because ",
+            "type": "text"
+          },
+          {
+            "text": "a warranty reflects more than just the product’s features.",
+            "type": "strong"
+          },
+          {
+            "text": " It also reflects the manufacturer's confidence in durability, business strategy, expected repair costs, and willingness to take on risk.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the main reasons:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Differences in quality and durability:",
+            "type": "strong"
+          },
+          {
+            "text": " Two products may have similar specifications but use different materials, components, or manufacturing processes. A manufacturer that expects fewer failures may offer a longer warranty.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Manufacturer confidence:",
+            "type": "strong"
+          },
+          {
+            "text": " Companies with extensive reliability testing and low historical failure rates may feel more comfortable offering longer warranties.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Marketing and competitive strategy:",
+            "type": "strong"
+          },
+          {
+            "text": " Some brands offer longer warranties to attract customers, justify higher prices, or build trust. A shorter warranty doesn't automatically mean lower quality.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Cost of repairs and replacements:",
+            "type": "strong"
+          },
+          {
+            "text": " If a product is inexpensive to repair or replace, a company may offer generous coverage. Products with costly components or labor-intensive repairs may have more limited protection.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Different warranty terms:",
+            "type": "strong"
+          },
+          {
+            "text": " A five-year warranty isn't necessarily better than a two-year warranty. The longer warranty might cover only certain components, exclude labor, or require the customer to pay shipping costs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Different business models:",
+            "type": "strong"
+          },
+          {
+            "text": " Some manufacturers build the expected cost of warranty claims into the purchase price. Others keep prices lower by limiting warranty coverage.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Imagine two washing machines with nearly identical descriptions:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Feature",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Product A",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Product B",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Capacity",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "4.5 cu. ft.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "4.5 cu. ft.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Energy efficiency",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "High",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "High",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Features",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Similar",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Similar",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Warranty",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1 year",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "5 years",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Coverage",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Parts and labor",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1 year parts and labor; 5 years on motor only",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Although Product B advertises a five-year warranty, its broader protection may be nearly identical to Product A's.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "What should you look for?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "When comparing warranties, pay particular attention to:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Duration:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How long does coverage last?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Coverage:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Which parts, defects, and failures are included?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Exclusions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " What situations or types of damage aren't covered?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Repair costs:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Are parts, labor, and shipping included?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Claim process:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How easy is it to obtain warranty service?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Company reliability:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Is the manufacturer likely to honor its commitments?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Bottom line",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Similar product descriptions don't necessarily mean similar product quality, reliability, or manufacturer support.",
+            "type": "strong"
+          },
+          {
+            "text": " A warranty is partly a reflection of expected performance and partly a business decision.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The most important thing is not simply which product has the longer warranty, but ",
+            "type": "text"
+          },
+          {
+            "text": "which warranty provides better protection against the problems you're most likely to encounter.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

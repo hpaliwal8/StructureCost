@@ -1,0 +1,181 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-scenario-response-01",
+  "prompt": "What should someone do when a coworker asks for urgent help while they are finishing their own deadline?",
+  "collected_at": "2026-11-05T02:58:54.223Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:57:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a coworker asks for urgent help while someone is finishing their own deadline, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "balance teamwork with personal responsibilities through clear communication and prioritization.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here’s what they should do:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Assess the urgency:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Ask the coworker what they need and how time-sensitive the issue is.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prioritize responsibilities:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Consider whether helping immediately would jeopardize their own deadline.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Communicate honestly:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Explain their current workload and deadline respectfully.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Offer reasonable support:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If possible, provide quick guidance, suggest another colleague, or offer to help after completing their task.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Involve a supervisor if necessary:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If both tasks are critical, ask a manager to help determine priorities.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Example response:",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "blocks": [
+          {
+            "segments": [
+              {
+                "text": "\"I'd be happy to help, but I'm currently finishing a task with an important deadline. Can you tell me how urgent your issue is? If it's something quick, I can try to assist now. Otherwise, I can help as soon as I finish.\"",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          }
+        ],
+        "type": "quote"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " A good employee should be supportive and cooperative without neglecting their own responsibilities. The goal is to demonstrate ",
+            "type": "text"
+          },
+          {
+            "text": "teamwork, time management, communication, and problem-solving skills.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

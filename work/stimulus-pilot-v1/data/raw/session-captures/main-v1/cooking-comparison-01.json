@@ -1,0 +1,476 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-comparison-01",
+  "prompt": "What are the practical differences between cooking rice on a stove and using a rice cooker?",
+  "collected_at": "2026-11-05T02:24:42.165Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:34:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Both stovetop cooking and rice cookers can make excellent rice. The biggest practical difference is ",
+            "type": "text"
+          },
+          {
+            "text": "how much attention and consistency you get for the effort",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A stove gives you more control, while a rice cooker makes the process more automatic and forgiving.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Stovetop vs. rice cooker",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Slobodna Dalmacija - Kako se pravilno kuha riža? Mnogi griješe u istoj stvari: evo što je najvažnije, postupite ovako i bit će savršena",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Stovetop",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "More control, less equipment",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Best Rice Cookers for Home Cooks (2026)",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Rice cooker",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "More convenience, consistent results",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Factor",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Stove",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Rice cooker",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Hands-on effort",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Requires monitoring heat and timing",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Mostly set-and-forget",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Cooking time",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Typically 15–25 minutes for white rice",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Typically 20–40 minutes, depending on model",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Consistency",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Depends on technique",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "More repeatable",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Texture control",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Easy to adjust with practice",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Automatic, sometimes adjustable",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Burning risk",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Higher if heat is too strong",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Lower, but not zero",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Keeping rice warm",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Requires attention",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Usually automatic",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Cleanup",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "One pot and lid",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Removable inner pot and lid components",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Cost",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "No extra appliance if you own a pot",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Extra purchase and counter space",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "The biggest differences in everyday use",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. A rice cooker needs much less attention.",
+            "type": "strong"
+          },
+          {
+            "text": " With the stove, you bring water to a boil, lower the heat, cover the pot, and monitor timing. A rice cooker automatically manages the heating cycle and switches to warming when the rice is done.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Rice cookers are more consistent.",
+            "type": "strong"
+          },
+          {
+            "text": " On a stove, slight differences in burner strength, pot thickness, or lid fit can change the results. A rice cooker reduces those variables, which is especially useful if you cook rice frequently.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. The texture can be equally good.",
+            "type": "strong"
+          },
+          {
+            "text": " A properly used stove can produce rice just as fluffy as a rice cooker. Higher-end rice cookers may have an advantage for specialized textures, particularly with short-grain or sushi rice, but they're not automatically better.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. Rice cookers are especially convenient for meal timing.",
+            "type": "strong"
+          },
+          {
+            "text": " If your chicken or vegetables take longer than expected, the rice cooker can keep the rice warm without you needing to manage another burner. Cooked rice shouldn't be left at room temperature for extended periods; use a proper keep-warm setting or refrigerate promptly.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. Stovetop cooking is more versatile.",
+            "type": "strong"
+          },
+          {
+            "text": " A saucepan works for rice, soups, sauces, and many other dishes. It's also easier to toast rice in oil, sauté aromatics, or make pilaf-style dishes in the same pan.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Which should you choose?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose the stove if…",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You cook rice occasionally, want to save money or counter space, and don't mind paying attention to the pot.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose a rice cooker if…",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You make rice several times a week, prepare multiple dishes simultaneously, or want consistent rice without thinking about it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "My recommendation:",
+            "type": "strong"
+          },
+          {
+            "text": " If you eat rice three or more times per week, even a basic rice cooker is often worth having. If you only make rice once or twice a month, a good saucepan is probably all you need.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "One thing worth knowing: ",
+            "type": "text"
+          },
+          {
+            "text": "a rice cooker doesn't necessarily make rice faster.",
+            "type": "strong"
+          },
+          {
+            "text": " Its main advantage is that you don't have to supervise the cooking, not that it cuts cooking time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-scenario-response-01",
+  "prompt": "What should someone do if they arrive at a hotel several hours before check-in with their luggage?",
+  "collected_at": "2026-11-05T02:35:04.209Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:07:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If someone arrives at a hotel several hours before check-in, the best thing to do is ",
+            "type": "text"
+          },
+          {
+            "text": "go directly to the hotel and ask the front desk to store their luggage.",
+            "type": "strong"
+          },
+          {
+            "text": " This is very common, and most hotels are accustomed to helping guests who arrive early.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here’s what I recommend:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Ask about early check-in.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Even if the official check-in time is 3 or 4 PM, a room might already be available. Some hotels offer early check-in for free, while others charge a fee.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Ask the hotel to hold your luggage.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If the room isn't ready, most hotels will store your bags at the front desk or with the bell desk, often free of charge.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Enjoy the area without your bags.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Go sightseeing, have breakfast or lunch, visit a café, or explore nearby shops.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Ask about hotel amenities.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Some hotels allow guests to use the lobby, restaurant, pool, gym, or other facilities before checking in.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Return when the room is ready.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Some hotels can even send a text when your room becomes available.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "What to say at the front desk",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "\"Hi! I have a reservation for today, but I arrived a little early. I was wondering if early check-in is possible. If not, would you be able to hold my luggage until my room is ready?\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Keep passports, medications, valuables, electronics, and other essentials with you rather than leaving them in stored luggage.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " There's usually no need to carry luggage around for hours or pay for a separate storage service. Most hotels will happily hold it until check-in, although it's worth confirming their policy in advance, especially at smaller hotels or vacation rentals.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

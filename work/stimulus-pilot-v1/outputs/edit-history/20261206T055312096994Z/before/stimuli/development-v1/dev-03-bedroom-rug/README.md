@@ -1,0 +1,45 @@
+# Quieter rented bedroom: manual editing template
+
+Status: **Awaiting your structural edits.** The original and manual JSON files currently contain identical semantic blocks.
+
+Source: `home-improvement-01` from the frozen `corpus-main-v1-amendment-1` corpus. The frozen analyzer counts 656 source words. This is a development case, not a finalized participant stimulus.
+
+## Task and answer
+
+**Participant question:** What approximate price range does this answer give for adding a thick rug and rug pad?
+
+**Answer key:** $50–$150 or more.
+
+**Scoring rule:** Require the $50 lower amount and $150 upper reference; preserve the plus/open-ended qualification. Record answers omitting the plus qualification separately during task piloting.
+
+**Exact target for the tool:** `$50–$150+`
+
+The answer evidence is at `/blocks/18/segments/0`. It is below a section label; the label itself does not contain the answer. Treat the question as finding information in the captured answer, not as current product, price, or software guidance.
+
+## Make the structural edits
+
+Open [restructured.manual.json](restructured.manual.json). Find each label below and change its enclosing block from `"type": "paragraph"` to `"type": "heading"`, adding `"level": 3` to that same block. Preserve the entire `segments` array, including each segment's `"type": "strong"`. Edit all the peer labels listed here, including those unrelated to the task.
+
+| Block pointer | Existing label |
+| --- | --- |
+| `/blocks/5` | 1. Seal gaps around the door |
+| `/blocks/11` | 2. Hang heavy curtains |
+| `/blocks/16` | 3. Add a thick rug and rug pad |
+| `/blocks/21` | 4. Put a full bookcase against a shared wall |
+| `/blocks/26` | 5. Use a white-noise machine or fan |
+| `/blocks/32` | 6. Try freestanding acoustic panels |
+| `/blocks/37` | 7. Rearrange your furniture |
+
+These labels sit beneath the existing h2, **7 renter-friendly ways to quiet your bedroom**. Leave that h2 and every other block unchanged. Keep all words, punctuation, links, controls, and order intact. Changing a segment's type is not the requested edit; change only the enclosing block type and add its heading level.
+
+The baseline is available as [original.semantic.json](original.semantic.json) and [original.md](original.md). The complete task definition is in [task.json](task.json). Its question, answer, source identity, and edit plan are pinned by `selection.json`; review status and review notes can be updated after review.
+
+## Validate
+
+From the development workspace root, run:
+
+```bash
+PYTHONPATH=src python3 -m structure_costs.prepare_pilot --check
+```
+
+The command checks the source, exact preservation, permitted edits, and target uniqueness. It reports `awaiting_manual_edit`, `partially_edited`, or `ready_for_manual_review`. Even the last status still requires human review and NVDA validation before participant use. Once all three cases have complete edits, follow the workspace README to export the pairs.

@@ -1,0 +1,851 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-planning-01",
+  "prompt": "How can someone plan a monthly budget when their income changes from week to week?",
+  "collected_at": "2026-10-24T16:33:54-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "version": "chatgpt-session-semantic-dom-v1",
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When someone's income changes from week to week, the best approach is to create a ",
+            "type": "text"
+          },
+          {
+            "text": "flexible monthly budget based on a conservative income estimate",
+            "type": "strong"
+          },
+          {
+            "text": ", rather than assuming they'll earn the same amount every month.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The goal is to cover essential expenses during slower weeks while making good use of extra income during better weeks.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Estimate a realistic monthly income",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Start by reviewing earnings from the past 3–6 months. Identify the lowest, highest, and average monthly take-home income.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Income measure",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Amount",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Lowest monthly income",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$2,000",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Average monthly income",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$2,800",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Highest monthly income",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$3,600",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "In this situation, someone might build their essential budget around ",
+            "type": "text"
+          },
+          {
+            "text": "$2,000 per month",
+            "type": "strong"
+          },
+          {
+            "text": ", rather than relying on the $2,800 average.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This helps prevent overspending when earnings drop.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Separate expenses into priorities",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Divide expenses into three categories:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Essentials:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Rent, groceries, utilities, transportation, insurance, and minimum debt payments.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Flexible spending:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Entertainment, dining out, shopping, and subscriptions.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Savings and goals:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Emergency savings, irregular bills, retirement, and extra debt payments.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Prioritize essentials first. If essential expenses exceed the lowest realistic monthly income, identify which costs can be reduced or how to cover the difference during slower months.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Create a flexible budget",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's an example using a conservative monthly income of $2,000.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Example monthly budget",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative budget allocation for a $2,000 conservative monthly income",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Debt minimums",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Flexible spending",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Food",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Housing",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Savings",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Transportation",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Utilities and phone",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "type": "control",
+        "role": "button",
+        "name": "Chart options",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Category",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Budget",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Housing",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$800",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Food",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$300",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Utilities and phone",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$150",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Transportation",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$200",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Minimum debt payments",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$150",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Savings",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$200",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Flexible spending",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "$200",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Total",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "$2,000",
+                "type": "strong"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "This is only an example. Actual amounts should reflect the person's living costs and income.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Decide what to do with extra income",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "When earnings exceed the conservative budget, distribute the extra money intentionally.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, if someone earns $2,800 instead of $2,000, they have an additional $800 to allocate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Extra income allocation calculator",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Extra income this month",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "$800",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "type": "control",
+        "role": "slider",
+        "name": "Slider",
+        "value": "800",
+        "value_min": "0",
+        "value_max": "2000",
+        "disabled": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Income buffer",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "50% of extra income",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "$400",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Emergency savings or debt repayment",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "30% of extra income",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "$240",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Personal spending",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "20% of extra income",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "$160",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The percentages are adjustable in real life. Someone without much savings may want to put an even larger share into their income buffer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Build an income buffer",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "An income buffer is especially valuable for freelancers, gig workers, commission-based employees, and anyone with irregular earnings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A practical approach is to aim for:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "First goal:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Save enough to cover one month of essential expenses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Next goal:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Build toward 3–6 months of essential expenses, or more if income is highly unpredictable.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, if essential monthly expenses are $1,600, the first buffer target would be $1,600.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This money helps cover bills when income temporarily drops.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Check the budget every week",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Instead of waiting until the end of the month, spend 10–15 minutes reviewing finances each week.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Check how much money came in, which bills are due before the next expected payment, and how much is available for groceries and other spending. During high-income weeks, set aside money for upcoming bills rather than treating everything left in the bank as spendable.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If income is self-employed or untaxed, remember to set aside money for taxes before allocating take-home income.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "7. Consider using a separate bills account",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A simple system is to maintain two accounts: one for fixed bills and another for everyday spending.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Deposit enough into the bills account to cover rent, utilities, insurance, and other predictable obligations. Use the spending account for flexible purchases.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Over time, the goal is to build enough of a buffer that bills can be paid on their usual schedule, regardless of which week income arrives.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key principle:",
+            "type": "strong"
+          },
+          {
+            "text": " Budget based on what you can reliably earn, not what you hope to earn. Use better-income weeks to prepare for slower ones.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A helpful way to get started is to answer one question: ",
+            "type": "text"
+          },
+          {
+            "text": "Does the person's income fluctuate a little each week, or does it sometimes drop dramatically (for example, from $1,000 one week to $200 the next)?",
+            "type": "strong"
+          },
+          {
+            "text": " The best budgeting approach depends on how unpredictable the income is.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ]
+  }
+}

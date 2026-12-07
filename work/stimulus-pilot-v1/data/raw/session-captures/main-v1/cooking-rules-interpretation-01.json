@@ -1,0 +1,386 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-rules-interpretation-01",
+  "prompt": "How should storage instructions on packaged food be interpreted after the package has been opened?",
+  "collected_at": "2026-11-05T02:28:31.222Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:48:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Storage instructions on packaged food should generally be interpreted as applying to the ",
+            "type": "text"
+          },
+          {
+            "text": "unopened package unless the label specifically says otherwise",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Once a package is opened, the storage requirements and safe shelf life may change because the food is exposed to air, moisture, microorganisms, and handling.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "How to interpret common instructions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Label instruction",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Before opening",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "After opening",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Store in a cool, dry place",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Keep at room temperature, away from heat and moisture.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "May still be stored at room temperature if the food is shelf-stable after opening, such as dry pasta or crackers.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Refrigerate after opening",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Follow unopened storage instructions.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Refrigeration is required once opened.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Keep refrigerated",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Refrigerate.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Continue refrigerating after opening.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Keep frozen",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Keep frozen.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Follow any thawing and opened-package instructions.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Once opened, consume within 3 days",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Follow unopened storage and date instructions.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use within 3 days, under the storage conditions specified.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Store below 25°C",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Keep below 25°C.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "This temperature limit doesn't necessarily establish how long the food remains safe after opening.",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Important distinction: Best-before and use-by dates",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A ",
+            "type": "text"
+          },
+          {
+            "text": "best-before date",
+            "type": "strong"
+          },
+          {
+            "text": " usually refers to quality under the specified storage conditions, typically with the packaging intact. Opening can shorten the period during which the food retains its quality.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A ",
+            "type": "text"
+          },
+          {
+            "text": "use-by date",
+            "type": "strong"
+          },
+          {
+            "text": ", where used as a safety-related date, should not be treated as permission to keep an opened food until that date. An instruction such as \"refrigerate after opening and use within 3 days\" may impose a much shorter limit.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "In the United States, most printed \"use by\" dates are quality dates rather than strict safety deadlines; infant formula is an important exception. FDA+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "What if there are no instructions for after opening?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Use the food's characteristics to determine appropriate storage:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Dry, shelf-stable foods:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Reseal tightly and store in a cool, dry location, unless the label says otherwise.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Moist or perishable foods:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Refrigerate promptly and follow food-specific storage recommendations.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Previously sealed or canned foods:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Do not assume they remain shelf-stable after opening.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Refrigerated foods:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Keep at 40°F (4°C) or below, and observe the shorter storage times that may apply after opening. FDA+1",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Opening a package does not automatically invalidate every storage instruction, but it can change both the required storage conditions and the food's safe storage duration. An instruction such as \"store in a cool, dry place\" should not automatically be interpreted as permission to store the opened product at room temperature indefinitely.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If you tell me the ",
+            "type": "text"
+          },
+          {
+            "text": "exact wording on the package and what food it contains",
+            "type": "strong"
+          },
+          {
+            "text": ", I can help determine whether the instruction applies after opening.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

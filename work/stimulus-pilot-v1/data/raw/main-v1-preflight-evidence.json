@@ -1,0 +1,10 @@
+{
+  "preflight_version": "chatgpt-session-preflight-v1",
+  "verified_at": "2026-11-04T01:21:44.830Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized"
+}

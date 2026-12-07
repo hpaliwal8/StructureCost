@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading practice · What the Structure Costs</title>
+<style>:root { color-scheme: light; font: 100%/1.55 "Atkinson Hyperlegible Next", "Segoe UI", Arial, sans-serif; color: #202e31; background: #faf9f5; --ink: #174e48; --rule: #c9d4ce; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem clamp(1rem,6vw,5rem); border-block-end: 1px solid var(--rule); background: #f2f3ec; font-size: .9rem; }
+.mast { display: flex; align-items: center; gap: .7rem; font-weight: 700; }
+.book { width: 1rem; height: 1.24rem; border: 2px solid var(--ink); border-inline-start-width: 5px; border-radius: 2px; }
+#progress { color: #465e57; text-align: end; }
+main { max-width: 49rem; margin-inline: auto; padding: clamp(1.5rem,6vw,4.5rem) 1.2rem 5rem; }
+h1 { font: 500 clamp(2rem,5vw,3.35rem)/1.12 "Source Serif 4", Georgia, serif; letter-spacing: -.03em; margin: 0 0 1.4rem; text-wrap: pretty; }
+#question { font-size: clamp(1.65rem,3.5vw,2.5rem); }
+.intro,.lead { font-size: 1.14rem; max-width: 56ch; }
+form { margin-block-start: 2rem; }
+.fields { display: flex; flex-wrap: wrap; gap: 1rem; }
+.fields > div { flex: 1 1 12rem; }
+label, dt { display: block; font-weight: 650; margin-block: .8rem .35rem; }
+select, textarea { color: inherit; background: white; border: 1px solid #818f88; border-radius: .35rem; padding: .65rem; width: 100%; font: inherit; }
+textarea { resize: vertical; vertical-align: top; }
+button { line-height: 1.4; font-family: inherit; font-size: 1rem; font-weight: 650; background: var(--ink); color: white; border: 1px solid var(--ink); border-radius: .4rem; padding: .7rem 1.1rem; min-height: 44px; cursor: pointer; }
+form > button, .actions, .intro + button { margin-block-start: 1.4rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.secondary { background: transparent; color: var(--ink); }
+a { color: var(--ink); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid #906216; outline-offset: 3px; }
+h1:focus { outline: none; }
+#notice:not(:empty) { padding: .8rem 1rem; background: #fff0ca; }
+#notice:empty { margin: 0; }
+.hint { font-size: .92rem; margin-block-start: .35rem; color: #44534c; }
+dl, article { border-block: 1px solid var(--rule); padding-block: 1.3rem; }
+dd { margin: 0 0 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+article { margin-block: 1.3rem 2rem; font-size: 1.06rem; line-height: 1.65; overflow-wrap: anywhere; }
+article p, article .peer { display: block; margin: 0 0 1em; padding: 0; font: inherit; letter-spacing: inherit; color: inherit; white-space: pre-wrap; }
+article strong { font-weight: 700; }
+article :is(h1,h2,h3,h4,h5,h6):not(.peer) { font-family: inherit; font-size: 1.3em; font-weight: 650; letter-spacing: normal; line-height: 1.35; margin: 1.5em 0 .65em; white-space: pre-wrap; }
+article li > p { margin-block-end: .3em; }
+article ul, article ol { padding-inline-start: 1.65em; }
+article .table-scroll { overflow: auto; margin-block: 1rem; }
+article table { border-collapse: collapse; text-align: left; width: 100%; font-size: .94em; }
+article th, article td { border: 1px solid var(--rule); padding: .5em .65em; }
+article th { background: #edf0e8; }
+.captured-control { margin-block: .5rem; }
+.captured-control button { font-size: .9rem; font-weight: 400; text-align: start; color: var(--ink); background: #edf1ed; border-color: var(--rule); padding: .35rem .7rem; max-width: 100%; overflow-wrap: anywhere; }
+.captured-control label { cursor: pointer; font-weight: 500; }
+</style>
+</head>
+<body>
+<header><div class="mast"><span class="book" aria-hidden="true"></span><span>What the Structure Costs</span></div><span id="progress">Practice session</span></header>
+<main>
+<p id="notice" role="status"></p>
+<section id="setup">
+<h1 tabindex="-1">Reading practice</h1>
+<p class="intro">Read a question, find the detail in the passage, and submit your answer. After each task, you’ll record how you found it and how much effort it took.</p>
+<form id="setup-form">
+<div class="fields"><div><label for="scope">Practice tasks</label><select id="scope" name="scope"><option value="all">All three tasks</option></select></div>
+<div><label for="schedule">Assigned schedule</label><select id="schedule" name="schedule"><option>A</option><option>B</option></select></div></div>
+<button>Continue</button>
+</form>
+</section>
+<section id="ready" hidden><h1 tabindex="-1">Ready to read?</h1>
+<p class="intro">Starting the task opens the question and passage and starts the timer. Submit your answer when you’re finished.</p><button id="start">Start task</button></section>
+<section id="read" hidden><h1 id="question" tabindex="-1"></h1>
+<a class="jump" href="#answer">Go to answer</a>
+<article id="passage" aria-label="Passage"></article>
+<form id="answer-form"><label for="answer">Your answer</label><textarea id="answer" name="answer" rows="2" required></textarea>
+<div class="actions"><button>Submit answer</button><button type="button" id="unable" class="secondary">Couldn’t find it</button></div></form></section>
+<section id="reflect" hidden><h1 tabindex="-1">How did you find your answer?</h1>
+<form id="reflection-form"><label for="strategy">Navigation strategy</label>
+<textarea id="strategy" name="strategy" required rows="2" aria-describedby="strategy-hint"></textarea>
+<p class="hint" id="strategy-hint">Describe how you moved through the passage or what you tried.</p>
+<label for="effort">How much effort did this task take?</label>
+<select id="effort" required name="effort"><option value="">Choose a rating</option><option value="1">1 · Very little</option><option value="2">2 · Little</option><option value="3">3 · Moderate</option><option value="4">4 · High</option><option value="5">5 · Very high</option></select>
+<button>Save and continue</button></form></section>
+<section id="handoff" hidden><h1 tabindex="-1">Reading complete</h1><p class="intro">All responses are saved for this session. Pass the device to the facilitator for scoring.</p><button id="grade-start">Open scoring</button></section>
+<section id="grade" hidden><h1 tabindex="-1">Score the response</h1><p id="grade-question" class="lead"></p>
+<dl><dt>Recorded answer</dt><dd id="given"></dd><dt>Answer key</dt><dd id="key"></dd><dt>Scoring rule</dt><dd id="rule"></dd></dl>
+<form id="grade-form"><label for="score">Facilitator score</label><select id="score" name="score" required></select><button>Save score</button></form></section>
+<section id="finish" hidden><h1 tabindex="-1">Session complete</h1><p class="intro" id="result"></p>
+<div class="actions"><button id="download">Download session JSON</button><button id="again" hidden class="secondary">New practice session</button></div></section>
+<noscript>This runner requires JavaScript to display tasks and record responses.</noscript>
+</main>
+<script type="application/json" id="dataset">{"sha256": "1be7a684f24136d05d0419eb837c8c3c65393b8e866c9c4ed4c219c88482be5c", "tasks": [{"id": "dev-01-roasting-space", "question": "According to the answer, what should you do if one baking sheet cannot hold the vegetables with space between pieces?", "key": "Use two baking sheets.", "rule": "Accept an answer that explicitly says to use two baking sheets. General advice to avoid crowding alone is insufficient.", "labels": [6, 10, 14, 18], "original": [{"segments": [{"text": "Roasted vegetables usually turn out soggy because they ", "type": "text"}, {"text": "steam instead of roast", "type": "strong"}, {"text": ". For golden, crispy edges, the key is high heat, enough space, and controlling moisture.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "Why vegetables turn out soggy", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Overcrowding the pan:", "type": "strong"}, {"text": " Vegetables release moisture as they cook. When packed together, steam gets trapped, preventing browning.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Oven temperature is too low:", "type": "strong"}, {"text": " Low heat softens vegetables without creating much caramelization.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Too much moisture:", "type": "strong"}, {"text": " Wet vegetables, especially zucchini, mushrooms, and broccoli, release water during roasting.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Too much oil:", "type": "strong"}, {"text": " Excess oil can make vegetables greasy and soft rather than crisp.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Uneven cutting:", "type": "strong"}, {"text": " Smaller pieces overcook before larger pieces develop browned edges.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "How to get beautifully browned vegetables", "type": "text"}], "type": "heading"}, {"checked": null, "disabled": false, "name": "Open Spiced Roasted Vegetables With Creamy Tahini", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "1. Roast at 425–450°F (220–230°C)", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "High heat helps moisture evaporate quickly and promotes browning.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Baker's Secret Set of 3 Cookie Sheet Diamond Texture", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "2. Give vegetables room", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "Spread them in a single layer with space between pieces. Use two baking sheets if necessary.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Broccoli Casserole Recipe: Avoid Soup Texture with Smart Spice Pairings", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "3. Dry vegetables thoroughly", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "After washing, pat them dry. Surface water must evaporate before browning can begin.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Best Roasted Cauliflower Recipe - How to Cook Cauliflower", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "4. Use a metal baking sheet", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "A bare metal sheet promotes good browning. Avoid deep dishes that trap moisture.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "Quick roasting guide", "type": "text"}], "type": "heading"}, {"header_rows": 1, "rows": [[[{"text": "Vegetable", "type": "text"}], [{"text": "Temperature", "type": "text"}], [{"text": "Approximate time", "type": "text"}]], [[{"text": "Broccoli", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "20–25 min", "type": "text"}]], [[{"text": "Cauliflower", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "25–30 min", "type": "text"}]], [[{"text": "Carrots", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "25–35 min", "type": "text"}]], [[{"text": "Brussels sprouts", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "20–30 min", "type": "text"}]], [[{"text": "Zucchini", "type": "text"}], [{"text": "450°F", "type": "text"}], [{"text": "12–18 min", "type": "text"}]], [[{"text": "Potatoes", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "30–40 min", "type": "text"}]]], "type": "table"}, {"segments": [{"text": "Times vary depending on how large you cut the pieces.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Extra tip:", "type": "strong"}, {"text": " Preheat your baking sheet in the oven before adding the vegetables. The hot surface helps them start browning immediately. Just be careful when adding oil-coated vegetables to the hot pan.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "The biggest game changer:", "type": "strong"}, {"text": " Don't overcrowd the pan. Even perfectly seasoned vegetables will struggle to brown if they're sitting in a puddle of their own moisture.", "type": "text"}], "type": "paragraph"}], "restructured": [{"segments": [{"text": "Roasted vegetables usually turn out soggy because they ", "type": "text"}, {"text": "steam instead of roast", "type": "strong"}, {"text": ". For golden, crispy edges, the key is high heat, enough space, and controlling moisture.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "Why vegetables turn out soggy", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Overcrowding the pan:", "type": "strong"}, {"text": " Vegetables release moisture as they cook. When packed together, steam gets trapped, preventing browning.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Oven temperature is too low:", "type": "strong"}, {"text": " Low heat softens vegetables without creating much caramelization.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Too much moisture:", "type": "strong"}, {"text": " Wet vegetables, especially zucchini, mushrooms, and broccoli, release water during roasting.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Too much oil:", "type": "strong"}, {"text": " Excess oil can make vegetables greasy and soft rather than crisp.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Uneven cutting:", "type": "strong"}, {"text": " Smaller pieces overcook before larger pieces develop browned edges.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "How to get beautifully browned vegetables", "type": "text"}], "type": "heading"}, {"checked": null, "disabled": false, "name": "Open Spiced Roasted Vegetables With Creamy Tahini", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "1. Roast at 425–450°F (220–230°C)", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "High heat helps moisture evaporate quickly and promotes browning.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Baker's Secret Set of 3 Cookie Sheet Diamond Texture", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "2. Give vegetables room", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "Spread them in a single layer with space between pieces. Use two baking sheets if necessary.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Broccoli Casserole Recipe: Avoid Soup Texture with Smart Spice Pairings", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "3. Dry vegetables thoroughly", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "After washing, pat them dry. Surface water must evaporate before browning can begin.", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Best Roasted Cauliflower Recipe - How to Cook Cauliflower", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "4. Use a metal baking sheet", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "A bare metal sheet promotes good browning. Avoid deep dishes that trap moisture.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "Quick roasting guide", "type": "text"}], "type": "heading"}, {"header_rows": 1, "rows": [[[{"text": "Vegetable", "type": "text"}], [{"text": "Temperature", "type": "text"}], [{"text": "Approximate time", "type": "text"}]], [[{"text": "Broccoli", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "20–25 min", "type": "text"}]], [[{"text": "Cauliflower", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "25–30 min", "type": "text"}]], [[{"text": "Carrots", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "25–35 min", "type": "text"}]], [[{"text": "Brussels sprouts", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "20–30 min", "type": "text"}]], [[{"text": "Zucchini", "type": "text"}], [{"text": "450°F", "type": "text"}], [{"text": "12–18 min", "type": "text"}]], [[{"text": "Potatoes", "type": "text"}], [{"text": "425°F", "type": "text"}], [{"text": "30–40 min", "type": "text"}]]], "type": "table"}, {"segments": [{"text": "Times vary depending on how large you cut the pieces.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Extra tip:", "type": "strong"}, {"text": " Preheat your baking sheet in the oven before adding the vegetables. The hot surface helps them start browning immediately. Just be careful when adding oil-coated vegetables to the hot pan.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "The biggest game changer:", "type": "strong"}, {"text": " Don't overcrowd the pan. Even perfectly seasoned vegetables will struggle to brown if they're sitting in a puddle of their own moisture.", "type": "text"}], "type": "paragraph"}]}, {"id": "dev-02-headphones-mac", "question": "According to the answer, which Mac settings page should you open to select the headphone output?", "key": "System Settings → Sound.", "rule": "Give full credit when the response identifies the Sound page, including “Sound,” “Sound settings,” “System Settings → Sound,” or that path followed by “Output.” Give no credit for “System Settings,” “Output,” or “Bluetooth settings” alone.", "labels": [6, 8, 10, 12], "original": [{"segments": [{"text": "If Bluetooth headphones connect successfully but no sound plays, the problem is usually related to ", "type": "text"}, {"text": "audio output settings, volume, Bluetooth connection issues, or device compatibility", "type": "strong"}, {"text": ".", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Here’s a troubleshooting checklist, starting with the easiest fixes.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "1. Check the basics", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Volume:", "type": "strong"}, {"text": " Turn up the volume on both the headphones and the connected device.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Mute:", "type": "strong"}, {"text": " Make sure neither device is muted.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Battery:", "type": "strong"}, {"text": " Check that the headphones have enough charge.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Audio playback:", "type": "strong"}, {"text": " Try playing music or a video from a different app.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Connection:", "type": "strong"}, {"text": " Confirm the headphones show as Connected, not just Paired.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "2. Verify the audio output device", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Sometimes headphones connect through Bluetooth, but the sound still goes to the phone or computer speakers.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "On Windows:", "type": "strong"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Click the speaker icon in the taskbar.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Open the audio output selection menu.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Check the volume mixer to ensure the app isn't muted.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On iPhone or iPad:", "type": "strong"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Open Control Center.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Tap the AirPlay/audio output icon.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On Android:", "type": "strong"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Open Bluetooth settings.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Tap the settings icon beside the headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Make sure ", "type": "text"}, {"text": "Media audio", "type": "strong"}, {"text": " is enabled.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the headphones in the media output menu.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On Mac:", "type": "strong"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Open System Settings → Sound.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Under Output, select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Adjust the output volume.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "3. Reconnect the headphones", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Turn Bluetooth off on the phone or computer.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Turn the headphones off.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Restart Bluetooth and the headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Reconnect them and test the sound.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "If that doesn't work, choose ", "type": "text"}, {"text": "Forget Device", "type": "strong"}, {"text": " or ", "type": "text"}, {"text": "Remove Device", "type": "strong"}, {"text": " in Bluetooth settings, then pair the headphones again.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "4. Check for connection conflicts", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Many Bluetooth headphones can connect to multiple devices.", "type": "text"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Disconnect them from other nearby phones, tablets, or computers.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Disable multipoint temporarily if supported.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Make sure another device isn't taking control of audio playback.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "5. Restart and update", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Restart the phone or computer.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Update the operating system.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Check for headphone firmware updates through the manufacturer's app.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "On Windows, check Bluetooth and audio driver updates.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "6. Test with another device", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Connect the headphones to a different phone, tablet, or computer.", "type": "text"}], "type": "paragraph"}, {"header_rows": 1, "rows": [[[{"text": "Test result", "type": "text"}], [{"text": "Likely cause", "type": "text"}]], [[{"text": "Work on another device", "type": "text"}], [{"text": "Original device's audio settings or software", "type": "text"}]], [[{"text": "No sound on any device", "type": "text"}], [{"text": "Headphone settings, firmware, or hardware", "type": "text"}]], [[{"text": "Only one app has no sound", "type": "text"}], [{"text": "App-specific volume or output setting", "type": "text"}]], [[{"text": "Calls work but music doesn't", "type": "text"}], [{"text": "Bluetooth media audio profile or routing issue", "type": "text"}]]], "type": "table"}, {"level": 2, "segments": [{"text": "7. Reset the headphones", "type": "text"}], "type": "heading"}, {"segments": [{"text": "If nothing else works, perform a factory reset following the manufacturer's instructions. Reset procedures vary between headphone models.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Best first fix:", "type": "strong"}, {"text": " Check that the Bluetooth headphones are selected as the active audio output device. Being connected doesn't necessarily mean audio is being routed to them.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Which device are the headphones connected to—", "type": "text"}, {"text": "Windows, Mac, iPhone, or Android", "type": "strong"}, {"text": "? I can give you the exact troubleshooting steps for that device.", "type": "text"}], "type": "paragraph"}], "restructured": [{"segments": [{"text": "If Bluetooth headphones connect successfully but no sound plays, the problem is usually related to ", "type": "text"}, {"text": "audio output settings, volume, Bluetooth connection issues, or device compatibility", "type": "strong"}, {"text": ".", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Here’s a troubleshooting checklist, starting with the easiest fixes.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "1. Check the basics", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Volume:", "type": "strong"}, {"text": " Turn up the volume on both the headphones and the connected device.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Mute:", "type": "strong"}, {"text": " Make sure neither device is muted.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Battery:", "type": "strong"}, {"text": " Check that the headphones have enough charge.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Audio playback:", "type": "strong"}, {"text": " Try playing music or a video from a different app.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Connection:", "type": "strong"}, {"text": " Confirm the headphones show as Connected, not just Paired.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "2. Verify the audio output device", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Sometimes headphones connect through Bluetooth, but the sound still goes to the phone or computer speakers.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "On Windows:", "type": "strong"}], "type": "heading", "level": 3}, {"items": [{"blocks": [{"segments": [{"text": "Click the speaker icon in the taskbar.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Open the audio output selection menu.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Check the volume mixer to ensure the app isn't muted.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On iPhone or iPad:", "type": "strong"}], "type": "heading", "level": 3}, {"items": [{"blocks": [{"segments": [{"text": "Open Control Center.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Tap the AirPlay/audio output icon.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On Android:", "type": "strong"}], "type": "heading", "level": 3}, {"items": [{"blocks": [{"segments": [{"text": "Open Bluetooth settings.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Tap the settings icon beside the headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Make sure ", "type": "text"}, {"text": "Media audio", "type": "strong"}, {"text": " is enabled.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Select the headphones in the media output menu.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "On Mac:", "type": "strong"}], "type": "heading", "level": 3}, {"items": [{"blocks": [{"segments": [{"text": "Open System Settings → Sound.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Under Output, select the Bluetooth headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Adjust the output volume.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "3. Reconnect the headphones", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Turn Bluetooth off on the phone or computer.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Turn the headphones off.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Restart Bluetooth and the headphones.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Reconnect them and test the sound.", "type": "text"}], "type": "paragraph"}]}], "ordered": true, "start": 1, "type": "list"}, {"segments": [{"text": "If that doesn't work, choose ", "type": "text"}, {"text": "Forget Device", "type": "strong"}, {"text": " or ", "type": "text"}, {"text": "Remove Device", "type": "strong"}, {"text": " in Bluetooth settings, then pair the headphones again.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "4. Check for connection conflicts", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Many Bluetooth headphones can connect to multiple devices.", "type": "text"}], "type": "paragraph"}, {"items": [{"blocks": [{"segments": [{"text": "Disconnect them from other nearby phones, tablets, or computers.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Disable multipoint temporarily if supported.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Make sure another device isn't taking control of audio playback.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "5. Restart and update", "type": "text"}], "type": "heading"}, {"items": [{"blocks": [{"segments": [{"text": "Restart the phone or computer.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Update the operating system.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "Check for headphone firmware updates through the manufacturer's app.", "type": "text"}], "type": "paragraph"}]}, {"blocks": [{"segments": [{"text": "On Windows, check Bluetooth and audio driver updates.", "type": "text"}], "type": "paragraph"}]}], "ordered": false, "start": 1, "type": "list"}, {"level": 2, "segments": [{"text": "6. Test with another device", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Connect the headphones to a different phone, tablet, or computer.", "type": "text"}], "type": "paragraph"}, {"header_rows": 1, "rows": [[[{"text": "Test result", "type": "text"}], [{"text": "Likely cause", "type": "text"}]], [[{"text": "Work on another device", "type": "text"}], [{"text": "Original device's audio settings or software", "type": "text"}]], [[{"text": "No sound on any device", "type": "text"}], [{"text": "Headphone settings, firmware, or hardware", "type": "text"}]], [[{"text": "Only one app has no sound", "type": "text"}], [{"text": "App-specific volume or output setting", "type": "text"}]], [[{"text": "Calls work but music doesn't", "type": "text"}], [{"text": "Bluetooth media audio profile or routing issue", "type": "text"}]]], "type": "table"}, {"level": 2, "segments": [{"text": "7. Reset the headphones", "type": "text"}], "type": "heading"}, {"segments": [{"text": "If nothing else works, perform a factory reset following the manufacturer's instructions. Reset procedures vary between headphone models.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Best first fix:", "type": "strong"}, {"text": " Check that the Bluetooth headphones are selected as the active audio output device. Being connected doesn't necessarily mean audio is being routed to them.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Which device are the headphones connected to—", "type": "text"}, {"text": "Windows, Mac, iPhone, or Android", "type": "strong"}, {"text": "? I can give you the exact troubleshooting steps for that device.", "type": "text"}], "type": "paragraph"}]}, {"id": "dev-03-bedroom-rug", "question": "What approximate price range does this answer give for adding a thick rug and rug pad?", "key": "$50–$150 or more.", "rule": "Require the $50 lower amount and $150 upper reference; preserve the plus/open-ended qualification. Record answers omitting the plus qualification separately during task piloting.", "labels": [5, 11, 16, 21, 26, 32, 37], "original": [{"segments": [{"text": "You can make a rented bedroom noticeably quieter ", "type": "text"}, {"text": "without drilling holes, replacing windows, or making permanent changes", "type": "strong"}, {"text": ". The most effective approach is to block gaps where sound enters, add soft materials that absorb echoes, and mask sounds you can't eliminate.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "The best solutions depend on whether you're hearing traffic, neighbors, footsteps, or voices.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "7 renter-friendly ways to quiet your bedroom", "type": "text"}], "type": "heading"}, {"checked": null, "disabled": false, "name": "Open ESP Window and Door Closed Cell Foam Weather Seal 4.8x9mm | ESP - energy saving product", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "1. Seal gaps around the door", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "High impact", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Use removable weatherstripping along the doorframe and a fabric draft stopper under the door. Sound travels easily through gaps, especially voices and TV noise.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $10–$30", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Kensington 4 Layers OEKO Heavyweight Soundproof Thermal 100% Blackout", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "2. Hang heavy curtains", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "Use dense, floor-length curtains on an existing rod or a properly rated tension rod. They help reduce reflections and may slightly soften outside noise, although ordinary blackout curtains aren't true sound barriers.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $30–$100", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open VOLLERSLEV rug, high pile, beige, 5'3\"x7'7\"  - IKEA", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "3. Add a thick rug and rug pad", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "A dense rug with a thick pad absorbs footstep sounds and reduces room echo. It's especially useful for hard floors and helps reduce noise transmitted to downstairs neighbors.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $50–$150+", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Huopalahdentie 19, Helsinki (Munkkiniemi) - Myytävät Asunnot - Huoneistokeskus", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "4. Put a full bookcase against a shared wall", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "A large bookcase filled with books can slightly reduce sound coming from an adjoining room and break up reflections. Leave a little space behind it, and make sure it is stable and safe from tipping.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $0 if you already own one", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open SNOOZ Original White Noise Machine | Real Fan Sound", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "5. Use a white-noise machine or fan", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "Great for sleep", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Brown noise, pink noise, a fan, or a sound machine can mask voices, traffic, and intermittent distractions. They don't block sound, but can make it less noticeable.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $0–$50", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open 【楽天市場】MUTE 家庭用吸音パーテーション 160cm 180cm  ベージュ グレー 3連 4連 間仕切り 衝立 おしゃれ 室内 セット 簡易  自立 吸音 防音 個室 ブース フェルト 北欧 インテリア 壁 壁防音 テレワーク 在宅ワーク リモートワーク 集中スペース ※北海道・沖縄は注文不可：MUTE", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "6. Try freestanding acoustic panels", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "Fabric-covered panels can reduce echoes and make voices within the room sound less harsh. They're much less effective at stopping noise from passing through walls.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $50–$200+", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Small Bedroom Ideas That Feel Designed, Not Decorated", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "7. Rearrange your furniture", "type": "strong"}], "type": "paragraph"}, {"segments": [{"text": "Move your bed away from shared walls and noisy windows if possible. Place a padded headboard against a quieter wall and avoid putting your pillow directly beside the noise source.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: Free", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "What works best for different noises?", "type": "text"}], "type": "heading"}, {"header_rows": 1, "rows": [[[{"text": "Noise source", "type": "text"}], [{"text": "Best renter-friendly approach", "type": "text"}]], [[{"text": "Neighbors talking or TV", "type": "text"}], [{"text": "Seal door gaps, move bed, use sound masking", "type": "text"}]], [[{"text": "Street traffic", "type": "text"}], [{"text": "Seal window gaps, use a removable window insert", "type": "text"}]], [[{"text": "Footsteps from upstairs", "type": "text"}], [{"text": "White noise or earplugs; structural fixes generally require the landlord", "type": "text"}]], [[{"text": "Noise from hallway", "type": "text"}], [{"text": "Door sweep or draft stopper and weatherstripping", "type": "text"}]], [[{"text": "Echo inside bedroom", "type": "text"}], [{"text": "Rugs, curtains, upholstered furniture", "type": "text"}]]], "type": "table"}, {"level": 2, "segments": [{"text": "Best upgrades on a $100 budget", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Build your quiet-bedroom kit", "type": "strong"}], "type": "paragraph"}, {"level": 1, "segments": [{"text": "$100", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Estimated total", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Door weatherstripping and draft stopper", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Door weatherstripping and draft stopper", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$20", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Thick rug pad", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Thick rug pad", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$30", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Small white-noise machine", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Small white-noise machine", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$25", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Dense curtains", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Dense curtains", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$25", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Budget remaining", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$0", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "One important distinction:", "type": "strong"}, {"text": " Acoustic foam, curtains, rugs, and bookcases mainly reduce echoes. They won't truly soundproof a wall against loud neighbors or bass. Blocking sound transmission usually requires airtight gaps and added mass, which are harder to achieve with removable materials.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Also, test adhesive weatherstripping on an inconspicuous area before using it, since even products labeled removable can damage paint.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "What's the main noise you're trying to reduce—upstairs footsteps, neighbors through a wall, hallway noise, or traffic outside?", "type": "strong"}, {"text": " The most effective setup depends heavily on where the sound is coming from.", "type": "text"}], "type": "paragraph"}], "restructured": [{"segments": [{"text": "You can make a rented bedroom noticeably quieter ", "type": "text"}, {"text": "without drilling holes, replacing windows, or making permanent changes", "type": "strong"}, {"text": ". The most effective approach is to block gaps where sound enters, add soft materials that absorb echoes, and mask sounds you can't eliminate.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "The best solutions depend on whether you're hearing traffic, neighbors, footsteps, or voices.", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "7 renter-friendly ways to quiet your bedroom", "type": "text"}], "type": "heading"}, {"checked": null, "disabled": false, "name": "Open ESP Window and Door Closed Cell Foam Weather Seal 4.8x9mm | ESP - energy saving product", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "1. Seal gaps around the door", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "High impact", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Use removable weatherstripping along the doorframe and a fabric draft stopper under the door. Sound travels easily through gaps, especially voices and TV noise.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $10–$30", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Kensington 4 Layers OEKO Heavyweight Soundproof Thermal 100% Blackout", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "2. Hang heavy curtains", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "Use dense, floor-length curtains on an existing rod or a properly rated tension rod. They help reduce reflections and may slightly soften outside noise, although ordinary blackout curtains aren't true sound barriers.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $30–$100", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open VOLLERSLEV rug, high pile, beige, 5'3\"x7'7\"  - IKEA", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "3. Add a thick rug and rug pad", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "A dense rug with a thick pad absorbs footstep sounds and reduces room echo. It's especially useful for hard floors and helps reduce noise transmitted to downstairs neighbors.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $50–$150+", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Huopalahdentie 19, Helsinki (Munkkiniemi) - Myytävät Asunnot - Huoneistokeskus", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "4. Put a full bookcase against a shared wall", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "A large bookcase filled with books can slightly reduce sound coming from an adjoining room and break up reflections. Leave a little space behind it, and make sure it is stable and safe from tipping.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $0 if you already own one", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open SNOOZ Original White Noise Machine | Real Fan Sound", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "5. Use a white-noise machine or fan", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "Great for sleep", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Brown noise, pink noise, a fan, or a sound machine can mask voices, traffic, and intermittent distractions. They don't block sound, but can make it less noticeable.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $0–$50", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open 【楽天市場】MUTE 家庭用吸音パーテーション 160cm 180cm  ベージュ グレー 3連 4連 間仕切り 衝立 おしゃれ 室内 セット 簡易  自立 吸音 防音 個室 ブース フェルト 北欧 インテリア 壁 壁防音 テレワーク 在宅ワーク リモートワーク 集中スペース ※北海道・沖縄は注文不可：MUTE", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "6. Try freestanding acoustic panels", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "Fabric-covered panels can reduce echoes and make voices within the room sound less harsh. They're much less effective at stopping noise from passing through walls.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: $50–$200+", "type": "text"}], "type": "paragraph"}, {"checked": null, "disabled": false, "name": "Open Small Bedroom Ideas That Feel Designed, Not Decorated", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"checked": null, "disabled": false, "name": "Add to Favorites", "role": "button", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "7. Rearrange your furniture", "type": "strong"}], "type": "heading", "level": 3}, {"segments": [{"text": "Move your bed away from shared walls and noisy windows if possible. Place a padded headboard against a quieter wall and avoid putting your pillow directly beside the noise source.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Approx. cost: Free", "type": "text"}], "type": "paragraph"}, {"level": 2, "segments": [{"text": "What works best for different noises?", "type": "text"}], "type": "heading"}, {"header_rows": 1, "rows": [[[{"text": "Noise source", "type": "text"}], [{"text": "Best renter-friendly approach", "type": "text"}]], [[{"text": "Neighbors talking or TV", "type": "text"}], [{"text": "Seal door gaps, move bed, use sound masking", "type": "text"}]], [[{"text": "Street traffic", "type": "text"}], [{"text": "Seal window gaps, use a removable window insert", "type": "text"}]], [[{"text": "Footsteps from upstairs", "type": "text"}], [{"text": "White noise or earplugs; structural fixes generally require the landlord", "type": "text"}]], [[{"text": "Noise from hallway", "type": "text"}], [{"text": "Door sweep or draft stopper and weatherstripping", "type": "text"}]], [[{"text": "Echo inside bedroom", "type": "text"}], [{"text": "Rugs, curtains, upholstered furniture", "type": "text"}]]], "type": "table"}, {"level": 2, "segments": [{"text": "Best upgrades on a $100 budget", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Build your quiet-bedroom kit", "type": "strong"}], "type": "paragraph"}, {"level": 1, "segments": [{"text": "$100", "type": "text"}], "type": "heading"}, {"segments": [{"text": "Estimated total", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Door weatherstripping and draft stopper", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Door weatherstripping and draft stopper", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$20", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Thick rug pad", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Thick rug pad", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$30", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Small white-noise machine", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Small white-noise machine", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$25", "type": "text"}], "type": "paragraph"}, {"checked": true, "disabled": false, "name": "Dense curtains", "role": "checkbox", "type": "control", "value": null, "value_max": null, "value_min": null}, {"segments": [{"text": "Dense curtains", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$25", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Budget remaining", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "$0", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "One important distinction:", "type": "strong"}, {"text": " Acoustic foam, curtains, rugs, and bookcases mainly reduce echoes. They won't truly soundproof a wall against loud neighbors or bass. Blocking sound transmission usually requires airtight gaps and added mass, which are harder to achieve with removable materials.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "Also, test adhesive weatherstripping on an inconspicuous area before using it, since even products labeled removable can damage paint.", "type": "text"}], "type": "paragraph"}, {"segments": [{"text": "What's the main noise you're trying to reduce—upstairs footsteps, neighbors through a wall, hallway noise, or traffic outside?", "type": "strong"}, {"text": " The most effective setup depends heavily on where the sound is coming from.", "type": "text"}], "type": "paragraph"}]}]}</script>
+<script>(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.BlockRenderer = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  const LIMITS = Object.freeze({ characters: 1000000, nodes: 20000, depth: 20, errors: 20 });
+  const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+  function webLink(href) {
+    if (typeof href !== 'string' || !/^https?:\/\//i.test(href)) return null;
+    try { return new URL(href).href; }
+    catch { return null; }
+  }
+  const isRadio = block => block.type === 'control' && block.role === 'radio';
+  const radioLabel = block => block.name || (block.value == null || block.value === '' ? 'Option' : String(block.value));
+  const sliderFields = { min: 'value_min', max: 'value_max', value: 'value' };
+  let previewRenderId = 0;
+
+  function sliderNumber(value) {
+    if (typeof value === 'string' && /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(value.trim())) value = Number(value);
+    return Number.isFinite(value) ? value : null;
+  }
+
+  function sliderAttributes(block) {
+    const min = sliderNumber(block.value_min);
+    const max = sliderNumber(block.value_max);
+    const value = sliderNumber(block.value);
+    const step = [min, max, value].every(Number.isInteger) ? 1 : 'any';
+    return { min, max, step, value };
+  }
+
+  function validateDocument(blocks) {
+    const errors = [];
+    const stats = { blocks: 0, paragraphs: 0, headings: 0, lists: 0, items: 0, tables: 0, controls: 0, segments: 0, words: 0 };
+    const words = [];
+    let nodes = 0;
+    let limitHit = false;
+    const ancestors = new WeakSet();
+    function error(path, message) {
+      if (errors.length < LIMITS.errors) errors.push({ path, message });
+    }
+    function visit(path) {
+      if (limitHit || errors.length >= LIMITS.errors) return false;
+      if (++nodes > LIMITS.nodes) {
+        limitHit = true;
+        error(path, `Document exceeds the ${LIMITS.nodes.toLocaleString('en-US')}-node limit.`);
+        return false;
+      }
+      return true;
+    }
+    function keys(value, allowed, path) {
+      for (const key of Object.keys(value)) {
+        if (!allowed.includes(key)) error(`${path}[${JSON.stringify(key)}]`, 'Unknown property. Check its spelling or remove it.');
+      }
+    }
+    function inline(segments, path) {
+      if (!Array.isArray(segments)) return error(path, 'Expected an array of inline segments.');
+      for (let i = 0; i < segments.length; i++) {
+        const segment = segments[i];
+        const at = `${path}[${i}]`;
+        if (!visit(at)) break;
+        if (!isObject(segment)) { error(at, 'Expected an object with type and text.'); continue; }
+        keys(segment, segment.type === 'link' ? ['type', 'text', 'href'] : ['type', 'text'], at);
+        if (!['text', 'strong', 'link'].includes(segment.type)) error(`${at}.type`, 'Use "text", "strong", or "link".');
+        if (segment.type === 'link' && !webLink(segment.href)) error(`${at}.href`, 'Expected an absolute HTTP or HTTPS URL.');
+        if (typeof segment.text !== 'string') error(`${at}.text`, 'Expected a string.');
+        else words.push(segment.text);
+        stats.segments++;
+      }
+    }
+    function walk(value, path, depth) {
+      if (!Array.isArray(value)) return error(path, 'Expected an array of blocks.');
+      if (depth > LIMITS.depth) return error(path, `Lists may nest at most ${LIMITS.depth} levels deep.`);
+      if (ancestors.has(value)) return error(path, 'Circular references are not supported.');
+      ancestors.add(value);
+      for (let i = 0; i < value.length; i++) {
+        const block = value[i];
+        const at = `${path}[${i}]`;
+        if (!visit(at)) break;
+        if (!isObject(block)) { error(at, 'Expected a block object.'); continue; }
+        stats.blocks++;
+        if (block.type === 'paragraph' || block.type === 'heading') {
+          keys(block, block.type === 'heading' ? ['type', 'level', 'segments'] : ['type', 'segments'], at);
+          if (block.type === 'heading') {
+            stats.headings++;
+            if (!Number.isInteger(block.level) || block.level < 1 || block.level > 6) error(`${at}.level`, 'Expected an integer from 1 to 6.');
+          } else stats.paragraphs++;
+          inline(block.segments, `${at}.segments`);
+          words.push(' ');
+        } else if (block.type === 'list') {
+          stats.lists++;
+          keys(block, ['type', 'ordered', 'start', 'items'], at);
+          if (block.ordered !== undefined && typeof block.ordered !== 'boolean') error(`${at}.ordered`, 'Expected true or false. Omit it for a bulleted list.');
+          if (block.start !== undefined && (!Number.isInteger(block.start) || block.start < -2147483648 || block.start > 2147483647)) error(`${at}.start`, 'Expected an integer from -2147483648 to 2147483647.');
+          if (!Array.isArray(block.items)) error(`${at}.items`, 'Expected an array of list items.');
+          else for (let j = 0; j < block.items.length; j++) {
+            const item = block.items[j];
+            const itemPath = `${at}.items[${j}]`;
+            if (!visit(itemPath)) break;
+            stats.items++;
+            if (!isObject(item)) { error(itemPath, 'Expected an object with a blocks array.'); continue; }
+            keys(item, ['blocks'], itemPath);
+            walk(item.blocks, `${itemPath}.blocks`, depth + 1);
+          }
+        } else if (block.type === 'table') {
+          stats.tables++;
+          keys(block, ['type', 'header_rows', 'rows'], at);
+          if (!Array.isArray(block.rows)) error(`${at}.rows`, 'Expected an array of rows. Each row is an array of cells, and each cell is an array of inline segments.');
+          else {
+            if (block.header_rows !== undefined && (!Number.isInteger(block.header_rows) || block.header_rows < 0 || block.header_rows > block.rows.length)) error(`${at}.header_rows`, 'Expected an integer from 0 to the number of rows.');
+            let columns;
+            for (let rowIndex = 0; rowIndex < block.rows.length; rowIndex++) {
+              const row = block.rows[rowIndex];
+              const rowPath = `${at}.rows[${rowIndex}]`;
+              if (!visit(rowPath)) break;
+              if (!Array.isArray(row)) { error(rowPath, 'Expected an array of cells.'); continue; }
+              if (columns === undefined) columns = row.length;
+              else if (row.length !== columns) error(rowPath, `Expected ${columns} cells to match the first row.`);
+              for (let column = 0; column < row.length; column++) {
+                const cellPath = `${rowPath}[${column}]`;
+                if (!visit(cellPath)) break;
+                inline(row[column], cellPath);
+                words.push(' ');
+              }
+            }
+          }
+        } else if (block.type === 'control') {
+          stats.controls++;
+          keys(block, ['type', 'role', 'name', 'checked', 'disabled', 'value', 'value_min', 'value_max'], at);
+          if (!['button', 'checkbox', 'radio', 'slider'].includes(block.role)) error(`${at}.role`, 'Supported control roles are "button", "checkbox", "radio", and "slider".');
+          if (typeof block.name !== 'string' && !(isRadio(block) && block.name === null)) {
+            error(`${at}.name`, isRadio(block) ? 'Expected a control label string or null.' : 'Expected a control label string.');
+          } else if (typeof block.name === 'string') words.push(block.name, ' ');
+          if (block.disabled !== undefined && typeof block.disabled !== 'boolean') error(`${at}.disabled`, 'Expected true or false.');
+          if (block.checked !== undefined && block.checked !== null && typeof block.checked !== 'boolean') error(`${at}.checked`, 'Expected true, false or null.');
+          if (block.role === 'slider') {
+            const attributes = sliderAttributes(block);
+            for (const [attribute, field] of Object.entries(sliderFields)) {
+              if (attributes[attribute] === null) error(`${at}.${field}`, 'Expected a finite number or numeric string.');
+            }
+            const { min, max, value } = attributes;
+            if (min !== null && max !== null) {
+              if (max < min) error(`${at}.value_max`, 'The maximum must be at least the minimum.');
+              else if (value !== null && (value < min || value > max)) error(`${at}.value`, 'The value must be between the minimum and maximum.');
+            }
+          } else {
+            if (block.value !== undefined && block.value !== null && !['string', 'number', 'boolean'].includes(typeof block.value)) error(`${at}.value`, 'Expected a string, number, boolean or null.');
+            for (const field of ['value_min', 'value_max']) if (block[field] !== undefined && block[field] !== null && (typeof block[field] !== 'number' || !Number.isFinite(block[field]))) error(`${at}.${field}`, 'Expected a finite number or null.');
+          }
+        } else error(`${at}.type`, 'Use "paragraph", "heading", "list", "table", or "control".');
+      }
+      ancestors.delete(value);
+    }
+    walk(blocks, '$', 0);
+    stats.words = (words.join('').trim().match(/\S+/gu) || []).length;
+    return { valid: errors.length === 0, errors, stats };
+  }
+
+  function inspectSource(source) {
+    if (typeof source !== 'string') throw new TypeError('Source must be a string.');
+    if (source.length > LIMITS.characters) return {
+      valid: false, kind: 'limit', errors: [{ path: '$', message: 'Use a document with at most 1,000,000 characters.' }]
+    };
+    let blocks;
+    try { blocks = JSON.parse(source.replace(/^\uFEFF/, '')); }
+    catch (exception) {
+      const message = exception.message;
+      const position = message.match(/position\s+(\d+)/i);
+      const location = message.match(/line\s+(\d+)\s+column\s+(\d+)/i);
+      let line, column;
+      if (location) { line = Number(location[1]); column = Number(location[2]); }
+      else if (position || /end of JSON/i.test(message)) {
+        const before = source.slice(0, position ? Number(position[1]) : source.length).split('\n');
+        line = before.length; column = before.at(-1).length + 1;
+      }
+      return { valid: false, kind: 'syntax', errors: [{ path: '$', message, line, column }] };
+    }
+    return { ...validateDocument(blocks), blocks, kind: 'schema' };
+  }
+
+  function assertValid(blocks) {
+    const result = validateDocument(blocks);
+    if (!result.valid) throw new TypeError(`${result.errors[0].path}: ${result.errors[0].message}`);
+    return result;
+  }
+
+  // Only allowlisted elements and text nodes are created. Input is never parsed as HTML.
+  function renderBlocks(blocks, ownerDocument = document) {
+    assertValid(blocks);
+    const radioPrefix = `block-studio-preview-${++previewRenderId}-radio`;
+    let nextRadioGroup = 0;
+    function inline(parent, segments) {
+      for (const segment of segments) {
+        if (segment.type === 'strong') {
+          const strong = ownerDocument.createElement('strong');
+          strong.textContent = segment.text;
+          parent.append(strong);
+        } else if (segment.type === 'link') {
+          const link = ownerDocument.createElement('a');
+          link.href = webLink(segment.href);
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = segment.text;
+          parent.append(link);
+        } else parent.append(ownerDocument.createTextNode(segment.text));
+      }
+    }
+    function walk(values) {
+      const fragment = ownerDocument.createDocumentFragment();
+      let radioGroup;
+      for (const block of values) {
+        if (isRadio(block)) radioGroup ??= `${radioPrefix}-${++nextRadioGroup}`;
+        else radioGroup = undefined;
+        if (block.type === 'table') {
+          const wrapper = ownerDocument.createElement('div');
+          wrapper.className = 'table-scroll';
+          wrapper.tabIndex = 0;
+          wrapper.setAttribute('role', 'region');
+          wrapper.setAttribute('aria-label', 'Table, scroll horizontally if needed');
+          const table = ownerDocument.createElement('table');
+          const headerRows = block.header_rows || 0;
+          for (const [tag, rows] of [['thead', block.rows.slice(0, headerRows)], ['tbody', block.rows.slice(headerRows)]]) {
+            if (!rows.length) continue;
+            const group = ownerDocument.createElement(tag);
+            for (const row of rows) {
+              const tr = ownerDocument.createElement('tr');
+              for (const cell of row) {
+                const element = ownerDocument.createElement(tag === 'thead' ? 'th' : 'td');
+                if (tag === 'thead') element.setAttribute('scope', 'col');
+                inline(element, cell);
+                tr.append(element);
+              }
+              group.append(tr);
+            }
+            table.append(group);
+          }
+          wrapper.append(table); fragment.append(wrapper); continue;
+        }
+        if (block.type === 'control') {
+          const wrapper = ownerDocument.createElement('div');
+          wrapper.className = 'captured-control';
+          wrapper.setAttribute('data-role', block.role);
+          if (block.role !== 'button') {
+            const label = ownerDocument.createElement('label');
+            const input = ownerDocument.createElement('input');
+            input.setAttribute('type', block.role === 'slider' ? 'range' : block.role);
+            if (block.role === 'slider') {
+              for (const [attribute, value] of Object.entries(sliderAttributes(block))) input.setAttribute(attribute, String(value));
+            } else if (radioGroup) {
+              input.name = radioGroup;
+              if (block.value != null) input.value = String(block.value);
+            }
+            if (block.role !== 'slider' && block.checked === true) input.setAttribute('checked', '');
+            if (block.disabled) input.setAttribute('disabled', '');
+            label.append(input, ownerDocument.createTextNode(radioGroup ? radioLabel(block) : block.name));
+            wrapper.append(label);
+          } else {
+            const button = ownerDocument.createElement('button');
+            button.setAttribute('type', 'button');
+            if (block.disabled) button.setAttribute('disabled', '');
+            button.textContent = block.name;
+            const note = ownerDocument.createElement('small');
+            note.textContent = 'Button preview · no action supplied';
+            wrapper.append(button, note);
+          }
+          fragment.append(wrapper); continue;
+        }
+        const element = ownerDocument.createElement(block.type === 'list' ? (block.ordered ? 'ol' : 'ul') : block.type === 'heading' ? `h${block.level}` : 'p');
+        if (block.type === 'list') {
+          if (block.ordered && block.start !== undefined) element.setAttribute('start', String(block.start));
+          for (const item of block.items) {
+            const li = ownerDocument.createElement('li');
+            li.append(walk(item.blocks));
+            element.append(li);
+          }
+        } else inline(element, block.segments);
+        fragment.append(element);
+      }
+      return fragment;
+    }
+    return walk(blocks);
+  }
+
+  const escapeHTML = text => text.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+  function toHTML(blocks) {
+    assertValid(blocks);
+    let nextRadioGroup = 0;
+    function inline(segments) {
+      return segments.map(segment => {
+        const text = escapeHTML(segment.text);
+        if (segment.type === 'strong') return `<strong>${text}</strong>`;
+        if (segment.type === 'link') {
+          return `<a href="${escapeHTML(webLink(segment.href))}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+        }
+        return text;
+      }).join('');
+    }
+    function walk(values) {
+      let radioGroup;
+      return values.map(block => {
+        if (isRadio(block)) radioGroup ??= `block-studio-export-radio-${++nextRadioGroup}`;
+        else radioGroup = undefined;
+        if (block.type === 'table') {
+          const headerRows = block.header_rows || 0;
+          const groups = [['thead', block.rows.slice(0, headerRows)], ['tbody', block.rows.slice(headerRows)]].map(([tag, rows]) => {
+            if (!rows.length) return '';
+            const cellTag = tag === 'thead' ? 'th' : 'td';
+            const scope = tag === 'thead' ? ' scope="col"' : '';
+            return `<${tag}>${rows.map(row => `<tr>${row.map(cell => `<${cellTag}${scope}>${inline(cell)}</${cellTag}>`).join('')}</tr>`).join('')}</${tag}>`;
+          }).join('');
+          return `<div class="table-scroll" tabindex="0" role="region" aria-label="Table, scroll horizontally if needed"><table>${groups}</table></div>`;
+        }
+        if (block.type === 'control') {
+          const disabled = block.disabled ? ' disabled=""' : '';
+          let content;
+          if (block.role === 'button') {
+            content = `<button type="button"${disabled}>${escapeHTML(block.name)}</button><small>Button preview · no action supplied</small>`;
+          } else if (block.role === 'slider') {
+            const attributes = Object.entries(sliderAttributes(block)).map(([attribute, value]) => ` ${attribute}="${value}"`).join('');
+            content = `<label><input type="range"${attributes}${disabled}>${escapeHTML(block.name)}</label>`;
+          } else {
+            const checked = block.checked === true ? ' checked=""' : '';
+            const group = radioGroup ? ` name="${radioGroup}"` : '';
+            const value = radioGroup && block.value != null ? ` value="${escapeHTML(String(block.value))}"` : '';
+            const label = radioGroup ? radioLabel(block) : block.name;
+            content = `<label><input type="${block.role}"${group}${value}${checked}${disabled}>${escapeHTML(label)}</label>`;
+          }
+          return `<div class="captured-control" data-role="${block.role}">${content}</div>`;
+        }
+        if (block.type === 'list') {
+          const tag = block.ordered ? 'ol' : 'ul';
+          const start = block.ordered && block.start !== undefined ? ` start="${block.start}"` : '';
+          return `<${tag}${start}>${block.items.map(item => `<li>${walk(item.blocks)}</li>`).join('')}</${tag}>`;
+        }
+        const tag = block.type === 'heading' ? `h${block.level}` : 'p';
+        return `<${tag}>${inline(block.segments)}</${tag}>`;
+      }).join('\n');
+    }
+    return walk(blocks);
+  }
+
+  const documentCSS = `
+.rendered-document { color: #2e3632; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.rendered-document p { margin: 0 0 1.15em; white-space: pre-wrap; }
+.rendered-document strong { font-weight: 650; color: #1b2922; }
+.rendered-document a { color: #28503b; text-decoration: underline; text-underline-offset: .15em; }
+.rendered-document h1, .rendered-document h2, .rendered-document h3, .rendered-document h4, .rendered-document h5, .rendered-document h6 { color: #1b2922; line-height: 1.35; letter-spacing: -.025em; margin: 1.65em 0 .7em; white-space: pre-wrap; }
+.rendered-document h1 { font-size: 2em; } .rendered-document h2 { font-size: 1.4em; } .rendered-document h3 { font-size: 1.2em; } .rendered-document h4 { font-size: 1.05em; } .rendered-document h5 { font-size: .95em; } .rendered-document h6 { font-size: .85em; }
+.rendered-document ul, .rendered-document ol { padding-inline-start: 1.6em; margin: .8em 0 1.2em; }
+.rendered-document li { padding-inline-start: .3em; margin-block: .65em; }
+.rendered-document li::marker { color: #63776b; } .rendered-document li > p { margin-block: 0 .6em; }
+.rendered-document li > ul, .rendered-document li > ol { margin-block: .5em .9em; }
+.rendered-document .table-scroll { overflow: auto; max-block-size: min(500px, 75vh); margin-block: 1.2em 1.8em; border: 1px solid #d8e0d2; border-radius: 7px; }
+.rendered-document table { border-collapse: collapse; width: 100%; min-width: 420px; font-size: .85em; line-height: 1.65; text-align: start; }
+.rendered-document th, .rendered-document td { border-block-end: 1px solid #dfe5d9; padding: 12px 15px; min-width: 110px; vertical-align: top; white-space: pre-wrap; }
+.rendered-document th { background: #edf3e5; color: #344c32; font-weight: 650; text-align: start; }
+.rendered-document thead { position: sticky; inset-block-start: 0; z-index: 1; }
+.rendered-document tbody tr:last-child td { border-block-end: 0; }
+.rendered-document tbody tr:nth-child(even) { background: #f8faf5; }
+.rendered-document .captured-control { margin-block: .8em 1.1em; font-size: .9em; }
+.rendered-document .captured-control label { display: flex; align-items: center; gap: 10px; cursor: pointer; min-block-size: 44px; }
+.rendered-document .captured-control input { accent-color: #28503b; width: 17px; height: 17px; flex: 0 0 17px; }
+.rendered-document .captured-control input[type="range"] { width: 16rem; min-width: 0; height: 2rem; flex: 0 1 16rem; }
+.rendered-document .captured-control input:disabled { cursor: not-allowed; opacity: .55; }
+.rendered-document .captured-control button { font: inherit; color: #315039; background: #f0f5e9; border: 1px solid #bdcdb1; border-radius: 6px; padding: 9px 13px; text-align: start; cursor: pointer; min-height: 40px; }
+.rendered-document .captured-control button:disabled { cursor: not-allowed; opacity: .55; }
+.rendered-document .captured-control small { display: block; font-size: 10px; color: #6a7664; margin-block-start: 4px; }
+.rendered-document :is(a, button, input, .table-scroll):focus-visible { outline: 3px solid #71902f; outline-offset: 3px; }
+.rendered-document > :first-child, .rendered-document li > :first-child { margin-block-start: 0; }
+.rendered-document > :last-child, .rendered-document li > :last-child { margin-block-end: 0; }
+`;
+  function exportHTML(blocks) {
+    return `<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Rendered document</title>\n<style>body{margin:0;background:#fff}main{max-width:760px;margin:48px auto;padding:0 24px}${documentCSS}</style>\n</head>\n<body>\n<main class="rendered-document">\n${toHTML(blocks)}\n</main>\n</body>\n</html>`;
+  }
+  return Object.freeze({ LIMITS, validateDocument, inspectSource, renderBlocks, toHTML, exportHTML, documentCSS });
+});
+</script>
+<script>(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const dataset = JSON.parse($("dataset").textContent);
+  const pages = [...document.querySelectorAll("main > section")];
+  const storageKey = "structure-cost.practice.v1." + dataset.sha256;
+  const now = () => new Date().toISOString();
+  const clock = () => performance.timeOrigin + performance.now();
+  let session;
+  let saveAvailable = true;
+
+  for (const [i, task] of dataset.tasks.entries()) {
+    $("scope").add(new Option("Task " + (i + 1), task.id));
+  }
+  const current = () => session.trials[session.index];
+  const taskFor = trial => dataset.tasks.find(task => task.id === trial.pair_id);
+  function persist() {
+    if (!saveAvailable) return;
+    try { sessionStorage.setItem(storageKey, JSON.stringify(session)); }
+    catch {
+      saveAvailable = false;
+      $("notice").textContent = "This browser cannot save progress in the tab. Keep it open until you download the session.";
+    }
+  }
+  function elapsed(trial) {
+    return Math.max(0, Math.round(clock() - trial.clock_start_ms));
+  }
+  function record(kind, detail = null, block = null) {
+    const trial = current();
+    trial.events.push({kind, elapsed_ms: elapsed(trial), detail, block});
+    persist();
+  }
+  function renderPassage() {
+    const trial = current();
+    const task = taskFor(trial);
+    const content = BlockRenderer.renderBlocks(task[trial.condition]);
+    // The playground adds an editorial note to buttons. Study passages contain captured content only.
+    content.querySelectorAll(".captured-control > small").forEach(note => note.remove());
+    [...content.children].forEach((node, i) => {
+      node.dataset.block = "/blocks/" + i;
+      if (task.labels.includes(i)) node.classList.add("peer");
+    });
+    $("passage").replaceChildren(content);
+    $("question").textContent = task.question;
+    $("answer").value = trial.draft || "";
+    for (const [path, checked] of Object.entries(trial.checkboxes)) {
+      const input = [...$("passage").querySelectorAll('input[type="checkbox"]')]
+        .find(el => el.closest("[data-block]").dataset.block === path);
+      if (input) input.checked = checked;
+    }
+  }
+  function show() {
+    const stage = session?.stage || "setup";
+    if (stage !== "read") $("passage").replaceChildren();
+    for (const page of pages) page.hidden = page.id !== stage;
+    let status = "Practice session";
+    if (session) {
+      if (["ready", "read", "reflect"].includes(stage)) status = "Task " + (session.index + 1) + " of " + session.trials.length;
+      if (stage === "grade") status = "Scoring " + (session.index + 1) + " of " + session.trials.length;
+      if (stage === "finish") status = "Completed";
+    }
+    $("progress").textContent = status;
+    if (stage === "read") renderPassage();
+    if (stage === "reflect") {
+      $("strategy").value = current().strategy || "";
+      $("effort").value = current().effort || "";
+    }
+    if (stage === "grade") {
+      const trial = current(), task = taskFor(trial);
+      $("grade-question").textContent = task.question;
+      $("given").textContent = trial.answer || "Couldn’t find it";
+      $("key").textContent = task.key;
+      $("rule").textContent = task.rule;
+      const options = [new Option("Choose a score", ""), new Option("Full credit", "correct"), new Option("No credit", "incorrect")];
+      if (task.id === "dev-03-bedroom-rug") options.push(new Option("Both amounts found, qualifier omitted", "qualifier_omitted"));
+      $("score").replaceChildren(...options);
+      if (trial.outcome === "not_found") {
+        $("score").replaceChildren(new Option("Couldn’t find it · no credit", "not_found"));
+      }
+    }
+    if (stage === "finish") {
+      const n = session.trials.length;
+      const correct = session.trials.filter(t => t.score === "correct").length;
+      $("result").textContent = correct + " of " + n + " scored full credit. Download the responses and event log.";
+      $("again").hidden = !session.download_requested;
+    }
+    if (stage !== "setup") {
+      $(stage).querySelector("h1").focus();
+      window.scrollTo(0, 0);
+    }
+  }
+  function go(stage) {
+    session.stage = stage;
+    persist();
+    show();
+  }
+  $("setup-form").onsubmit = e => {
+    e.preventDefault();
+    const schedule = $("schedule").value, scope = $("scope").value;
+    const trials = dataset.tasks.flatMap((task, i) => {
+      if (scope !== "all" && scope !== task.id) return [];
+      const original = (i % 2 === 0) === (schedule === "A");
+      return [{pair_id: task.id, condition: original ? "original" : "restructured", events: [], checkboxes: {}}];
+    });
+    session = {schema_version: "1.0", mode: "development_practice", session_id: crypto.randomUUID(),
+      dataset_sha256: dataset.sha256, schedule, created_at: now(), stage: "ready", index: 0, trials};
+    go("ready");
+  };
+  $("start").onclick = () => {
+    if (session.stage !== "ready") return;
+    const trial = current();
+    trial.clock_start_ms = clock();
+    trial.started_at = now();
+    trial.events.push({kind: "start", elapsed_ms: 0, detail: null, block: null});
+    go("read");
+  };
+  function submitAnswer(found) {
+    if (session.stage !== "read") return;
+    const trial = current();
+    trial.duration_ms = elapsed(trial);
+    trial.submitted_at = now();
+    trial.outcome = found ? "answered" : "not_found";
+    trial.answer = found ? $("answer").value.trim() : null;
+    trial.events.push({kind: "submit", elapsed_ms: trial.duration_ms, detail: trial.outcome, block: null});
+    delete trial.draft;
+    go("reflect");
+  }
+  $("answer").oninput = () => {
+    $("answer").setCustomValidity("");
+    current().draft = $("answer").value;
+    persist();
+  };
+  $("answer-form").onsubmit = e => {
+    e.preventDefault();
+    if (!$("answer").value.trim()) {
+      $("answer").setCustomValidity("Enter your answer or choose Couldn’t find it.");
+      $("answer").reportValidity();
+      return;
+    }
+    submitAnswer(true);
+  };
+  $("unable").onclick = () => submitAnswer(false);
+  const blockOf = target => target.closest?.("[data-block]")?.dataset.block || null;
+  const navKeys = new Set(["Tab","ArrowUp","ArrowDown","ArrowLeft","ArrowRight","Home","End","PageUp","PageDown","Enter","Escape"," "]);
+  // Browse keys intercepted by assistive technology never reach this listener.
+  const browseKeys = new Set(["h", "l", "i", "t", "k", "b", "x", "1", "2", "3", "4", "5", "6"]);
+  document.addEventListener("keydown", e => {
+    if (session?.stage !== "read") return;
+    const key = e.key.toLowerCase();
+    if (!navKeys.has(e.key) && !browseKeys.has(key) && !(key === "f" && (e.ctrlKey || e.metaKey))) return;
+    if (e.target.closest("textarea,input:not([type=checkbox]),[contenteditable=true]")) return;
+    const modifiers = ["ctrlKey","altKey","shiftKey","metaKey"].filter(k => e[k]).map(k => k.slice(0,-3));
+    record("browser_key", [...modifiers, e.key === " " ? "Space" : e.key].join("+"), blockOf(e.target));
+  });
+  for (const eventName of ["focusin", "click", "change"]) {
+    $("passage").addEventListener(eventName, e => {
+      if (session?.stage !== "read") return;
+      const block = blockOf(e.target);
+      if (eventName === "change" && e.target.matches('input[type="checkbox"]')) current().checkboxes[block] = e.target.checked;
+      record(eventName, e.target.localName, block);
+    });
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (session?.stage === "read") record("visibility", document.visibilityState);
+  });
+  $("reflection-form").oninput = () => {
+    $("strategy").setCustomValidity("");
+    current().strategy = $("strategy").value;
+    current().effort = $("effort").value ? Number($("effort").value) : null;
+    persist();
+  };
+  $("reflection-form").onsubmit = e => {
+    e.preventDefault();
+    const trial = current();
+    trial.strategy = $("strategy").value.trim();
+    if (!trial.strategy) {
+      $("strategy").setCustomValidity("Describe what you tried.");
+      $("strategy").reportValidity();
+      return;
+    }
+    trial.effort = Number($("effort").value);
+    if (session.index + 1 < session.trials.length) {
+      session.index++;
+      go("ready");
+    } else go("handoff");
+  };
+  $("grade-start").onclick = () => { session.index = 0; go("grade"); };
+  $("grade-form").onsubmit = e => {
+    e.preventDefault();
+    current().score = $("score").value;
+    if (session.index + 1 < session.trials.length) {
+      session.index++;
+      go("grade");
+    } else {
+      session.completed_at = now();
+      go("finish");
+    }
+  };
+  $("download").onclick = () => {
+    const {stage, index, download_requested, trials, ...metadata} = session;
+    const cleanTrials = trials.map(({clock_start_ms, checkboxes, ...trial}) => trial);
+    const result = {...metadata, trials: cleanTrials};
+    const url = URL.createObjectURL(new Blob([JSON.stringify(result, null, 2) + "\n"], {type:"application/json"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "practice-" + session.session_id + ".json";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    session.download_requested = true;
+    $("again").hidden = false;
+    persist();
+  };
+  $("again").onclick = () => {
+    if (saveAvailable) sessionStorage.removeItem(storageKey);
+    session = null;
+    show();
+    $("setup").querySelector("h1").focus();
+  };
+  try {
+    const saved = sessionStorage.getItem(storageKey);
+    if (saved) session = JSON.parse(saved);
+  } catch {
+    $("notice").textContent = "Saved progress is unavailable. Keep this tab open during practice.";
+  }
+  if (session?.stage === "read") record("reload", "resumed_reading");
+  show();
+})();
+</script>
+</body></html>

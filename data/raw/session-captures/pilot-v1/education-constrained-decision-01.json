@@ -1,0 +1,270 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-constrained-decision-01",
+  "prompt": "A student has three hours to study two chapters and practice problems. How should they divide the time?",
+  "collected_at": "2026-10-24T16:39:39-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A student should divide the ",
+            "type": "text"
+          },
+          {
+            "text": "3 hours (180 minutes)",
+            "type": "strong"
+          },
+          {
+            "text": " between studying both chapters, practicing problems, and reviewing mistakes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Recommended study schedule",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Activity",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Time",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Study Chapter 1",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "40 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Study Chapter 2",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "40 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Short break",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "10 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Practice problems from Chapter 1",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "30 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Practice problems from Chapter 2",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "30 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Review mistakes and key concepts",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "30 minutes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Total",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "180 minutes",
+                "type": "strong"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Tips for effective studying",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Focus on understanding:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Identify important concepts, formulas, and examples in each chapter.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Practice actively:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Solve problems without looking at the answers first.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review mistakes:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Spend the final 30 minutes correcting errors and revisiting difficult topics.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prioritize difficult material:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If one chapter is harder, allocate more time to it.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best approach:",
+            "type": "strong"
+          },
+          {
+            "text": " Spend 80 minutes studying, 60 minutes practicing, 30 minutes reviewing, and 10 minutes resting. This balances learning, application, and retention.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

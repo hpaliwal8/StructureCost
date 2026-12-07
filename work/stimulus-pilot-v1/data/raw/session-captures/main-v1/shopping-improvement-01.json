@@ -1,0 +1,362 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-improvement-01",
+  "prompt": "How can someone make product reviews more useful when opinions strongly disagree?",
+  "collected_at": "2026-11-05T03:11:06.548Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:50:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When opinions about a product strongly disagree, the best way to make reviews more useful is to ",
+            "type": "text"
+          },
+          {
+            "text": "focus on specific experiences, objective evidence, and individual needs rather than simply deciding who is right or wrong.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are seven practical strategies:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Explain the context of each review.",
+            "type": "strong"
+          },
+          {
+            "text": " Describe how long the product was used, what it was used for, and the reviewer's expectations. A product may work well for beginners but disappoint experienced users.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Focus on specific details.",
+            "type": "strong"
+          },
+          {
+            "text": " Instead of saying, \"This product is terrible,\" explain what went wrong. For example, \"The battery lasted only four hours instead of the advertised eight.\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Separate facts from personal preferences.",
+            "type": "strong"
+          },
+          {
+            "text": " Statements about battery life, dimensions, or defects can often be verified. Opinions about comfort, appearance, or ease of use are more subjective.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Identify patterns across reviews.",
+            "type": "strong"
+          },
+          {
+            "text": " Look for issues that multiple independent reviewers mention. Repeated complaints about durability may be more informative than one unusually negative experience.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Include both strengths and weaknesses.",
+            "type": "strong"
+          },
+          {
+            "text": " Balanced reviews help readers understand trade-offs. A laptop might offer excellent performance but have poor battery life.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Explain why opinions differ.",
+            "type": "strong"
+          },
+          {
+            "text": " Different expectations, usage conditions, experience levels, or product versions may account for conflicting ratings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Consider the credibility of reviewers.",
+            "type": "strong"
+          },
+          {
+            "text": " Give more weight to detailed reviews that describe actual use, acknowledge limitations, and provide supporting evidence. Be cautious of exaggerated praise or criticism.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example: Turning disagreement into useful information",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Suppose two customers review the same wireless headphones:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Review",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Rating",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Opinion",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Customer A",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "5/5",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "\"Amazing headphones! Perfect sound.\"",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Customer B",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "1/5",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "\"Terrible headphones! Not worth the money.\"",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "Neither review explains much about the product.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A more useful comparison would be:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Customer A:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " \"The headphones provide clear sound, strong bass, and good noise cancellation during my daily commute.\"",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Customer B:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " \"The sound quality is good, but the headphones become uncomfortable after two hours of continuous use.\"",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Now potential buyers can understand why the experiences differ and decide which factors matter most to them.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "The key principle",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful review doesn't need to eliminate disagreement—it needs to explain it.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "When reviews clarify who a product works for, under what conditions, and why experiences differ, conflicting opinions become valuable information rather than confusion.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Ultimately, the goal is to help consumers answer a more meaningful question: ",
+            "type": "text"
+          },
+          {
+            "text": "\"Is this product right for my particular needs?\"",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

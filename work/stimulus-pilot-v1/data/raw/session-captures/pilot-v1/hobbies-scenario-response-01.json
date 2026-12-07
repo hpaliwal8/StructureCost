@@ -1,0 +1,176 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "hobbies-scenario-response-01",
+  "prompt": "What should someone do if rain starts halfway through an outdoor group picnic?",
+  "collected_at": "2026-10-24T16:43:18-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If rain starts halfway through an outdoor group picnic, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "stay calm, keep everyone safe, and quickly adjust the plan",
+            "type": "strong"
+          },
+          {
+            "text": " so the group can still enjoy their time together.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Check the weather conditions.",
+            "type": "strong"
+          },
+          {
+            "text": " Determine whether it's a light shower or a heavy storm. If there's thunder or lightning, move everyone into a substantial building or enclosed vehicle immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Find suitable shelter.",
+            "type": "strong"
+          },
+          {
+            "text": " If it's just raining, move the group to a nearby pavilion, covered picnic area, or indoor space. Avoid sheltering under trees during thunderstorms.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Protect food and belongings.",
+            "type": "strong"
+          },
+          {
+            "text": " Cover food, pack away electronics, and move blankets, bags, and other items somewhere dry. Discard food that becomes contaminated.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Communicate with the group.",
+            "type": "strong"
+          },
+          {
+            "text": " Let everyone know the plan, especially if the group includes children or older adults who may need assistance.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Adjust the activities.",
+            "type": "strong"
+          },
+          {
+            "text": " If safe shelter is available, continue with indoor games, conversations, or group activities.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Decide whether to continue or leave.",
+            "type": "strong"
+          },
+          {
+            "text": " If the rain is light and temporary, the group might wait it out. If conditions worsen, it's better to end the picnic early or relocate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Keep everyone's spirits up.",
+            "type": "strong"
+          },
+          {
+            "text": " A positive attitude and a little flexibility can turn unexpected rain into a memorable group experience.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key is to prioritize safety while staying flexible.",
+            "type": "strong"
+          },
+          {
+            "text": " A little rain doesn't necessarily have to ruin a picnic, but heavy rain, lightning, or strong winds are good reasons to change plans immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

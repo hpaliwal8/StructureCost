@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/session-preflight-evidence.schema.json",
+  "title": "Structure Costs ChatGPT session preflight evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "preflight_version",
+    "verified_at",
+    "surface",
+    "selected_model",
+    "reasoning_effort",
+    "generation_mode",
+    "chat_mode",
+    "personalization"
+  ],
+  "properties": {
+    "preflight_version": {"const": "chatgpt-session-preflight-v1"},
+    "verified_at": {"type": "string", "format": "date-time"},
+    "surface": {"const": "Chat"},
+    "selected_model": {"const": "GPT-6"},
+    "reasoning_effort": {"const": "Medium"},
+    "generation_mode": {"const": "standard"},
+    "chat_mode": {"const": "temporary_chat"},
+    "personalization": {"const": "unpersonalized"}
+  }
+}

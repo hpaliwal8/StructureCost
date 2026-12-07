@@ -1,0 +1,204 @@
+[
+  {
+    "type": "heading",
+    "level": 1,
+    "segments": [
+      {
+        "type": "text",
+        "text": "A little structure goes a long way."
+      }
+    ]
+  },
+  {
+    "type": "paragraph",
+    "segments": [
+      {
+        "type": "text",
+        "text": "A document is more than a string. It has "
+      },
+      {
+        "type": "strong",
+        "text": "shape."
+      }
+    ]
+  },
+  {
+    "type": "paragraph",
+    "segments": [
+      {
+        "type": "text",
+        "text": "Mix ordinary text with "
+      },
+      {
+        "type": "strong",
+        "text": "a little emphasis"
+      },
+      {
+        "type": "text",
+        "text": ", then nest your ideas as deeply as they need to go."
+      }
+    ]
+  },
+  {
+    "type": "heading",
+    "level": 2,
+    "segments": [
+      {
+        "type": "text",
+        "text": "One block, many possibilities"
+      }
+    ]
+  },
+  {
+    "type": "list",
+    "ordered": true,
+    "start": 3,
+    "items": [
+      {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Start with the basics."
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "segments": [
+                      {
+                        "type": "text",
+                        "text": "Paragraphs give your ideas room to breathe."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "segments": [
+                      {
+                        "type": "text",
+                        "text": "Headings make them easy to find."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list",
+                    "ordered": true,
+                    "start": 1,
+                    "items": [
+                      {
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "segments": [
+                              {
+                                "type": "text",
+                                "text": "Use levels 1 through 6."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "segments": [
+                              {
+                                "type": "text",
+                                "text": "Keep "
+                              },
+                              {
+                                "type": "strong",
+                                "text": "important words bold."
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Keep related ideas together."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "segments": [
+              {
+                "type": "text",
+                "text": "List items can contain several paragraphs, headings, and more lists."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Take the result with you."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Export HTML for a standalone, readable document."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "heading",
+    "level": 3,
+    "segments": [
+      {
+        "type": "text",
+        "text": "Literal text stays literal"
+      }
+    ]
+  },
+  {
+    "type": "paragraph",
+    "segments": [
+      {
+        "type": "text",
+        "text": "Even <script>alert(\"hello\")</script> is just text here. No markup is executed."
+      }
+    ]
+  }
+]

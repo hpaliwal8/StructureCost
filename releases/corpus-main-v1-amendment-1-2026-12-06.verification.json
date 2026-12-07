@@ -1,0 +1,21 @@
+{
+  "archive": "corpus-main-v1-amendment-1-2026-12-06.zip",
+  "archive_sha256": "dd36142fb3f643856347296e90e83f736fd4789bcb90bbe8ef9da3de535187b5",
+  "verified_at": "2026-12-06T05:29:43.830252+00:00",
+  "python_version": "3.9.6",
+  "all_packaged_file_hashes_match": true,
+  "archive_integrity_passed": true,
+  "tests_passed": 80,
+  "corpus_audit": {
+    "analyzed": 90,
+    "warnings": 0,
+    "errors": 0
+  },
+  "independent_structure_checks_passed": 90,
+  "reproduced_artifacts_byte_identical": {
+    "analysis.jsonl": true,
+    "audit.jsonl": true,
+    "summary.json": true
+  },
+  "frozen_workspace_files_still_match": true
+}

@@ -1,0 +1,302 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-explanation-01",
+  "prompt": "Why can changing a sleep schedule on weekends make Monday mornings feel harder?",
+  "collected_at": "2026-11-05T02:42:39.736Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:18:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Changing your sleep schedule on weekends can make Monday mornings harder because it disrupts your body's ",
+            "type": "text"
+          },
+          {
+            "text": "internal biological clock",
+            "type": "strong"
+          },
+          {
+            "text": ", also known as your circadian rhythm.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This effect is called ",
+            "type": "text"
+          },
+          {
+            "text": "social jet lag",
+            "type": "strong"
+          },
+          {
+            "text": ". It's similar to traveling across time zones, except you're changing your sleep schedule instead of your location.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Why it happens",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Your body clock shifts.",
+            "type": "strong"
+          },
+          {
+            "text": " If you stay up late and sleep in on weekends, your brain starts adjusting to those later hours.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Sunday night becomes harder.",
+            "type": "strong"
+          },
+          {
+            "text": " When you try to return to your normal bedtime, your body may not feel sleepy yet, making it difficult to fall asleep.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Monday's alarm feels too early.",
+            "type": "strong"
+          },
+          {
+            "text": " Your body may still be operating on your weekend schedule, so waking up early can feel like getting up in the middle of the night.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Sleep quality and alertness suffer.",
+            "type": "strong"
+          },
+          {
+            "text": " You may experience grogginess, difficulty concentrating, irritability, and lower energy on Monday morning.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Weekday schedule",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "10:30 PM bedtime",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6:30 AM wake-up",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Weekend schedule",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1:30 AM bedtime",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "9:30 AM wake-up",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Even though both schedules allow 8 hours of sleep, shifting your sleep and wake times by 3 hours can leave your body clock out of sync on Monday.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "How to make Mondays easier",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep your weekend wake-up time within about ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "one hour",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " of your weekday schedule.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Get natural sunlight soon after waking to help regulate your body clock.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid staying up significantly later on Friday and Saturday nights.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Aim for 7–9 hours of sleep per night if you're an adult.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Monday mornings can feel harder because your body is experiencing a mild form of jet lag. Keeping a consistent sleep schedule helps your brain know when to feel sleepy and when to feel alert.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-procedure-01",
+  "prompt": "How can a student turn a textbook chapter into useful study questions?",
+  "collected_at": "2026-11-05T02:49:54.714Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:47:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A student can turn a textbook chapter into useful study questions by using ",
+            "type": "text"
+          },
+          {
+            "text": "active reading and active recall",
+            "type": "strong"
+          },
+          {
+            "text": ". Instead of simply rereading or highlighting information, the student creates questions that require them to remember, explain, and apply what they have learned.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5 steps to create effective study questions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Preview the chapter.",
+            "type": "strong"
+          },
+          {
+            "text": " Look at the title, headings, subheadings, bold terms, diagrams, and chapter summary. These reveal the most important topics.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Turn headings into questions.",
+            "type": "strong"
+          },
+          {
+            "text": " Change each heading into a question. For example, if a heading says The Causes of the American Revolution, ask: \"What were the main causes of the American Revolution?\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Identify key concepts and facts.",
+            "type": "strong"
+          },
+          {
+            "text": " Look for important definitions, processes, dates, formulas, and relationships. Create questions that test understanding rather than just memorization.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Use different types of questions.",
+            "type": "strong"
+          },
+          {
+            "text": " Include questions that ask students to recall facts, explain concepts, compare ideas, analyze causes and effects, and apply information to new situations.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Test yourself without looking.",
+            "type": "strong"
+          },
+          {
+            "text": " After finishing a section, close the book and answer the questions from memory. Check your answers, correct mistakes, and review difficult questions later.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Examples of effective study questions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Suppose a student is studying a biology chapter about photosynthesis.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Question type",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Example",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Recall",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "What is photosynthesis?",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Understanding",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Why do plants need sunlight?",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Explanation",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "How do plants convert light energy into chemical energy?",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Comparison",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "How are photosynthesis and cellular respiration different?",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Application",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "What might happen to a plant that receives very little sunlight?",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Analysis",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Why is photosynthesis important to ecosystems?",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Practice: Turn a textbook passage into questions",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Example textbook passage",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "\"Evaporation occurs when liquid water changes into water vapor. Heat from the sun provides energy for this process. Evaporation is an important part of the water cycle.\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Test your understanding",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. What is evaporation?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Show answer",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "2. How does sunlight affect evaporation?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Show answer",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Why is evaporation important to the water cycle?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Show answer",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What makes a good study question?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful study question should be clear, focused on an important idea, and answerable without looking at the textbook. Strong questions often begin with ",
+            "type": "text"
+          },
+          {
+            "text": "how, why, compare, explain, or what would happen if",
+            "type": "strong"
+          },
+          {
+            "text": " because they encourage deeper thinking.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A practical goal:",
+            "type": "strong"
+          },
+          {
+            "text": " Create approximately 3–5 meaningful questions per major section, depending on its length and complexity. Include a mixture of easier recall questions and more challenging application questions.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key is to ",
+            "type": "text"
+          },
+          {
+            "text": "turn passive reading into active self-testing",
+            "type": "strong"
+          },
+          {
+            "text": ". When students can answer their own questions accurately without referring to the textbook, they are more likely to understand and remember the material.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

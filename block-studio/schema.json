@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Block Studio document",
+  "description": "An array of paragraph, heading, list, table and captured-control blocks. Runtime also limits characters, nodes and depth.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/block"
+  },
+  "$defs": {
+    "sliderNumber": {"type": ["number", "string"], "pattern": "^\\s*[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\\s*$"},
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "text"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "text",
+            "strong",
+            "link"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "href": {
+          "type": "string",
+          "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://",
+          "format": "uri"
+        }
+      },
+      "if": { "properties": { "type": { "const": "link" } } },
+      "then": { "required": ["href"] },
+      "else": { "not": { "required": ["href"] } }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/segment"
+      }
+    },
+    "block": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "segments"
+          ],
+          "properties": {
+            "type": {
+              "const": "paragraph"
+            },
+            "segments": {
+              "$ref": "#/$defs/segments"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "level",
+            "segments"
+          ],
+          "properties": {
+            "type": {
+              "const": "heading"
+            },
+            "level": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6
+            },
+            "segments": {
+              "$ref": "#/$defs/segments"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "items"
+          ],
+          "properties": {
+            "type": {
+              "const": "list"
+            },
+            "ordered": {
+              "type": "boolean",
+              "default": false
+            },
+            "start": {
+              "type": "integer",
+              "minimum": -2147483648,
+              "maximum": 2147483647,
+              "default": 1
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "blocks"
+                ],
+                "properties": {
+                  "blocks": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/block"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "rows"
+          ],
+          "properties": {
+            "type": {
+              "const": "table"
+            },
+            "header_rows": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/segments"
+                }
+              }
+            }
+          },
+          "description": "Rows must have equal cell counts; header_rows must not exceed row count (also checked at runtime)."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "role",
+            "name"
+          ],
+          "properties": {
+            "type": {
+              "const": "control"
+            },
+            "role": {
+              "enum": [
+                "button",
+                "checkbox",
+                "radio",
+                "slider"
+              ]
+            },
+            "name": {
+              "type": ["string", "null"]
+            },
+            "checked": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "disabled": {
+              "type": "boolean",
+              "default": false
+            },
+            "value": {
+              "type": [
+                "string",
+                "number",
+                "boolean",
+                "null"
+              ]
+            },
+            "value_min": {},
+            "value_max": {}
+          },
+          "if": { "properties": { "role": { "const": "radio" } } },
+          "else": { "properties": { "name": { "type": "string" } } },
+          "allOf": [
+            {
+              "if": { "properties": { "role": { "const": "slider" } } },
+              "then": {
+                "required": ["value_min", "value_max", "value"],
+                "properties": {
+                  "value_min": { "$ref": "#/$defs/sliderNumber" },
+                  "value_max": { "$ref": "#/$defs/sliderNumber" },
+                  "value": { "$ref": "#/$defs/sliderNumber" }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value_min": { "type": ["number", "null"] },
+                  "value_max": { "type": ["number", "null"] }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

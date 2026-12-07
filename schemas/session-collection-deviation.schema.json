@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/session-collection-deviation.schema.json",
+  "title": "Structure Costs ChatGPT session collection deviation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "deviation_version",
+    "corpus_version",
+    "prompt_id",
+    "prompt",
+    "attempt_number",
+    "trigger",
+    "occurred_at",
+    "surface",
+    "selected_model",
+    "reasoning_effort",
+    "generation_mode",
+    "chat_mode",
+    "personalization",
+    "stage",
+    "outcome",
+    "visible_message",
+    "retry_performed",
+    "replacement_used"
+  ],
+  "properties": {
+    "deviation_version": {"const": "session-collection-deviation-v1"},
+    "corpus_version": {"const": "corpus-pilot-v1"},
+    "prompt_id": {"type": "string", "minLength": 1},
+    "prompt": {"type": "string", "minLength": 1},
+    "attempt_number": {"type": "integer", "minimum": 1},
+    "trigger": {"enum": ["initial_collection", "user_requested_retry"]},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "surface": {"const": "Chat"},
+    "selected_model": {"const": "GPT-6"},
+    "reasoning_effort": {"const": "Medium"},
+    "generation_mode": {"const": "standard"},
+    "chat_mode": {"const": "temporary_chat"},
+    "personalization": {"const": "unpersonalized"},
+    "stage": {"const": "response_generation"},
+    "outcome": {"const": "response_failed_to_load"},
+    "visible_message": {"type": "string", "minLength": 1},
+    "retry_performed": {"type": "boolean"},
+    "replacement_used": {"const": false}
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"trigger": {"const": "initial_collection"}},
+        "required": ["trigger"]
+      },
+      "then": {
+        "properties": {
+          "attempt_number": {"const": 1},
+          "retry_performed": {"const": false}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"trigger": {"const": "user_requested_retry"}},
+        "required": ["trigger"]
+      },
+      "then": {
+        "properties": {
+          "attempt_number": {"minimum": 2},
+          "retry_performed": {"const": true}
+        }
+      }
+    }
+  ]
+}

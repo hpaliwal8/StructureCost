@@ -1,0 +1,205 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-troubleshooting-01",
+  "prompt": "What should a traveler check when their phone maps stop working away from the hotel?",
+  "collected_at": "2026-11-05T02:31:10.594Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:53:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a traveler's phone maps stop working away from the hotel, the first thing to check is ",
+            "type": "text"
+          },
+          {
+            "text": "whether the phone has a mobile data connection",
+            "type": "strong"
+          },
+          {
+            "text": ". Hotel Wi-Fi may have been providing internet access, but the phone might not have connectivity outside.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here’s a quick troubleshooting checklist:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Mobile data:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Make sure cellular data is turned on in the phone's settings.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Data roaming:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If traveling internationally, check whether data roaming is enabled and supported by the traveler's mobile plan or eSIM. Roaming charges may apply.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Signal strength:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Check whether the phone has a cellular signal or displays “No Service” or “SOS.”",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Airplane mode:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Make sure airplane mode is off. Try switching it on and off to reconnect.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Location services (GPS):",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Confirm location permissions are enabled for Google Maps or Apple Maps.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Internet connection:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Try opening a website to determine whether the problem is with connectivity or the maps app.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Offline maps:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Check whether maps of the destination were downloaded for offline use.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most likely cause:",
+            "type": "strong"
+          },
+          {
+            "text": " The traveler was using hotel Wi-Fi, and their phone doesn't have working mobile data outside the hotel.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Travel tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Download offline maps while connected to hotel Wi-Fi so navigation can continue without mobile internet. GPS positioning can often still work offline, although some map features require a connection.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

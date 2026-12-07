@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/analysis-record.schema.json",
+  "title": "Structure Costs analysis record",
+  "type": "object",
+  "required": ["schema_version", "record_id", "source", "simulator", "document", "traversal", "metrics", "target_metrics"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "record_id": {"type": "string"},
+    "source": {
+      "type": "object",
+      "required": ["prompt", "response_markdown", "metadata"],
+      "properties": {
+        "prompt": {"type": ["string", "null"]},
+        "response_markdown": {"type": "string"},
+        "metadata": {"type": "object"},
+        "structure_source": {"enum": ["captured_semantic_dom", "markdown"]}
+      }
+    },
+    "simulator": {
+      "type": "object",
+      "required": ["name", "version", "validated_against_nvda", "config", "disclaimer"],
+      "properties": {
+        "name": {"const": "generic-structural-traversal"},
+        "version": {"enum": ["0.2.0", "0.3.0"]},
+        "validated_against_nvda": {"const": false},
+        "config": {"type": "object"},
+        "disclaimer": {"type": "string"}
+      }
+    },
+    "document": {"$ref": "#/$defs/node"},
+    "traversal": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/event"}
+    },
+    "metrics": {"type": "object"},
+    "target_metrics": {"type": ["object", "null"]}
+  },
+  "$defs": {
+    "sourceSpan": {
+      "type": ["object", "null"],
+      "properties": {
+        "start_line": {"type": "integer"},
+        "end_line": {"type": "integer"}
+      },
+      "required": ["start_line", "end_line"]
+    },
+    "inlineElement": {
+      "type": "object",
+      "required": ["kind", "text", "start", "end", "destination"],
+      "properties": {
+        "kind": {"enum": ["bold_label", "link"]},
+        "text": {"type": "string"},
+        "start": {"type": "integer"},
+        "end": {"type": "integer"},
+        "destination": {"type": ["string", "null"]}
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": ["id", "kind", "text", "depth", "source", "attributes", "inline_elements", "children"],
+      "properties": {
+        "id": {"type": "string"},
+        "kind": {"enum": ["document", "heading", "paragraph", "list", "list_item", "table", "table_row", "table_cell", "code_block", "block_quote", "control", "thematic_break"]},
+        "text": {"type": "string"},
+        "depth": {"type": "integer", "minimum": 0},
+        "source": {"$ref": "#/$defs/sourceSpan"},
+        "attributes": {"type": "object"},
+        "inline_elements": {"type": "array", "items": {"$ref": "#/$defs/inlineElement"}},
+        "children": {"type": "array", "items": {"$ref": "#/$defs/node"}}
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["index", "node_id", "node_kind", "event_kind", "spoken_text", "source_text", "is_structural_announcement"],
+      "properties": {
+        "index": {"type": "integer", "minimum": 0},
+        "node_id": {"type": "string"},
+        "node_kind": {"type": "string"},
+        "event_kind": {"type": "string"},
+        "spoken_text": {"type": "string"},
+        "source_text": {"type": "string"},
+        "is_structural_announcement": {"type": "boolean"}
+      }
+    }
+  }
+}

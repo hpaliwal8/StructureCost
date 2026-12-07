@@ -1,0 +1,192 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-preparation-01",
+  "prompt": "How should a student prepare before meeting an instructor to discuss confusing material?",
+  "collected_at": "2026-11-05T02:52:18.751Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:49:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before meeting with an instructor to discuss confusing material, a student should ",
+            "type": "text"
+          },
+          {
+            "text": "prepare ahead of time to make the meeting productive and effective.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review the material:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Reread notes, textbooks, and assignments to identify what is confusing.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Identify specific questions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Write down the concepts, problems, or instructions that are difficult to understand.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Attempt the work independently:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Try solving problems or understanding the concepts before asking for help.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Bring relevant materials:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Have textbooks, class notes, assignments, and examples ready to reference.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prioritize questions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Focus on the most important or challenging topics first.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Be ready to explain the confusion:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Describe what you understand, where you get stuck, and what you have already tried.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep an open mind:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Be prepared to listen, take notes, and consider different explanations.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example",
+            "type": "strong"
+          },
+          {
+            "text": ", instead of saying, \"I don't understand this chapter,\" a student could say, \"I understand the first two steps of this problem, but I'm confused about how to apply the formula in step three.\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The goal is to come prepared with specific questions and a willingness to learn",
+            "type": "strong"
+          },
+          {
+            "text": ", so the instructor can provide focused guidance and help the student better understand the material.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

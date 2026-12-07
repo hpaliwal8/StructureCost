@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structure-costs"
+version = "0.1.0"
+description = "A transparent simulator for structural costs in LLM responses"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+structure-costs = "structure_costs.cli:main"
+structure-costs-compare = "structure_costs.pair_cli:main"
+structure-costs-corpus = "structure_costs.corpus_cli:main"
+structure-costs-session-import = "structure_costs.session_capture_cli:main"
+structure-costs-freeze-main = "structure_costs.collection_freeze:main"
+structure-costs-amend-corpus = "structure_costs.corpus_amendment:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

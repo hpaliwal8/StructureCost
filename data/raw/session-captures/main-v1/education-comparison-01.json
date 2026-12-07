@@ -1,0 +1,618 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-comparison-01",
+  "prompt": "What are the practical differences between studying alone and joining a small study group?",
+  "collected_at": "2026-11-05T02:50:45.371Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:47:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Studying alone and joining a small study group can both be effective, but they differ in ",
+            "type": "text"
+          },
+          {
+            "text": "focus, flexibility, motivation, understanding, and how you learn",
+            "type": "strong"
+          },
+          {
+            "text": ". The best choice depends on your learning style, the subject, and what you're trying to achieve.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Key practical differences",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Aspect",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Studying Alone",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Small Study Group (3–5 people)",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Concentration",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Fewer distractions and interruptions",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Discussions can help, but socializing may distract",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Learning pace",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Work at your own speed",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Adjust to the group's pace",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Understanding",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Rely on personal reasoning and resources",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Learn from different explanations and perspectives",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Motivation",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Requires self-discipline",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Members encourage and hold each other accountable",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Flexibility",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Study whenever and wherever you want",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Requires coordinating schedules",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Problem-solving",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Develop independent thinking",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Solve difficult problems collaboratively",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Feedback",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Difficult to notice your own mistakes",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Others can identify errors and knowledge gaps",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Time efficiency",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Efficient for focused individual tasks",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Efficient for discussing difficult concepts, but discussions take time",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. What each method looks like in practice",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Focused student studying library | Free Photo  - rawpixel",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Studying alone",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Imagine preparing for a mathematics exam. You can spend 45 minutes practicing equations, revisit topics you find difficult, and take breaks whenever needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best for:",
+            "type": "strong"
+          },
+          {
+            "text": " Memorization, reading, writing assignments, practicing problems, and reviewing personal weaknesses.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open 2026 Data Science Degree Careers Ranked by Salary, Growth, and Work-Life Balance | Research.com",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Studying in a small group",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Imagine preparing for the same mathematics exam with three classmates. Each person explains a different type of problem, and everyone compares approaches and corrects mistakes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best for:",
+            "type": "strong"
+          },
+          {
+            "text": " Discussing complex topics, preparing for oral exams, comparing solutions, and testing understanding by teaching others.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Advantages and disadvantages",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Studying alone",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Advantages: Greater independence, fewer distractions, personalized pace, and easier scheduling.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Disadvantages: Can feel isolating, requires self-motivation, and offers less immediate feedback.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Studying in a small group",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Advantages: Shared knowledge, increased motivation, opportunities to ask questions, and improved communication skills.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Disadvantages: Scheduling difficulties, possible distractions, uneven participation, and the risk of relying too heavily on others.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Which method should you choose?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "What's your main study goal?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "exam",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "focus",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "understand",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "motivation",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Combine both methods",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Start with independent review and practice questions. Then meet with a group to compare answers, explain tricky concepts, and test each other.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. A practical way to combine both",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For a two-hour study session, you could divide your time as follows:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "60 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Independent study",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "40 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Group discussion",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "20 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Individual self-test",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This is an example schedule rather than a fixed rule. Adjust it based on the difficulty of the material and how productive the group is.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Studying alone is generally better for concentration, flexibility, and independent practice. Small study groups are particularly useful for discussion, feedback, and motivation. Combining the two often gives you the advantages of both, especially when group sessions have clear goals and everyone participates.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-troubleshooting-01",
+  "prompt": "What should someone check if an expected card refund has not appeared on their statement?",
+  "collected_at": "2026-11-05T02:37:23.305Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:11:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If an expected refund hasn't appeared on a credit or debit card statement, there are several things someone should check:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Refund processing time:",
+            "type": "strong"
+          },
+          {
+            "text": " Refunds typically take 5–10 business days to appear, depending on the merchant and card issuer. Some may take longer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Refund confirmation:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether the merchant has actually processed the refund, rather than simply approved the request. Look for a confirmation email, receipt, or refund reference number.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Original payment method:",
+            "type": "strong"
+          },
+          {
+            "text": " Verify that the refund was issued to the same card used for the purchase. If the card was replaced, expired, or canceled, contact the card issuer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Recent transactions:",
+            "type": "strong"
+          },
+          {
+            "text": " Review the card's online transaction history, not just the monthly statement. The refund might appear as a credit, adjustment, or reversed transaction.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Original transaction date:",
+            "type": "strong"
+          },
+          {
+            "text": " Some card issuers display refunds alongside the original purchase rather than on the date the refund was processed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Refund amount:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether the refund was partial or whether shipping fees, service charges, or other deductions were excluded.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Merchant and bank status:",
+            "type": "strong"
+          },
+          {
+            "text": " Contact the merchant to confirm the refund was issued. If confirmed but still missing, ask for a refund tracking reference (such as an ARN) and contact the card issuer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "What to do next:",
+            "type": "strong"
+          },
+          {
+            "text": " If the merchant's stated refund timeframe has passed, contact the card issuer with the refund confirmation, transaction date, amount, and reference number.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If the refund remains missing, ask the card issuer about opening a dispute. ",
+            "type": "text"
+          },
+          {
+            "text": "Be mindful of dispute deadlines",
+            "type": "strong"
+          },
+          {
+            "text": ", particularly for credit cards, because waiting too long could affect your rights to challenge the charge.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

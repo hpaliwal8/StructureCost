@@ -1,0 +1,856 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "hobbies-comparison-01",
+  "prompt": "What are the practical differences between joining a hobby class and learning from online tutorials?",
+  "collected_at": "2026-11-05T03:13:39.891Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:56:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Both joining a hobby class and learning through online tutorials can help you develop new skills, but they differ in ",
+            "type": "text"
+          },
+          {
+            "text": "cost, flexibility, social interaction, feedback, and learning experience",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Practical differences at a glance",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Factor",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Hobby class",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Online tutorials",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Cost",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Usually more expensive due to instructor fees and materials",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Often free or relatively inexpensive",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Schedule",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Fixed times and locations",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Learn anytime, at your own pace",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Guidance",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Direct instruction from an experienced teacher",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Mostly self-guided learning",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Feedback",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Immediate corrections and personalized advice",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Limited feedback unless there's an online community",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Social interaction",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Meet people who share your interests",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Usually independent, with optional online communities",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Motivation",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Regular sessions create accountability",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Requires more self-discipline",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Equipment",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "May provide tools, materials, and facilities",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Often need to supply your own",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Learning pace",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Follows the class structure",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Easy to pause, repeat, or skip lessons",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Joining a hobby class",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Pottery class",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open In-Person Group Painting Workshop — Ashwini Sadekar",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open The Vessel | Community Ceramic Studio",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Best for people who prefer structured, hands-on learning and social interaction.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Advantages:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Personalized feedback:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Instructors can identify mistakes and help you improve immediately.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Social opportunities:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " You can meet people, exchange ideas, and make friends.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Better accountability:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Scheduled lessons encourage consistent practice.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Access to equipment:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Classes may provide expensive tools or specialized facilities.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Disadvantages:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Higher costs, especially for multiweek courses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Less flexibility because of fixed schedules.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Travel time and possible commuting expenses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Group lessons may move too quickly or slowly for your needs.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, joining a pottery class gives you access to a pottery wheel, kiln, materials, and an instructor who can correct your technique.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Learning from online tutorials",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Woman learns to draw online",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Learning to Learn: Mastering the Most Valuable Skill of All",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Zoom Üzerinden Gitar Birebir Ders | Verimli Online Eğitim Mümkün mü?",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Best for independent learners who value flexibility, affordability, and convenience.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Advantages:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Learn whenever you want:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Practice around work, school, or family commitments.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Lower costs:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Many tutorials on platforms such as YouTube are free.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Control your pace:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Replay difficult explanations and skip familiar material.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "More variety:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Explore different techniques, instructors, and hobby styles.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Disadvantages:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "No immediate instructor feedback.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Easier to lose motivation or develop inconsistent practice habits.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Tutorial quality varies considerably.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Some hobbies require equipment that can be expensive to purchase.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, learning photography through online tutorials allows you to practice camera settings whenever you have free time, but you may need to identify and correct your own mistakes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Which option should you choose?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "What's most important to you?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "feedback",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "social",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "budget",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "flexibility",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "mixed",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Hobby class",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A teacher can observe your technique, correct mistakes, and answer questions immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A practical middle ground",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "You don't necessarily have to choose one method exclusively. A useful approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "start with free online tutorials to see whether you enjoy a hobby",
+            "type": "strong"
+          },
+          {
+            "text": ", then join a beginner class if you want structured guidance, access to equipment, or opportunities to meet others.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For hobbies such as cooking, pottery, dancing, and woodworking, in-person instruction can be especially valuable. For hobbies such as drawing, photography, creative writing, and basic coding, online tutorials can be an effective and affordable starting point.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Hobby classes offer structure, community, and direct feedback, while online tutorials provide convenience, independence, and lower costs. The better choice depends on how you like to learn and what you want to gain from the hobby.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

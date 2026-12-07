@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+outputs/*.jsonl
+outputs/**/analysis.jsonl
+outputs/**/audit.jsonl
+outputs/**/summary.json

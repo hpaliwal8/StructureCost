@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/session-capture.schema.json",
+  "title": "Structure Costs rendered ChatGPT response capture",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "capture_version",
+    "prompt_id",
+    "prompt",
+    "collected_at",
+    "surface",
+    "selected_model",
+    "reasoning_effort",
+    "generation_mode",
+    "chat_mode",
+    "personalization",
+    "response_status",
+    "response_semantic_dom",
+    "human_review"
+  ],
+  "properties": {
+    "capture_version": {"const": "chatgpt-session-semantic-dom-v1"},
+    "prompt_id": {"type": "string", "minLength": 1},
+    "prompt": {"type": "string", "minLength": 1},
+    "collected_at": {"type": "string", "format": "date-time"},
+    "surface": {"const": "Chat"},
+    "selected_model": {"const": "GPT-6"},
+    "reasoning_effort": {"const": "Medium"},
+    "generation_mode": {"const": "standard"},
+    "chat_mode": {"const": "temporary_chat"},
+    "personalization": {"const": "unpersonalized"},
+    "response_status": {"const": "complete"},
+    "response_semantic_dom": {"$ref": "#/$defs/semanticDom"},
+    "human_review": {"$ref": "#/$defs/humanReview"}
+  },
+  "$defs": {
+    "humanReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "personal_data",
+        "capture_accuracy",
+        "interactive_elements",
+        "notes"
+      ],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "needs_changes", "excluded"]},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": ["string", "null"], "format": "date-time"},
+        "personal_data": {"enum": ["pending", "none", "found"]},
+        "capture_accuracy": {"enum": ["pending", "pass", "issue"]},
+        "interactive_elements": {
+          "enum": ["pending", "pass", "issue", "not_applicable"]
+        },
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "semanticDom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "blocks"],
+      "properties": {
+        "version": {"const": "chatgpt-session-semantic-dom-v1"},
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/block"}
+        }
+      }
+    },
+    "segment": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "text"],
+          "properties": {
+            "type": {"enum": ["text", "strong", "emphasis", "inline_code"]},
+            "text": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "text", "href"],
+          "properties": {
+            "type": {"const": "link"},
+            "text": {"type": "string"},
+            "href": {"type": "string", "minLength": 1}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": {"type": {"const": "line_break"}}
+        }
+      ]
+    },
+    "segments": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/segment"}
+    },
+    "block": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "level", "segments"],
+          "properties": {
+            "type": {"const": "heading"},
+            "level": {"type": "integer", "minimum": 1, "maximum": 6},
+            "segments": {"$ref": "#/$defs/segments"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "segments"],
+          "properties": {
+            "type": {"const": "paragraph"},
+            "segments": {"$ref": "#/$defs/segments"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "ordered", "items"],
+          "properties": {
+            "type": {"const": "list"},
+            "ordered": {"type": "boolean"},
+            "start": {"type": "integer", "minimum": 1},
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["blocks"],
+                "properties": {
+                  "blocks": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {"$ref": "#/$defs/block"}
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "header_rows", "rows"],
+          "properties": {
+            "type": {"const": "table"},
+            "header_rows": {"const": 1},
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"$ref": "#/$defs/segments"}
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "text", "language"],
+          "properties": {
+            "type": {"const": "code"},
+            "text": {"type": "string"},
+            "language": {"type": ["string", "null"]}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "blocks"],
+          "properties": {
+            "type": {"const": "quote"},
+            "blocks": {
+              "type": "array",
+              "minItems": 1,
+              "items": {"$ref": "#/$defs/block"}
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": {"type": {"const": "thematic_break"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "role",
+            "name",
+            "value",
+            "value_min",
+            "value_max",
+            "disabled"
+          ],
+          "properties": {
+            "type": {"const": "control"},
+            "role": {"type": "string", "minLength": 1},
+            "name": {"type": ["string", "null"]},
+            "value": {"type": ["string", "null"]},
+            "value_min": {"type": ["string", "null"]},
+            "value_max": {"type": ["string", "null"]},
+            "disabled": {"type": "boolean"},
+            "checked": {"type": ["boolean", "null"]}
+          }
+        }
+      ]
+    }
+  }
+}

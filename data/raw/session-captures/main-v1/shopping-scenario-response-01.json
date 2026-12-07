@@ -1,0 +1,175 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "shopping-scenario-response-01",
+  "prompt": "What should someone do after receiving a product that works but does not match its description?",
+  "collected_at": "2026-11-05T03:11:27.584Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:51:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If someone receives a product that works but does not match its description, they should ",
+            "type": "text"
+          },
+          {
+            "text": "contact the seller and request a suitable resolution",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the recommended steps:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check the product description:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Compare the item received with the advertised features, specifications, images, and details.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Gather evidence:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Take photos of the product and save screenshots of the original listing, order confirmation, and receipt.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Contact the seller:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Politely explain the differences and provide evidence.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Request a resolution:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Ask for a replacement that matches the description, a full refund, or a partial refund if they prefer to keep the item.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Review the return policy:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Check the seller's return procedures and deadlines.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Escalate if necessary:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If the seller refuses to help, open a dispute through the marketplace or payment provider. In the U.S., a product that is materially different from its description may also qualify for consumer protection remedies.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key point:",
+            "type": "strong"
+          },
+          {
+            "text": " A product being functional does not necessarily mean it meets the seller's obligations. Customers generally have the right to receive what was advertised, and they should seek a fair resolution when the product is not as described.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

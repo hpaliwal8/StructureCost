@@ -1,0 +1,357 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-improvement-01",
+  "prompt": "How can someone make recurring status updates more useful without making them much longer?",
+  "collected_at": "2026-11-05T02:58:07.564Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:55:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The key to making recurring status updates more useful without making them longer is to ",
+            "type": "text"
+          },
+          {
+            "text": "focus less on describing activity and more on communicating progress, changes, risks, and next steps.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are six practical ways to improve them:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Lead with the takeaway.",
+            "type": "strong"
+          },
+          {
+            "text": " Start with the overall status: on track, at risk, or blocked. Readers should understand the situation immediately.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Highlight what changed.",
+            "type": "strong"
+          },
+          {
+            "text": " Instead of repeating information from previous updates, focus on what's new, completed, delayed, or different.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Emphasize outcomes over activities.",
+            "type": "strong"
+          },
+          {
+            "text": " Replace “Worked on the customer onboarding process” with “Reduced onboarding time from five days to three.”",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Make blockers actionable.",
+            "type": "strong"
+          },
+          {
+            "text": " Don't just mention problems. Explain their impact, who can help, and what decision or action is needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Include clear next steps.",
+            "type": "strong"
+          },
+          {
+            "text": " State what will happen next, who owns it, and when it's expected.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Use a consistent format.",
+            "type": "strong"
+          },
+          {
+            "text": " A predictable structure makes updates easier to scan and compare over time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example: Before and after",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Before: Activity-focused",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Less useful",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This week, we continued working on the dashboard project, met with stakeholders, discussed several technical issues, and made progress on testing. We plan to continue working on the remaining tasks next week.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "After: Decision-focused",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "More useful",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Status:",
+            "type": "strong"
+          },
+          {
+            "text": " At risk — dashboard launch may slip two days.",
+            "type": "text"
+          },
+          {
+            "text": "Completed:",
+            "type": "strong"
+          },
+          {
+            "text": " Testing is 90% finished; stakeholder review approved.",
+            "type": "text"
+          },
+          {
+            "text": "Blocker:",
+            "type": "strong"
+          },
+          {
+            "text": " API issue requires engineering support by Thursday.",
+            "type": "text"
+          },
+          {
+            "text": "Next:",
+            "type": "strong"
+          },
+          {
+            "text": " Resolve API issue Thursday; finish testing Friday.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative examples using fictional project details.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A simple reusable template",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Weekly status update",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Copy",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Status:",
+            "type": "strong"
+          },
+          {
+            "text": " [Overall health + key takeaway]",
+            "type": "text"
+          },
+          {
+            "text": "Progress:",
+            "type": "strong"
+          },
+          {
+            "text": " [Most meaningful result since last update]",
+            "type": "text"
+          },
+          {
+            "text": "Risk/Blocker:",
+            "type": "strong"
+          },
+          {
+            "text": " [Issue and impact, if any]",
+            "type": "text"
+          },
+          {
+            "text": "Next:",
+            "type": "strong"
+          },
+          {
+            "text": " [Action + owner + deadline]",
+            "type": "text"
+          },
+          {
+            "text": "Decision needed:",
+            "type": "strong"
+          },
+          {
+            "text": " [Specific request, only if necessary]",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful editing rule is to ask: ",
+            "type": "text"
+          },
+          {
+            "text": "“What does the reader need to know, decide, or do differently after reading this?”",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If a sentence doesn't help answer that question, it's a candidate for removal.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The goal isn't to report everything that happened. It's to give readers enough information to understand progress, spot problems early, and take action—with minimal reading effort.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

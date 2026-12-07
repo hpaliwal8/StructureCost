@@ -1,0 +1,427 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "hobbies-planning-01",
+  "prompt": "How can a small book club plan monthly meetings when members have different schedules?",
+  "collected_at": "2026-11-05T03:14:13.948Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:57:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A small book club can plan monthly meetings around different schedules by using a ",
+            "type": "text"
+          },
+          {
+            "text": "flexible but consistent scheduling system",
+            "type": "strong"
+          },
+          {
+            "text": ". The goal is to make meetings predictable while ensuring everyone has a fair chance to participate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are seven practical strategies:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "1. Use a monthly availability poll",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Send a poll 2–3 weeks before each meeting to find the best date and time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Tools such as Doodle, When2meet, or Google Forms can help members indicate their availability.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "2. Establish a regular meeting window",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose a predictable pattern, such as the second Thursday evening or the first Sunday afternoon of each month. Members can plan ahead, even when the exact date occasionally changes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "3. Rotate meeting days and times",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "If some members work evenings while others have weekend commitments, alternate between weekday evenings and weekend afternoons. This prevents the same people from repeatedly missing meetings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "4. Set a minimum attendance requirement",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Agree that meetings can proceed when a certain number of members are available, rather than requiring everyone to attend.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For example, a six-person club might meet whenever at least four members can participate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "5. Offer virtual or hybrid participation",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Allow members to join through Zoom or Google Meet when they cannot attend in person. This is especially useful for members with travel, childcare, or transportation challenges.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "6. Plan several months ahead",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose books and tentative meeting dates for the next three months. Members can then reserve time in their calendars.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "7. Keep absent members involved",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Create a group chat where members can share favorite quotes, discussion questions, or reflections. This lets people participate even if they miss a meeting.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example monthly scheduling process",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Week 1 — Check availability",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "The organizer sends a poll with three possible dates.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Week 2 — Confirm the meeting",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Select the date that works for the most members, then send a calendar invitation.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Week 3 — Share reminders",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Post discussion questions and confirm the location or video link.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Week 4 — Hold the meeting",
+                    "type": "strong"
+                  },
+                  {
+                    "text": "Meet for 60–90 minutes, then share highlights with anyone who missed it.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example meeting schedule",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Month",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Meeting time",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Format",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "January",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Thursday, 7 PM",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "In person",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "February",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Sunday, 3 PM",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Virtual",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "March",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Thursday, 7 PM",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Hybrid",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "April",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Sunday, 3 PM",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "In person",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "This rotation makes participation more equitable for members with different work and family commitments.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "My recommendation:",
+            "type": "strong"
+          },
+          {
+            "text": " For a small club of 5–8 people, use a recurring monthly meeting window, send an availability poll when needed, and confirm the date at least two weeks ahead. Don't require perfect attendance every month—consistency and enjoyable discussions matter more than having everyone present every time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

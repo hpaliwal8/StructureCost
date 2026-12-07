@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/corpus-summary.schema.json",
+  "title": "Structure Costs corpus summary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "corpus_versions",
+    "records_total",
+    "records_analyzed",
+    "records_with_targets",
+    "unique_response_hashes",
+    "status_counts",
+    "diagnostic_counts",
+    "prompt_category_counts",
+    "duplicate_response_groups",
+    "element_totals",
+    "element_presence_counts",
+    "inline_element_totals",
+    "inline_element_presence_counts",
+    "metric_distributions",
+    "manual_review_queue",
+    "simulator_config",
+    "disclaimer"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "corpus_versions": {"type": "array", "items": {"type": "string"}},
+    "records_total": {"type": "integer", "minimum": 0},
+    "records_analyzed": {"type": "integer", "minimum": 0},
+    "records_with_targets": {"type": "integer", "minimum": 0},
+    "unique_response_hashes": {"type": "integer", "minimum": 0},
+    "status_counts": {"$ref": "#/$defs/countMap"},
+    "diagnostic_counts": {"$ref": "#/$defs/countMap"},
+    "prompt_category_counts": {"$ref": "#/$defs/countMap"},
+    "duplicate_response_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["response_sha256", "records"],
+        "properties": {
+          "response_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "records": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["source_line", "record_id"],
+              "properties": {
+                "source_line": {"type": "integer", "minimum": 1},
+                "record_id": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "element_totals": {"$ref": "#/$defs/countMap"},
+    "element_presence_counts": {"$ref": "#/$defs/countMap"},
+    "inline_element_totals": {"$ref": "#/$defs/countMap"},
+    "inline_element_presence_counts": {"$ref": "#/$defs/countMap"},
+    "metric_distributions": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/distribution"}
+    },
+    "manual_review_queue": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["record_id", "source_line"],
+        "properties": {
+          "record_id": {"type": ["string", "null"]},
+          "source_line": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "simulator_config": {"type": "object"},
+    "disclaimer": {"type": "string"}
+  },
+  "$defs": {
+    "countMap": {
+      "type": "object",
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "distribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["count", "minimum", "median", "mean", "maximum"],
+      "properties": {
+        "count": {"type": "integer", "minimum": 0},
+        "minimum": {"type": ["number", "null"]},
+        "median": {"type": ["number", "null"]},
+        "mean": {"type": ["number", "null"]},
+        "maximum": {"type": ["number", "null"]}
+      }
+    }
+  }
+}

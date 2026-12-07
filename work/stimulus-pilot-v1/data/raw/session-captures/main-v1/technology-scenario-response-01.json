@@ -1,0 +1,162 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-scenario-response-01",
+  "prompt": "What should someone do if a laptop starts installing an update shortly before an online meeting?",
+  "collected_at": "2026-11-05T03:05:29.679Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:05:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If a laptop starts installing an update shortly before an online meeting, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "stay calm, avoid interrupting the update, and prepare a backup plan.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check the update progress.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " See whether the installation is nearly complete and how much time remains.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Avoid forcing a shutdown.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Turning off the laptop during an update could cause software problems.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Notify the meeting organizer.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Let them know you might be a few minutes late because of an unexpected update.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use another device.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Join the meeting using a smartphone, tablet, or another computer if available.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep the laptop plugged in.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " This helps prevent the device from losing power during installation.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Join as soon as possible.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Once the update finishes, check your internet connection, microphone, and camera before joining.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best option:",
+            "type": "strong"
+          },
+          {
+            "text": " If the meeting is about to begin, join using your phone while the laptop finishes updating. This allows you to attend without risking damage to your computer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

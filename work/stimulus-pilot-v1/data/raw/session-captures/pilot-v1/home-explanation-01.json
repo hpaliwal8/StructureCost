@@ -1,0 +1,357 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "home-explanation-01",
+  "prompt": "Why does condensation sometimes form on the inside of windows, and what affects how much appears?",
+  "collected_at": "2026-10-24T16:29:54-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Condensation forms on the inside of windows when ",
+            "type": "text"
+          },
+          {
+            "text": "warm, moist indoor air comes into contact with cold window glass",
+            "type": "strong"
+          },
+          {
+            "text": ". The air next to the glass cools, and if it becomes cold enough, some of its water vapor turns into tiny liquid droplets.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This happens because ",
+            "type": "text"
+          },
+          {
+            "text": "cold air can hold less water vapor at saturation than warm air",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "How condensation forms",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Warm indoor air cools against the window, causing water droplets to form on the interior glass.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The critical temperature is called the ",
+            "type": "text"
+          },
+          {
+            "text": "dew point",
+            "type": "strong"
+          },
+          {
+            "text": ". When the interior surface of the glass falls below the dew point of the surrounding air, condensation can form.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What affects the amount of condensation?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Indoor humidity:",
+            "type": "strong"
+          },
+          {
+            "text": " The more water vapor in the air, the more condensation can form. Cooking, showering, drying clothes indoors, and even breathing increase humidity.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Outdoor temperature:",
+            "type": "strong"
+          },
+          {
+            "text": " Colder weather usually makes the inside surface of the window colder, increasing condensation.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Indoor temperature:",
+            "type": "strong"
+          },
+          {
+            "text": " Warmer indoor air can contain more water vapor. If the moisture content stays the same, increasing indoor temperature can warm the glass and reduce condensation.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Window insulation:",
+            "type": "strong"
+          },
+          {
+            "text": " Single-glazed windows generally become colder on the inside than double- or triple-glazed windows, making condensation more likely.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Ventilation:",
+            "type": "strong"
+          },
+          {
+            "text": " Good ventilation helps remove excess moisture. Poor ventilation allows humidity to build up, increasing condensation.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Air circulation:",
+            "type": "strong"
+          },
+          {
+            "text": " Curtains, blinds, and furniture can restrict warm air from reaching the glass, leaving the window surface colder.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "An example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Imagine a room at 20°C with different humidity levels:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Relative humidity",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Approximate dew point",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "30%",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "2°C",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "50%",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "9°C",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "70%",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "14°C",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "If the interior glass temperature is 10°C, condensation is unlikely at 30% or 50% humidity but likely at 70% humidity.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "This shows that ",
+            "type": "text"
+          },
+          {
+            "text": "condensation depends on both the amount of moisture in the air and the temperature of the glass",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "How can condensation be reduced?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Keeping indoor humidity around 30–50%, using extractor fans while cooking or showering, improving ventilation, and installing better-insulated windows can all help.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "In summary:",
+            "type": "strong"
+          },
+          {
+            "text": " More condensation generally appears when indoor air is humid, outdoor temperatures are low, windows are poorly insulated, or ventilation is inadequate. The key factor is whether the glass becomes colder than the indoor air's dew point.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "One important distinction: condensation on the room-facing surface usually relates to humidity and temperature, while condensation between the panes of a double-glazed window often indicates a failed window seal.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

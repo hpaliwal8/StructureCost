@@ -1,0 +1,376 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-troubleshooting-01",
+  "prompt": "What can a student try when class examples make sense but new problems remain difficult?",
+  "collected_at": "2026-11-05T02:51:55.852Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:49:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When a student understands examples in class but struggles with new problems, it often means they understand the explanation but need more practice ",
+            "type": "text"
+          },
+          {
+            "text": "applying the concepts independently",
+            "type": "strong"
+          },
+          {
+            "text": ". This is a normal part of learning.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are some strategies they can try:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Practice without looking at examples.",
+            "type": "strong"
+          },
+          {
+            "text": " After studying a worked example, cover the solution and try solving it from scratch. This helps build independent problem-solving skills.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Explain the concept in their own words.",
+            "type": "strong"
+          },
+          {
+            "text": " Instead of memorizing steps, the student should explain why each step works. If they cannot explain something clearly, that may reveal a gap in understanding.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Start with similar problems, then increase difficulty.",
+            "type": "strong"
+          },
+          {
+            "text": " Begin with problems that closely resemble class examples. Gradually move to unfamiliar problems that require adapting the method.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Identify what is different about the new problem.",
+            "type": "strong"
+          },
+          {
+            "text": " Ask:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What information is given?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "What am I trying to find?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Which concepts might apply?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "How is this different from the examples I already understand?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Break difficult problems into smaller steps.",
+            "type": "strong"
+          },
+          {
+            "text": " Rather than trying to solve everything at once, identify one useful first step and build from there.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Learn from mistakes.",
+            "type": "strong"
+          },
+          {
+            "text": " Keep a record of problems that were difficult, what went wrong, and how to approach similar problems next time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Practice recognizing when to use different methods.",
+            "type": "strong"
+          },
+          {
+            "text": " Mix problems from different topics instead of practicing only one type at a time. This develops the ability to choose an appropriate strategy independently.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Ask for hints rather than complete solutions.",
+            "type": "strong"
+          },
+          {
+            "text": " A teacher, tutor, or classmate can provide a small hint that helps the student continue thinking without giving away the answer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "A useful study routine",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "20-minute independent practice",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Suggested",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "5 min — Review one example and explain why the method works.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "5 min",
+            "type": "strong"
+          },
+          {
+            "text": " — Review one example and explain why the method works.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "10 min — Attempt two unfamiliar problems without looking at solutions.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "10 min",
+            "type": "strong"
+          },
+          {
+            "text": " — Attempt two unfamiliar problems without looking at solutions.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "5 min — Check answers, analyze mistakes, and retry difficult steps.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "5 min",
+            "type": "strong"
+          },
+          {
+            "text": " — Check answers, analyze mistakes, and retry difficult steps.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 3 activities completed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key idea:",
+            "type": "strong"
+          },
+          {
+            "text": " Understanding a solution when someone explains it is different from knowing how to develop a solution independently. The goal is to move from \"I understand how they did it\" to \"I can figure out what to do myself.\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Regular practice with unfamiliar problems, combined with reflection and feedback, helps bridge that gap.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

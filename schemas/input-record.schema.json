@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/input-record.schema.json",
+  "title": "Structure Costs input record",
+  "type": "object",
+  "required": ["record_id", "response_markdown"],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "prompt": {"type": ["string", "null"]},
+    "response_markdown": {"type": "string"},
+    "target": {
+      "type": ["object", "null"],
+      "required": ["exact_text"],
+      "additionalProperties": false,
+      "properties": {
+        "target_id": {"type": ["string", "null"]},
+        "exact_text": {"type": "string", "minLength": 1},
+        "occurrence": {"type": "integer", "minimum": 1, "default": 1}
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Provenance and corpus annotations. The pipeline preserves but does not interpret these fields."
+    }
+  }
+}
+

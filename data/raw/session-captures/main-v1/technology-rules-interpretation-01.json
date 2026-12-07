@@ -1,0 +1,181 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-rules-interpretation-01",
+  "prompt": "What should someone check before accepting permissions requested by a new mobile app?",
+  "collected_at": "2026-11-05T03:05:04.457Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:05:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before accepting permissions requested by a new mobile app, someone should check ",
+            "type": "text"
+          },
+          {
+            "text": "what information the app wants to access, why it needs that access, and whether the request is necessary and safe.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the key things to consider:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Purpose of the permission:",
+            "type": "strong"
+          },
+          {
+            "text": " Does the app genuinely need access to your camera, microphone, contacts, photos, or location to function? For example, a navigation app needs location access, but a calculator usually doesn't.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "App developer's credibility:",
+            "type": "strong"
+          },
+          {
+            "text": " Check the developer's reputation, user reviews, ratings, and download history to determine whether the app is trustworthy.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Privacy policy:",
+            "type": "strong"
+          },
+          {
+            "text": " Review how the app collects, uses, stores, and shares personal information, including whether data is shared with advertisers or third parties.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Type of access requested:",
+            "type": "strong"
+          },
+          {
+            "text": " Be especially cautious with sensitive permissions such as location tracking, contacts, microphone, camera, messages, and accessibility access.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Level of access:",
+            "type": "strong"
+          },
+          {
+            "text": " Choose the most restrictive option that still allows the app to work, such as Allow only while using the app, Approximate location, or Selected photos.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Unnecessary permissions:",
+            "type": "strong"
+          },
+          {
+            "text": " Be suspicious if an app requests access unrelated to its main purpose.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Ability to change permissions:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether you can deny or revoke permissions later through your phone's settings.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " Only grant permissions that are necessary for the app's intended function. When unsure, deny the permission initially—you can usually enable it later if needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

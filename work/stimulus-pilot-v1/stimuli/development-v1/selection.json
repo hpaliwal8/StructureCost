@@ -1,0 +1,59 @@
+{
+  "protocol_version": "development-stimuli-v1",
+  "created_at": "2026-12-06T05:36:41.528660+00:00",
+  "status": "human_review_recorded_display_followup",
+  "baseline_corpus_version": "corpus-main-v1-amendment-1",
+  "baseline_corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "baseline_analysis_source": "frozen semantic-capture analysis, simulator 0.3.0",
+  "selection_method": "Purposive development cases selected for three lengths, three domains, and distinct structure/control profiles. Task questions and answers were written before comparing any modeled condition deltas. This is not a representative or held-out study sample.",
+  "manipulation": "Promote all standalone bold peer labels in one prespecified h2 section to h3. Preserve every segment object and all other fields. The target label receives the same treatment as its peer labels.",
+  "conditions": "Captured original versus declared heading promotion executed through deterministic field-level edits. Visual styling and behavior must be held constant in any later study renderer.",
+  "case_ids": [
+    "dev-01-roasting-space",
+    "dev-02-headphones-mac",
+    "dev-03-bedroom-rug"
+  ],
+  "final_study_eligible": false,
+  "tasks": [
+    {
+      "pair_id": "dev-01-roasting-space",
+      "task_file": "dev-01-roasting-space/task.json",
+      "task_definition_sha256": "8028107fbb7a3817edf665fbb28a01d6d8fc6f5df76ae8f2662315dd558573c3"
+    },
+    {
+      "pair_id": "dev-02-headphones-mac",
+      "task_file": "dev-02-headphones-mac/task.json",
+      "task_definition_sha256": "3d68ed53ec862c49689ea4c5a1bbe11f3fd1941fc47b396e8bad080b0fe32dd7"
+    },
+    {
+      "pair_id": "dev-03-bedroom-rug",
+      "task_file": "dev-03-bedroom-rug/task.json",
+      "task_definition_sha256": "91bf4900224f907482fbf6009c838d3a14aae184140ebd6c67a5a636cdb1a1d9"
+    }
+  ],
+  "promotion_counts": {
+    "dev-01-roasting-space": 4,
+    "dev-02-headphones-mac": 4,
+    "dev-03-bedroom-rug": 7
+  },
+  "task_definitions_pinned_at": "2026-12-06T05:44:56.785025+00:00",
+  "condition_deltas_used_for_selection": false,
+  "edit_execution": {
+    "actor": "Codex",
+    "actor_type": "assistant",
+    "method": "deterministic_declared_heading_promotions",
+    "heading_promotions": 15,
+    "edit_receipt": "outputs/edit-history/20261206T055312096994Z/edit-receipt.json",
+    "human_review_status": "pending"
+  },
+  "scoring_revision": {
+    "revision": 2,
+    "revised_at": "2026-12-06T18:31:17.788031+00:00",
+    "pair_id": "dev-02-headphones-mac",
+    "changed_field": "scoring_rule",
+    "previous_task_definition_sha256": "fabcd584c18f77bb3aed1ff3df89bb3f9bc073c36a38835797054c40e1882f7a",
+    "review": "pair-review-2026-12-06.md",
+    "prior_export_sha256": "fa2eb3b829f02f07c6abd11da6b137b4ad144aeb2e465d04e91a9ebc931f3841"
+  },
+  "human_review_record": "outputs/development-pairs-v1-r2/human-review/review-outcome.md"
+}

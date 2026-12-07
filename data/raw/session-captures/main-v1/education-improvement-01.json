@@ -1,0 +1,278 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "education-improvement-01",
+  "prompt": "How can a student make lecture notes easier to review without rewriting everything?",
+  "collected_at": "2026-11-05T02:52:48.376Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:50:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A student can make lecture notes easier to review ",
+            "type": "text"
+          },
+          {
+            "text": "without rewriting everything",
+            "type": "strong"
+          },
+          {
+            "text": " by organizing, highlighting, and adding small study aids to their existing notes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are some simple strategies:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Highlight key information:",
+            "type": "strong"
+          },
+          {
+            "text": " Use different colors to mark important definitions, formulas, dates, and main ideas. Avoid highlighting entire paragraphs.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Add headings and subheadings:",
+            "type": "strong"
+          },
+          {
+            "text": " Divide notes into clear sections so topics are easier to find.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Write short summaries:",
+            "type": "strong"
+          },
+          {
+            "text": " At the end of each section, add one or two sentences explaining the main idea in your own words.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Use symbols and abbreviations:",
+            "type": "strong"
+          },
+          {
+            "text": " Mark important points with stars (★), questions with question marks (?), and information likely to appear on exams with an exclamation mark (!).",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Create questions in the margins:",
+            "type": "strong"
+          },
+          {
+            "text": " Turn important facts into review questions. For example, next to a definition, write, \"What does this term mean?\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Use sticky notes or tabs:",
+            "type": "strong"
+          },
+          {
+            "text": " Mark important pages or topics that need extra attention.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Make a quick review sheet:",
+            "type": "strong"
+          },
+          {
+            "text": " Instead of copying all the notes, create a one-page list of key concepts, formulas, and topics to remember.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Practice active recall:",
+            "type": "strong"
+          },
+          {
+            "text": " Cover parts of the notes and try to explain the information from memory before checking your answers.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Original lecture note",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "\"Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.\"",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Improved for quick review",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Topic: Photosynthesis",
+            "type": "strong"
+          },
+          {
+            "text": " 🌱",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key idea:",
+            "type": "strong"
+          },
+          {
+            "text": " Sunlight + water + CO₂ → glucose + O₂",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Review question:",
+            "type": "strong"
+          },
+          {
+            "text": " What three things do plants need for photosynthesis?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Best tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Spend just 5–10 minutes after each lecture adding headings, marking key points, and writing a few review questions. This makes studying faster and more effective without rewriting all the notes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,624 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-preparation-01",
+  "prompt": "How should someone prepare ingredients before cooking a meal for six people in a small kitchen?",
+  "collected_at": "2026-11-05T02:27:18.488Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:46:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When preparing a meal for six people in a small kitchen, the key is to ",
+            "type": "text"
+          },
+          {
+            "text": "plan ahead, organize ingredients, and make the most of limited counter space",
+            "type": "strong"
+          },
+          {
+            "text": ". Using a method called mise en place—French for “everything in its place”—can make cooking faster, safer, and less stressful.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "1. Plan the meal and ingredients",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Choose recipes that are easy to prepare in larger portions, such as pasta, casseroles, stir-fries, or one-pot meals.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check each recipe and adjust ingredient quantities to serve six people.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Make a shopping list and check what ingredients are already available.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Choose dishes that share ingredients to reduce preparation work and clutter.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "2. Organize the kitchen",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Clear countertops of unnecessary appliances and utensils.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Set up separate areas for washing, chopping, and assembling ingredients.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep frequently used tools, such as knives, cutting boards, and measuring cups, within reach.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use a large tray or baking sheet to hold prepared ingredients without taking up multiple areas of counter space.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3. Wash, chop, and measure ingredients",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open 料理教室: 什麼是 Mise en Place - 食勻全世界 - Medium",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Prepare vegetables first",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Wash vegetables, peel them if necessary, and chop them into uniform pieces so they cook evenly.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Dlaczego mise en place to podstawa każdej profesjonalnej kuchni? | Blog Ubrania Dla Kucharzy",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Measure ingredients in advance",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Measure spices, sauces, oils, and other ingredients. Combine those added at the same time to save space and dishes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Home Cooking Safety: Prevent Cross-Contamination",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Prepare meat and proteins separately",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Keep raw meat, poultry, and seafood away from ready-to-eat foods. Use separate cutting boards and wash hands, knives, and surfaces thoroughly afterward.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4. Make the most of limited space",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use stackable containers:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Store chopped vegetables and other prepared ingredients vertically.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Use one cutting board efficiently:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Prepare ingredients in groups, transferring them into containers as you go.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Clean as you work:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Wash or move used utensils immediately to prevent clutter.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep trash nearby:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Use a small bowl for vegetable scraps and packaging.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Refrigerate perishables:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Keep prepared meat, seafood, dairy, and other perishable ingredients chilled until needed.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "5. Follow a preparation timeline",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "When",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "What to do",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Day before",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Shop, check ingredients, prepare sauces or suitable make-ahead components",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "1–2 hours before",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Wash and chop vegetables, measure dry ingredients, organize equipment",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "30–60 minutes before",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Prepare proteins, preheat the oven, begin longer-cooking dishes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "During cooking",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Cook in recipe order, clean as you go, and prepare serving dishes",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Before serving",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Check food temperatures, finish garnishes, and portion food for six",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "6. Check quantities and food safety",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "For six adults, useful starting estimates for a main course are:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Protein:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " About 900 g–1.2 kg (2–2.6 lb) of boneless meat, fish, or an equivalent protein source.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Dry pasta:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " About 450–600 g (1–1⅓ lb).",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Uncooked rice:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " About 1½–2 cups as a side dish.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Vegetables:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Approximately 900 g–1.4 kg (2–3 lb), depending on the meal.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Adjust these quantities for appetites, side dishes, and dietary needs. Refrigerate perishable ingredients promptly and use a food thermometer to verify safe cooking temperatures.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The most important tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Prepare and group ingredients in the order they'll be used, rather than spreading everything across the counter at once. This keeps a small kitchen organized and makes cooking for six much more manageable.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

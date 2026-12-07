@@ -1,0 +1,181 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "finance-scenario-response-01",
+  "prompt": "What should someone do after noticing that the same household bill was paid twice?",
+  "collected_at": "2026-11-05T02:41:20.492Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:17:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If someone notices that the same household bill was paid twice, they should ",
+            "type": "text"
+          },
+          {
+            "text": "act promptly to recover the extra payment and prevent it from happening again.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the steps to take:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Verify both payments.",
+            "type": "strong"
+          },
+          {
+            "text": " Check bank statements, payment confirmations, and the billing account to make sure the bill was actually paid twice and that both payments were processed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Contact the service provider.",
+            "type": "strong"
+          },
+          {
+            "text": " Notify the utility company, internet provider, or other biller about the duplicate payment. Ask whether they can issue a refund or apply the extra amount as a credit toward the next bill.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Contact the bank if necessary.",
+            "type": "strong"
+          },
+          {
+            "text": " If the duplicate payment resulted from a banking error or unauthorized transaction, contact the bank or payment provider to discuss a reversal or dispute.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Keep records.",
+            "type": "strong"
+          },
+          {
+            "text": " Save receipts, transaction numbers, and any communication with the biller in case further follow-up is needed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Check future payments.",
+            "type": "strong"
+          },
+          {
+            "text": " Review automatic payments, scheduled transfers, and reminders to ensure the same bill isn't paid twice again.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Monitor the account.",
+            "type": "strong"
+          },
+          {
+            "text": " Confirm that the refund or credit is properly applied.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Important:",
+            "type": "strong"
+          },
+          {
+            "text": " If the duplicate payment has caused an overdraft or financial hardship, explain the situation to the bank and biller and request a prompt refund and reversal of any related fees.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key is to ",
+            "type": "text"
+          },
+          {
+            "text": "verify the duplicate payment, contact the biller, and arrange for a refund or credit",
+            "type": "strong"
+          },
+          {
+            "text": " while keeping accurate records.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-rules-interpretation-01",
+  "prompt": "What should someone look for when reading directions on an over-the-counter medicine label?",
+  "collected_at": "2026-11-05T02:47:25.557Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:45:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When reading the directions on an over-the-counter (OTC) medicine label, someone should look for:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Dosage:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How much medicine to take at one time.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Frequency:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How often to take it and how much time to wait between doses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Age restrictions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether the medicine is safe for their age and whether different ages require different doses.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Maximum daily dose:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " The largest amount that can safely be taken in 24 hours.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "How to take it:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether to take it with food or water, chew it, swallow it, or apply it to the skin.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Warnings and precautions:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Possible side effects, interactions with other medicines, and conditions that may make it unsafe.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Duration of use:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " How many days the medicine can be used before consulting a doctor.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Active ingredients:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " What the medicine contains, to avoid accidentally taking multiple medicines with the same ingredient.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most importantly:",
+            "type": "strong"
+          },
+          {
+            "text": " Always follow the label's directions carefully to help prevent overdosing, side effects, or other harmful reactions.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

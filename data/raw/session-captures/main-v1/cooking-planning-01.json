@@ -1,0 +1,740 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-planning-01",
+  "prompt": "How can someone plan five weekday dinners that reuse ingredients without feeling repetitive?",
+  "collected_at": "2026-11-05T02:25:41.107Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:36:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "The trick to planning five weekday dinners is to ",
+            "type": "text"
+          },
+          {
+            "text": "reuse ingredients, not repeat meals",
+            "type": "strong"
+          },
+          {
+            "text": ". Choose a small set of versatile proteins, vegetables, and pantry staples, then change the cooking method, seasoning, sauce, or cuisine throughout the week.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A good approach is to plan ",
+            "type": "text"
+          },
+          {
+            "text": "five different meals using roughly 10–15 core ingredients",
+            "type": "strong"
+          },
+          {
+            "text": ", with a little flexibility for variety.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example: Five weekday dinners",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Hearty Wild Rice Bowl with Lemon-Herb Roasted Chicken and Crispy Broccoli",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Monday — Lemon-garlic chicken bowls",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "30 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Roasted chicken, broccoli, rice, and lemon-garlic sauce.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Prep extra chicken and rice for later meals.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Chicken Fajitas",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Tuesday — Chicken fajitas",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "20 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Chicken, bell peppers, onions, tortillas, and smoky spices.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Same chicken, completely different flavor profile.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Vegetarian Burrito Bowl - Cup of Yum",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Wednesday — Black bean burrito bowls",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "20 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Rice, black beans, peppers, tomatoes, and avocado.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A meatless dinner using leftover rice and vegetables.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open Creamy Pantry Pasta with Spinach and Canned Tomatoes (20-Minute Dinner from Your Cupboard)",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Thursday — Creamy tomato-spinach pasta",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "25 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Pasta, tomatoes, spinach, garlic, and Parmesan.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Switch from rice and tortillas to pasta for variety.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open How to Make Delicious Chicken Fried Rice at Home",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Friday — Vegetable fried rice",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "15 min",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Rice, eggs, remaining vegetables, soy sauce, and optional chicken.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Use the week's remaining ingredients with an Asian-inspired sauce.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "How the ingredient overlap works",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Ingredient",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Used in",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Chicken",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monday, Tuesday, optional Friday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Rice",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monday, Wednesday, Friday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Bell peppers",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Tuesday, Wednesday, Friday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Onions and garlic",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Monday through Friday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Tomatoes",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Wednesday, Thursday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Spinach",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Thursday, optional Friday",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Beans",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Wednesday, optional Tuesday",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "This creates efficiency without serving the same dinner twice.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Five rules that make it work",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Choose two proteins for the week.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " For example, chicken and beans, with eggs as a flexible pantry option.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Repeat ingredients in different formats.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Rice can become a grain bowl, burrito bowl, or fried rice.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Rotate flavor profiles.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Try Mediterranean on Monday, Mexican-inspired on Tuesday, Italian on Thursday, and Asian-inspired on Friday.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Prep components, not complete meals.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Cook rice, wash vegetables, and prepare sauces ahead of time, but assemble meals differently each night.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Plan the most flexible meal for Friday.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Fried rice, stir-fry, frittatas, or wraps can use up ingredients before they spoil.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A practical Sunday prep routine",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Prep checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 5 done",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Cook a batch of rice and refrigerate promptly in shallow containers",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Cook a batch of rice and refrigerate promptly in shallow containers",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Wash and chop peppers, onions, and broccoli",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Wash and chop peppers, onions, and broccoli",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Mix lemon-garlic sauce and a separate fajita spice blend",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Mix lemon-garlic sauce and a separate fajita spice blend",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Portion chicken for Monday and Tuesday",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Portion chicken for Monday and Tuesday",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "Check pantry supplies: pasta, beans, tortillas, soy sauce",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Check pantry supplies: pasta, beans, tortillas, soy sauce",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For food safety, refrigerate cooked foods promptly and generally use refrigerated leftovers within 3–4 days. Freeze portions intended for later in the week when necessary.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The best planning formula is: 2 proteins + 3–4 vegetables + 2 starches + 3 different flavor profiles = 5 distinct dinners.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "That keeps the grocery list manageable, reduces food waste, and makes weekday cooking feel less like starting from scratch every evening.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "hobbies-rules-interpretation-01",
+  "prompt": "What should a participant check before bringing food, equipment, or guests to a community event?",
+  "collected_at": "2026-11-05T03:17:28.516Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T23:59:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before bringing food, equipment, or guests to a community event, a participant should ",
+            "type": "text"
+          },
+          {
+            "text": "check the event's rules, guidelines, and organizer requirements",
+            "type": "strong"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key things to confirm include:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Food:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether outside food is allowed, any dietary restrictions, allergy concerns, and food safety requirements.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Equipment:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether personal equipment is permitted, safe to use, and requires prior approval.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Guests:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether additional guests are allowed, if registration is required, and whether there are attendance limits or guest fees.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Venue rules:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Any restrictions on prohibited items, available space, setup, and cleanup.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Organizer approval:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Whether permission or advance notice is needed before bringing anything or anyone extra.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bottom line:",
+            "type": "strong"
+          },
+          {
+            "text": " Participants should review the event guidelines and contact the organizer beforehand to ensure everything they plan to bring is permitted, safe, and appropriate for the event.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

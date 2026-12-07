@@ -1,0 +1,466 @@
+[
+      {
+        "segments": [
+          {
+            "text": "Bread dough can fail to rise even when yeast has been added because the yeast may be inactive, the conditions may prevent it from working, or the dough may be unable to trap the gas the yeast produces.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the most common reasons and how to fix them.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "7 reasons bread dough doesn't rise",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Possible cause",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Why it happens",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "How to fix it",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "1. Dead or expired yeast",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Old yeast may no longer be active.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Test the yeast in warm water with a little sugar.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "2. Water was too hot",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Water above approximately 130–140°F (54–60°C) can kill yeast, depending on exposure.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Use water around 100–110°F (38–43°C) for active dry yeast.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "3. Dough is too cold",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Low temperatures slow yeast fermentation considerably.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Let dough rise in a warm place, ideally around 75–85°F (24–29°C).",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "4. Too much salt",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Excessive salt inhibits yeast activity.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Measure salt carefully and follow the recipe.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "5. Not enough time",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Yeast needs time to produce carbon dioxide, especially in cool conditions.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Give the dough more time before assuming it has failed.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "6. Too much flour or dry dough",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Very stiff dough expands less easily.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Measure flour accurately and adjust hydration according to the recipe.",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "7. Weak gluten development",
+                "type": "strong"
+              }
+            ],
+            [
+              {
+                "text": "Dough may produce gas but fail to retain it.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Knead sufficiently or use a series of stretch-and-folds.",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "How to check whether your yeast is alive",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Open What to Do If Your Yeast is Bubbling but Not Foaming — GripRoom",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Add to Favorites",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Mix:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "½ cup warm water (100–110°F)",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "1 teaspoon sugar",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "2¼ teaspoons active dry yeast",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Leave it for 5–10 minutes. If a noticeable layer of foam forms, the yeast is active. If there's little or no activity after 10–15 minutes, the yeast may be dead.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Can dough that hasn't risen be saved?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Yes, often!",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "If the dough is cold:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Move it somewhere warmer and give it another 30–60 minutes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "If the yeast is dead:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Mix fresh, activated yeast into the dough, knead it thoroughly, and allow it to rise again. Results may vary.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "If the dough is too dry:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Gradually knead in a little water.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "If it hasn't risen enough:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Allow more time, especially with enriched doughs containing butter, eggs, or sugar.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Important:",
+            "type": "strong"
+          },
+          {
+            "text": " If your dough has not risen after 2 hours, that does not automatically mean it has failed. Some doughs need much longer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "One question to help identify the problem",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Did your bread dough:",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "none",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "little",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "collapse",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "bake",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": true,
+        "name": "Help me troubleshoot my dough",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      }
+    ]

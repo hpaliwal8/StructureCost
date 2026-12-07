@@ -1,0 +1,389 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-constrained-decision-01",
+  "prompt": "Two important tasks share a deadline, and only one can be finished first. How should someone choose?",
+  "collected_at": "2026-11-05T02:57:24.864Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:55:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When two important tasks share the same deadline and only one can be completed first, the best approach is to ",
+            "type": "text"
+          },
+          {
+            "text": "prioritize based on consequences, impact, and urgency—not simply which task feels easier or more appealing.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Consider these five factors:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Consequences of delay:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Which task would cause greater harm, financial loss, or missed opportunities if completed late?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Importance and impact:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Which task contributes more to critical goals or responsibilities?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Dependencies:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Does one task need to be completed before other people or activities can move forward?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Flexibility:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Can either task's deadline be extended or its scope reduced?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Time required:",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " Can one task be completed quickly enough to leave meaningful time for the other?",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "A practical decision example",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Suppose someone must finish a client presentation and an internal report by 5 p.m.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "header_rows": 1,
+        "rows": [
+          [
+            [
+              {
+                "text": "Factor",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Client presentation",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Internal report",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Impact",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "High",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Moderate",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Consequences of delay",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Client dissatisfaction",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Internal inconvenience",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Deadline flexibility",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Low",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Potentially flexible",
+                "type": "text"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "text": "Dependencies",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Client meeting",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Team review",
+                "type": "text"
+              }
+            ]
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "segments": [
+          {
+            "text": "In this situation, completing the ",
+            "type": "text"
+          },
+          {
+            "text": "client presentation first",
+            "type": "strong"
+          },
+          {
+            "text": " is likely the better decision because delaying it has more serious consequences.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "What if both tasks are equally important?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "If the consequences and urgency are similar, prioritize the task that:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Unblocks other people or processes.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Has the least flexibility.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Carries the greatest uncertainty or risk of unexpected delays.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": false,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Communicate early",
+            "type": "strong"
+          },
+          {
+            "text": " with anyone affected by the second task, rather than waiting until the deadline has passed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 3,
+        "segments": [
+          {
+            "text": "The key principle",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Choose the task whose delay would create the greatest negative consequences, then manage the other task proactively.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Effective prioritization isn't about doing everything at once. It's about making a deliberate choice that protects the most important outcomes.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

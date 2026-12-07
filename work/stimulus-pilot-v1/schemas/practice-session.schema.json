@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Structure Costs development practice session",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "mode", "session_id", "dataset_sha256", "schedule", "created_at", "completed_at", "trials"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "mode": {"const": "development_practice"},
+    "session_id": {"type": "string", "format": "uuid"},
+    "dataset_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "schedule": {"enum": ["A", "B"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "completed_at": {"type": "string", "format": "date-time"},
+    "trials": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"$ref": "#/$defs/trial"}}
+  },
+  "$defs": {
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pair_id", "condition", "started_at", "submitted_at", "duration_ms", "outcome", "answer", "events", "strategy", "effort", "score"],
+      "properties": {
+        "pair_id": {"type": "string", "minLength": 1},
+        "condition": {"enum": ["original", "restructured"]},
+        "started_at": {"type": "string", "format": "date-time"},
+        "submitted_at": {"type": "string", "format": "date-time"},
+        "duration_ms": {"type": "integer", "minimum": 0},
+        "outcome": {"enum": ["answered", "not_found"]},
+        "answer": {"type": ["string", "null"], "minLength": 1},
+        "events": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/event"}},
+        "strategy": {"type": "string", "minLength": 1},
+        "effort": {"type": "integer", "minimum": 1, "maximum": 5},
+        "score": {"enum": ["correct", "incorrect", "qualifier_omitted", "not_found"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"outcome": {"const": "not_found"}}}, "then": {"properties": {"answer": {"type": "null"}, "score": {"const": "not_found"}}}, "else": {"properties": {"answer": {"type": "string"}, "score": {"enum": ["correct", "incorrect", "qualifier_omitted"]}}}},
+        {"if": {"properties": {"score": {"const": "qualifier_omitted"}}}, "then": {"properties": {"pair_id": {"const": "dev-03-bedroom-rug"}}}}
+      ]
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "elapsed_ms", "detail", "block"],
+      "properties": {
+        "kind": {"enum": ["start", "submit", "focusin", "click", "change", "browser_key", "reload", "visibility"]},
+        "elapsed_ms": {"type": "integer", "minimum": 0},
+        "detail": {"type": ["string", "null"]},
+        "block": {"type": ["string", "null"], "pattern": "^/blocks/[0-9]+$"}
+      }
+    }
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-rules-interpretation-01",
+  "prompt": "What should a traveler look for when reading an airline's carry-on baggage policy?",
+  "collected_at": "2026-11-05T02:34:39.482Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:05:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "When reading an airline’s carry-on baggage policy, travelers should pay attention to ",
+            "type": "text"
+          },
+          {
+            "text": "size limits, weight restrictions, the number of bags allowed, fees, and prohibited items",
+            "type": "strong"
+          },
+          {
+            "text": ". Understanding these rules before arriving at the airport can help avoid unexpected charges, delays, or having to check a bag at the gate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Key things to look for",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Size restrictions:",
+            "type": "strong"
+          },
+          {
+            "text": " Check the maximum dimensions for carry-on luggage, including wheels, handles, and outside pockets. Different airlines may have different limits.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Weight limits:",
+            "type": "strong"
+          },
+          {
+            "text": " Find out whether the airline has a maximum carry-on weight. Some airlines enforce strict weight limits, particularly on international flights.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Number of bags allowed:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether passengers can bring both a carry-on suitcase and a smaller personal item, such as a purse, laptop bag, or backpack.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Personal item requirements:",
+            "type": "strong"
+          },
+          {
+            "text": " Look for separate size restrictions for items that must fit underneath the seat in front of you.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Additional fees:",
+            "type": "strong"
+          },
+          {
+            "text": " Determine whether carry-on luggage is included in the ticket price. Some basic economy and budget airline fares charge extra for larger cabin bags.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Prohibited and restricted items:",
+            "type": "strong"
+          },
+          {
+            "text": " Review rules for liquids, sharp objects, lithium batteries, power banks, and other restricted items. Airport security regulations may differ from airline policies.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Special items:",
+            "type": "strong"
+          },
+          {
+            "text": " Check the rules for medications, baby supplies, mobility aids, musical instruments, and fragile equipment.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Flight-specific restrictions:",
+            "type": "strong"
+          },
+          {
+            "text": " Confirm whether smaller aircraft, connecting flights, or partner airlines have different baggage requirements. Even compliant carry-on bags may need to be gate-checked when overhead space is limited.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Quick checklist before flying",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Carry-on readiness",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 5",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "My bag meets the airline's size requirements, including wheels and handles.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "My bag meets the airline's size requirements, including wheels and handles.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "My carry-on is within the permitted weight.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "My carry-on is within the permitted weight.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "My ticket includes the bags I plan to bring.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "My ticket includes the bags I plan to bring.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "I have checked the rules for liquids, electronics, and batteries.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "I have checked the rules for liquids, electronics, and batteries.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": false,
+        "disabled": false,
+        "name": "I have checked the baggage rules for every airline on my itinerary.",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "I have checked the baggage rules for every airline on my itinerary.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Most important tip:",
+            "type": "strong"
+          },
+          {
+            "text": " Always check the airline’s official baggage policy for your exact ticket type before traveling. Carry-on allowances can vary by airline, fare class, and aircraft. Passenger Baggage Rules+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Also remember that spare lithium batteries and power banks generally must remain in the cabin, even when a carry-on suitcase is checked at the gate. Federal Aviation Administration+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

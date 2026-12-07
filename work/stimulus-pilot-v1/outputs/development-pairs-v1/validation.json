@@ -1,0 +1,81 @@
+{
+  "workspace": "stimulus-pilot-v1",
+  "comparison_schema_version": "0.2.0",
+  "baseline_corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "pairs_checked": 3,
+  "all_technical_checks_passed": true,
+  "ready_for_manual_review": 3,
+  "final_study_eligible": false,
+  "condition_deltas_computed": true,
+  "cases": [
+    {
+      "pair_id": "dev-01-roasting-space",
+      "status": "ready_for_manual_review",
+      "planned_promotions": 4,
+      "applied_promotions": 4,
+      "content_and_other_fields_preserved": true,
+      "original_matches_frozen_capture": true,
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 27,
+          "source_end_line": 27,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 27,
+          "source_end_line": 27,
+          "unique": true
+        }
+      },
+      "manual_review_required": true
+    },
+    {
+      "pair_id": "dev-02-headphones-mac",
+      "status": "ready_for_manual_review",
+      "planned_promotions": 4,
+      "applied_promotions": 4,
+      "content_and_other_fields_preserved": true,
+      "original_matches_frozen_capture": true,
+      "target_matches": {
+        "original": {
+          "node_kind": "list_item",
+          "source_start_line": 39,
+          "source_end_line": 39,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "list_item",
+          "source_start_line": 39,
+          "source_end_line": 39,
+          "unique": true
+        }
+      },
+      "manual_review_required": true
+    },
+    {
+      "pair_id": "dev-03-bedroom-rug",
+      "status": "ready_for_manual_review",
+      "planned_promotions": 7,
+      "applied_promotions": 7,
+      "content_and_other_fields_preserved": true,
+      "original_matches_frozen_capture": true,
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 37,
+          "source_end_line": 37,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 37,
+          "source_end_line": 37,
+          "unique": true
+        }
+      },
+      "manual_review_required": true
+    }
+  ]
+}

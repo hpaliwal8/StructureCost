@@ -1,0 +1,703 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "health-troubleshooting-01",
+  "prompt": "What everyday habits can make it harder to fall asleep, and what changes are reasonable to try?",
+  "collected_at": "2026-10-24T16:38:21-04:00",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-02T23:00:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "version": "chatgpt-session-semantic-dom-v1",
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Everyday habits can make it harder to fall asleep by keeping your brain alert, disrupting your body's internal clock, or making it harder to relax.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The good news is that ",
+            "type": "text"
+          },
+          {
+            "text": "small, consistent changes often help",
+            "type": "strong"
+          },
+          {
+            "text": ", and you don't need a perfect bedtime routine to improve your sleep.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "8 everyday habits that can interfere with sleep",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "disabled": false,
+        "name": "Open Do Humans Dream Of Smartphones?",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "1. Scrolling on your phone in bed",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Bright light and stimulating content can keep you alert.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Put your phone away 30–60 minutes before bed, or at least dim the screen and choose calmer activities.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Coffee on the wooden desk in the afternoon.",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Drinking caffeine too late",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Coffee, tea, energy drinks, and some sodas can affect sleep for hours.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Avoid caffeine for at least 6–8 hours before bedtime. Some people need a longer cutoff.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Postoji određeno vrijeme za spavanje koje štiti vaše srce, a većina ga propušta - Index.hr",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Sleeping and waking at inconsistent times",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Large differences between weekdays and weekends can disrupt your body clock.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Wake up around the same time every day, ideally within an hour.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Young man taking a nap on sofa.",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "4. Taking long or late naps",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Napping can reduce the sleepiness you need to fall asleep at night.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " If you nap, keep it around 20–30 minutes and preferably early in the afternoon.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Pasta a cena e reflusso? Il segreto per mangiarla senza stare male - The Wom Healthy",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "5. Eating heavy meals close to bedtime",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Large, rich, or spicy meals may cause discomfort or reflux.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Finish large meals 2–3 hours before bed. A light snack is fine if you're hungry.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Alcohol and Sleep Quality: Even 1 Drink Messes With Sleep",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "6. Using alcohol to relax or get sleepy",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Alcohol may make you drowsy initially but often disrupts sleep later in the night.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Avoid using alcohol as a sleep aid and reduce drinking near bedtime.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Your Home Sleep Test Explained: A Guide to Understanding Your Sleep Health  | Daybreak | Daybreak",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "7. Working, studying, or worrying in bed",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Your brain may begin associating your bed with alertness or frustration rather than sleep.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Keep work outside the bed. If you can't sleep after roughly 20 minutes, get up and do something quiet in dim light until sleepy.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Open Percale vs. Sateen: Which Makes Better Bed Sheets?\n – ecolinen",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "type": "control",
+        "role": "checkbox",
+        "name": "Add to Favorites",
+        "value": null,
+        "value_min": null,
+        "value_max": null,
+        "disabled": false,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "8. Getting little daylight or physical activity",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A lack of daytime light and movement can weaken the signals that help regulate your sleep-wake cycle.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try:",
+            "type": "strong"
+          },
+          {
+            "text": " Get outside in the morning and move regularly during the day, even with short walks.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "A simple 7-day sleep reset",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Rather than changing everything at once, start with a few manageable habits. You can use this checklist to track them.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Daily sleep checklist",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "0 of 6 completed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Wake up at a consistent time",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Wake up at a consistent time",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Get 15–30 minutes of morning daylight",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Get 15–30 minutes of morning daylight",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Avoid caffeine late in the day",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Avoid caffeine late in the day",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Move or exercise during the day",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Move or exercise during the day",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Wind down without stimulating screens",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Wind down without stimulating screens",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Keep the bedroom cool, dark, and quiet",
+        "role": "checkbox",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": false
+      },
+      {
+        "segments": [
+          {
+            "text": "Keep the bedroom cool, dark, and quiet",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "disabled": false,
+        "name": "Reset checklist",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null,
+        "checked": null
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What if these changes don't work?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Sleep problems aren't always caused by habits. Anxiety, chronic pain, medication effects, restless legs, and sleep apnea can also contribute.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "If difficulty falling asleep continues, affects daytime functioning, or happens at least three nights weekly over several months, consider speaking with a healthcare professional. ",
+            "type": "text"
+          },
+          {
+            "text": "Cognitive behavioral therapy for insomnia (CBT-I)",
+            "type": "strong"
+          },
+          {
+            "text": " is generally the recommended first-line treatment for chronic insomnia, rather than relying on sleeping pills. NHLBI, NIH+1",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "You can also read the ",
+            "type": "text"
+          },
+          {
+            "href": "https://www.cdc.gov/sleep/about/index.html?utm_source=chatgpt.com",
+            "text": "CDC's healthy sleep guidance",
+            "type": "link"
+          },
+          {
+            "text": " for additional evidence-based advice.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "One question that can help narrow down the most useful changes: ",
+            "type": "text"
+          },
+          {
+            "text": "When you go to bed, is the main problem that your mind keeps racing, that you don't feel sleepy, or that you feel sleepy but still can't fall asleep?",
+            "type": "strong"
+          },
+          {
+            "text": " These patterns can benefit from different approaches.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ]
+  }
+}

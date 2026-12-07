@@ -1,0 +1,171 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "cooking-scenario-response-01",
+  "prompt": "What should someone do if a cake is browning outside but remains wet in the center?",
+  "collected_at": "2026-11-05T02:28:50.157Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:49:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "If a cake is browning on the outside but still wet in the center, ",
+            "type": "text"
+          },
+          {
+            "text": "don't take it out of the oven yet!",
+            "type": "strong"
+          },
+          {
+            "text": " The outside is cooking faster than the inside.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here's what to do:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Lower the oven temperature",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " by 25°F (about 15°C). For example, reduce it from 350°F to 325°F (175°C to 160°C).",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Cover the cake loosely with aluminum foil.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " This prevents the top from getting too dark while the center continues baking.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Continue baking for another 10–15 minutes",
+                    "type": "strong"
+                  },
+                  {
+                    "text": ", then check again. A very wet center may need longer.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Test the center with a toothpick or skewer.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If it comes out with wet batter, keep baking. If it comes out clean or with a few moist crumbs, the cake is ready.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Keep the cake on the middle rack",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " so it bakes more evenly.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "Important:",
+            "type": "strong"
+          },
+          {
+            "text": " Don't increase the oven temperature or remove the cake while the center is still raw. Both can make the problem worse.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "One question:",
+            "type": "strong"
+          },
+          {
+            "text": " What type of cake are you baking, and at what temperature? I can help you figure out how to finish baking it without burning the outside.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "work-rules-interpretation-01",
+  "prompt": "What should an employee check before sharing an internal document with an outside collaborator?",
+  "collected_at": "2026-11-05T02:58:29.984Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:56:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Before sharing an internal document with an outside collaborator, an employee should verify the following:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Document classification:",
+            "type": "strong"
+          },
+          {
+            "text": " Check whether the document is labeled public, internal, confidential, or restricted, and whether external sharing is permitted.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Authorization:",
+            "type": "strong"
+          },
+          {
+            "text": " Confirm that they have permission from the document owner, manager, or appropriate department to share it.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Recipient verification:",
+            "type": "strong"
+          },
+          {
+            "text": " Ensure the outside collaborator is the intended recipient and is authorized to access the information.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Sensitive information:",
+            "type": "strong"
+          },
+          {
+            "text": " Review the document for confidential business information, personal data, financial details, trade secrets, or other restricted content.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Confidentiality agreements:",
+            "type": "strong"
+          },
+          {
+            "text": " Confirm that any required nondisclosure agreement (NDA) or other contractual protections are in place.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. ",
+            "type": "text"
+          },
+          {
+            "text": "Company policies:",
+            "type": "strong"
+          },
+          {
+            "text": " Make sure sharing complies with organizational security policies, privacy requirements, and applicable regulations.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. ",
+            "type": "text"
+          },
+          {
+            "text": "Secure sharing method:",
+            "type": "strong"
+          },
+          {
+            "text": " Use an approved platform with appropriate access controls, such as restricted permissions, expiration dates, and view-only access when appropriate.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "8. ",
+            "type": "text"
+          },
+          {
+            "text": "Hidden information:",
+            "type": "strong"
+          },
+          {
+            "text": " Check comments, tracked changes, metadata, hidden sheets, and embedded files for information that should not be disclosed.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " An employee should confirm that the document is appropriate to share, the recipient is authorized, and the sharing method is secure. ",
+            "type": "text"
+          },
+          {
+            "text": "When in doubt, seek approval before sharing.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

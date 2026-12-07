@@ -1,0 +1,508 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "technology-explanation-01",
+  "prompt": "Why can home Wi-Fi feel slow even when an internet speed test looks normal?",
+  "collected_at": "2026-11-05T02:59:59.657Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T22:58:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "pass",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "Home Wi-Fi can feel slow even when an internet speed test shows normal results because ",
+            "type": "text"
+          },
+          {
+            "text": "internet speed and Wi-Fi performance aren't quite the same thing.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A speed test primarily measures how quickly data transfers between your device and a test server. But everyday activities like browsing, video calls, gaming, and streaming also depend on latency, connection stability, and how quickly websites respond.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "7 common reasons Wi-Fi feels slow",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. High latency (ping)",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Your connection may download at 300 Mbps but take too long to respond to requests. This makes websites feel sluggish and video calls laggy.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Look for: Ping, jitter, and loaded latency on your speed test.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. Wi-Fi interference",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Neighboring Wi-Fi networks, walls, appliances, and Bluetooth devices can interfere with wireless signals. Your device may repeatedly retransmit data, causing delays even when bandwidth looks fine.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. Too many active devices",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Smart TVs, phones, security cameras, and computers share your network. Multiple simultaneous downloads or uploads can create congestion.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. Router limitations",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Older routers, overloaded hardware, outdated firmware, or poorly configured mesh systems can introduce delays and instability.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. Slow DNS or website servers",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Speed tests use optimized servers, while normal websites rely on DNS lookups, third-party resources, and servers that may be slow or far away.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "6. Upload congestion and bufferbloat",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "When cloud backups, security cameras, or large uploads saturate your connection, your router may queue traffic excessively. This can make everything feel slow even though download speed tests look normal.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "7. Device-specific problems",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "A slow browser, VPN, background updates, weak Wi-Fi adapter, or power-saving settings might affect one device without impacting the others.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "What matters besides download speed?",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Download speed",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "300 Mbps",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Fast",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Ping under load",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 1,
+        "segments": [
+          {
+            "text": "180 ms",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "High latency",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative response times",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Lower latency generally feels more responsive.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Chart options",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative example: A connection can have excellent download speed but poor responsiveness when busy.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "How to figure out what's actually wrong",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Try these checks in order:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "items": [
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Run a speed test next to your router",
+                    "type": "strong"
+                  },
+                  {
+                    "text": ", then repeat it where Wi-Fi feels slow. A large difference suggests a wireless coverage or interference problem.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Test using Ethernet",
+                    "type": "strong"
+                  },
+                  {
+                    "text": ", if possible. If Ethernet works well but Wi-Fi doesn't, focus on your wireless setup rather than your internet provider.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Check latency under load",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " using ",
+                    "type": "text"
+                  },
+                  {
+                    "href": "https://fast.com/?utm_source=chatgpt.com",
+                    "text": "Fast.com",
+                    "type": "link"
+                  },
+                  {
+                    "text": " (expand the details) or ",
+                    "type": "text"
+                  },
+                  {
+                    "href": "https://www.waveform.com/tools/bufferbloat?utm_source=chatgpt.com",
+                    "text": "Waveform's bufferbloat test",
+                    "type": "link"
+                  },
+                  {
+                    "text": ".",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Compare several devices.",
+                    "type": "strong"
+                  },
+                  {
+                    "text": " If only one device struggles, the problem is likely local to that device.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "segments": [
+                  {
+                    "text": "Pause heavy uploads and downloads",
+                    "type": "strong"
+                  },
+                  {
+                    "text": ", then see whether browsing and video calls improve.",
+                    "type": "text"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ]
+          }
+        ],
+        "ordered": true,
+        "start": 1,
+        "type": "list"
+      },
+      {
+        "segments": [
+          {
+            "text": "A useful rule of thumb: ",
+            "type": "text"
+          },
+          {
+            "text": "If your speed test is fast but pages take a long time to start loading, investigate latency, DNS, packet loss, and Wi-Fi stability before paying for faster internet.",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "What kind of slowness are you experiencing most?",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "pages",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "video",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "gaming",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "distance",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": null,
+        "role": "radio",
+        "type": "control",
+        "value": "random",
+        "value_max": null,
+        "value_min": null
+      },
+      {
+        "checked": null,
+        "disabled": false,
+        "name": "Help me diagnose it",
+        "role": "button",
+        "type": "control",
+        "value": null,
+        "value_max": null,
+        "value_min": null
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}

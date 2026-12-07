@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/structure-costs/prompt-bank-record.schema.json",
+  "title": "Structure Costs prompt-bank record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bank_version",
+    "prompt_id",
+    "domain",
+    "task_type",
+    "prompt",
+    "pilot",
+    "status"
+  ],
+  "properties": {
+    "bank_version": {"const": "prompt-bank-v1"},
+    "prompt_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "domain": {
+      "enum": [
+        "home_daily_life",
+        "cooking_food",
+        "travel_transport",
+        "personal_finance",
+        "health_wellness",
+        "education_learning",
+        "work_communication",
+        "consumer_technology",
+        "shopping_products",
+        "hobbies_leisure"
+      ]
+    },
+    "task_type": {
+      "enum": [
+        "explanation",
+        "procedure",
+        "comparison",
+        "planning",
+        "troubleshooting",
+        "constrained_decision",
+        "preparation",
+        "improvement",
+        "rules_interpretation",
+        "scenario_response"
+      ]
+    },
+    "prompt": {"type": "string", "minLength": 1},
+    "pilot": {"type": "boolean"},
+    "status": {"enum": ["draft", "approved", "excluded"]}
+  }
+}

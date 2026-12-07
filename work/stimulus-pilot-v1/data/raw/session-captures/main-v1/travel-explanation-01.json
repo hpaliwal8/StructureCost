@@ -1,0 +1,235 @@
+{
+  "capture_version": "chatgpt-session-semantic-dom-v1",
+  "prompt_id": "travel-explanation-01",
+  "prompt": "Why can a short flight sometimes take longer door-to-door than a train trip?",
+  "collected_at": "2026-11-05T02:29:31.955Z",
+  "surface": "Chat",
+  "selected_model": "GPT-6",
+  "reasoning_effort": "Medium",
+  "generation_mode": "standard",
+  "chat_mode": "temporary_chat",
+  "personalization": "unpersonalized",
+  "response_status": "complete",
+  "human_review": {
+    "status": "approved",
+    "reviewer": "Hitansh Paliwal",
+    "reviewed_at": "2026-11-09T21:50:00-05:00",
+    "personal_data": "none",
+    "capture_accuracy": "pass",
+    "interactive_elements": "not_applicable",
+    "notes": null
+  },
+  "response_semantic_dom": {
+    "blocks": [
+      {
+        "segments": [
+          {
+            "text": "A short flight can take longer door-to-door than a train trip because ",
+            "type": "text"
+          },
+          {
+            "text": "flying involves much more than just time in the air",
+            "type": "strong"
+          },
+          {
+            "text": ". Even though planes travel much faster than trains, the extra time spent getting to the airport, checking in, passing through security, and waiting can outweigh that speed advantage.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "Here are the main reasons:",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "1. ",
+            "type": "text"
+          },
+          {
+            "text": "Airport travel:",
+            "type": "strong"
+          },
+          {
+            "text": " Airports are often located outside city centers, while train stations are usually more centrally located. Getting to and from an airport can take significantly longer.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "2. ",
+            "type": "text"
+          },
+          {
+            "text": "Early arrival requirements:",
+            "type": "strong"
+          },
+          {
+            "text": " Airlines typically recommend arriving 1–2 hours before a domestic flight, whereas train passengers can often arrive just 10–30 minutes before departure.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "3. ",
+            "type": "text"
+          },
+          {
+            "text": "Security and boarding:",
+            "type": "strong"
+          },
+          {
+            "text": " Airport security, baggage checks, and boarding procedures add time that many train journeys don't require.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "4. ",
+            "type": "text"
+          },
+          {
+            "text": "Delays after landing:",
+            "type": "strong"
+          },
+          {
+            "text": " Even after a plane lands, passengers may need to wait for a gate, disembark, collect checked luggage, and travel into the city.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "5. ",
+            "type": "text"
+          },
+          {
+            "text": "Direct city-center connections:",
+            "type": "strong"
+          },
+          {
+            "text": " Trains frequently connect major city centers directly, reducing transfers and additional travel.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "Example: A 300-mile journey",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative door-to-door travel times",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "By plane",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "4h 15m",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Airport access + waiting + flight + arrival + city transfer",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "By train",
+            "type": "strong"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "level": 2,
+        "segments": [
+          {
+            "text": "3h 30m",
+            "type": "text"
+          }
+        ],
+        "type": "heading"
+      },
+      {
+        "segments": [
+          {
+            "text": "Illustrative comparison, not a specific route. Segments represent different stages of travel.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "The key takeaway:",
+            "type": "strong"
+          },
+          {
+            "text": " For shorter distances, particularly around 200–500 miles (320–800 km), trains can be faster overall despite moving more slowly. High-speed rail is especially competitive because it reduces waiting time and often takes passengers directly from one city center to another.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "segments": [
+          {
+            "text": "For longer journeys, planes generally gain an advantage because their much higher cruising speeds outweigh the additional airport time.",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "version": "chatgpt-session-semantic-dom-v1"
+  }
+}
