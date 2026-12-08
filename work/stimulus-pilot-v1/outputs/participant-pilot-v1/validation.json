@@ -1,0 +1,278 @@
+{
+  "selection_sha256": "df1154d667b8fc0cb7666eecc0dfeabbf8540d893ddfc830930ff559acc94b99",
+  "corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "review_status": "accepted_for_participant_pilot",
+  "review_confirmed_on": "2026-12-08",
+  "review_record": "stimuli/participant-pilot-v1/review.md",
+  "held_out_record_ids": [
+    "home-comparison-01",
+    "cooking-preparation-01",
+    "technology-preparation-01"
+  ],
+  "cases": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "domain": "home_daily_life",
+      "promotions": 4,
+      "evidence_pointer": "/blocks/9/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 19,
+          "source_end_line": 19,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 19,
+          "source_end_line": 19,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "domain": "cooking_food",
+      "promotions": 5,
+      "evidence_pointer": "/blocks/25/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 51,
+          "source_end_line": 51,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 51,
+          "source_end_line": 51,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "domain": "travel_transport",
+      "promotions": 3,
+      "evidence_pointer": "/blocks/15/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 31,
+          "source_end_line": 31,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 31,
+          "source_end_line": 31,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "domain": "personal_finance",
+      "promotions": 2,
+      "evidence_pointer": "/blocks/15/items/0/blocks/0/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "list_item",
+          "source_start_line": 40,
+          "source_end_line": 40,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "list_item",
+          "source_start_line": 40,
+          "source_end_line": 40,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "domain": "health_wellness",
+      "promotions": 6,
+      "evidence_pointer": "/blocks/18/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 37,
+          "source_end_line": 37,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 37,
+          "source_end_line": 37,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "domain": "education_learning",
+      "promotions": 2,
+      "evidence_pointer": "/blocks/12/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 34,
+          "source_end_line": 34,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 34,
+          "source_end_line": 34,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "domain": "work_communication",
+      "promotions": 2,
+      "evidence_pointer": "/blocks/7/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 24,
+          "source_end_line": 24,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 24,
+          "source_end_line": 24,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "domain": "consumer_technology",
+      "promotions": 7,
+      "evidence_pointer": "/blocks/11/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 23,
+          "source_end_line": 23,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 23,
+          "source_end_line": 23,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "domain": "shopping_products",
+      "promotions": 4,
+      "evidence_pointer": "/blocks/25/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 64,
+          "source_end_line": 64,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 64,
+          "source_end_line": 64,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "domain": "hobbies_leisure",
+      "promotions": 3,
+      "evidence_pointer": "/blocks/31/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 68,
+          "source_end_line": 68,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 68,
+          "source_end_line": 68,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "domain": "travel_transport",
+      "promotions": 6,
+      "evidence_pointer": "/blocks/13/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 28,
+          "source_end_line": 28,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 28,
+          "source_end_line": 28,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "domain": "hobbies_leisure",
+      "promotions": 3,
+      "evidence_pointer": "/blocks/14/segments/0",
+      "target_matches": {
+        "original": {
+          "node_kind": "paragraph",
+          "source_start_line": 29,
+          "source_end_line": 29,
+          "unique": true
+        },
+        "restructured": {
+          "node_kind": "paragraph",
+          "source_start_line": 29,
+          "source_end_line": 29,
+          "unique": true
+        }
+      },
+      "original_matches_corpus": true,
+      "all_other_fields_preserved": true
+    }
+  ]
+}

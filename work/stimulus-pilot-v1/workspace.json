@@ -1,17 +1,17 @@
 {
   "workspace": "stimulus-pilot-v1",
   "created_at": "2026-12-06T05:35:00.071652+00:00",
-  "status": "practice_runner_verified_nvda_pending",
+  "status": "participant_pilot_stimuli_ready",
   "parent_project": "/Users/hitanshpaliwal/Uni/Academics/CSE518 HCI/structure-cost",
   "baseline_archive": "/Users/hitanshpaliwal/Uni/Academics/CSE518 HCI/structure-cost/releases/corpus-main-v1-amendment-1-2026-12-06.zip",
   "baseline_archive_sha256": "dd36142fb3f643856347296e90e83f736fd4789bcb90bbe8ef9da3de535187b5",
   "baseline_corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
-  "purpose": "Development pairs, reviewed scoring rules and a local practice runner for observed task sessions.",
+  "purpose": "Development pairs, reviewed participant pilot stimuli, and local runners for observed task sessions.",
   "comparison_schema_version": "0.2.0",
   "simulator_version": "0.3.0",
   "candidate_count": 3,
   "human_edits_applied": 0,
-  "study_ready_pairs": 0,
+  "study_ready_pairs": 12,
   "bundled_baseline_archive": "baseline/source-release.zip",
   "planned_heading_promotions": 15,
   "assistant_heading_promotions_applied": 15,
@@ -20,5 +20,20 @@
   "pair_output_dir": "outputs/development-pairs-v1-r2-reviewed",
   "edit_method": "Codex executed deterministic field-level promotions at the project owner's request; no answer text was generated or rewritten.",
   "human_review_record": "outputs/development-pairs-v1-r2/human-review/review-outcome.md",
-  "practice_runner": "outputs/study-runner/index.html"
+  "practice_runner": "outputs/study-runner/index.html",
+  "development_dry_run_status": "mac_facilitator_dry_run_complete",
+  "participant_pilot": {
+    "selection": "stimuli/participant-pilot-v1/selection.json",
+    "candidates": 12,
+    "held_out_for_simulator_check": 3,
+    "heading_promotions": 47,
+    "review_status": "accepted_for_participant_pilot",
+    "runner": "outputs/participant-pilot-v1/index.html",
+    "guide": "stimuli/participant-pilot-v1/README.md",
+    "accepted_pairs": 12,
+    "reviewer": "Project owner",
+    "review_confirmed_on": "2026-12-08",
+    "review_record": "stimuli/participant-pilot-v1/review.md",
+    "reviewed_selection_sha256": "df1154d667b8fc0cb7666eecc0dfeabbf8540d893ddfc830930ff559acc94b99"
+  }
 }

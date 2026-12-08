@@ -128,9 +128,10 @@
         } else if (block.type === 'control') {
           stats.controls++;
           keys(block, ['type', 'role', 'name', 'checked', 'disabled', 'value', 'value_min', 'value_max'], at);
-          if (!['button', 'checkbox', 'radio', 'slider'].includes(block.role)) error(`${at}.role`, 'Supported control roles are "button", "checkbox", "radio", and "slider".');
-          if (typeof block.name !== 'string' && !(isRadio(block) && block.name === null)) {
-            error(`${at}.name`, isRadio(block) ? 'Expected a control label string or null.' : 'Expected a control label string.');
+          if (!['button', 'checkbox', 'radio', 'slider', 'input'].includes(block.role)) error(`${at}.role`, 'Supported control roles are "button", "checkbox", "radio", "slider", and "input".');
+          const optionalName = isRadio(block) || block.role === 'input';
+          if (typeof block.name !== 'string' && !(optionalName && block.name === null)) {
+            error(`${at}.name`, optionalName ? 'Expected a control label string or null.' : 'Expected a control label string.');
           } else if (typeof block.name === 'string') words.push(block.name, ' ');
           if (block.disabled !== undefined && typeof block.disabled !== 'boolean') error(`${at}.disabled`, 'Expected true or false.');
           if (block.checked !== undefined && block.checked !== null && typeof block.checked !== 'boolean') error(`${at}.checked`, 'Expected true, false or null.');
@@ -244,16 +245,19 @@
           if (block.role !== 'button') {
             const label = ownerDocument.createElement('label');
             const input = ownerDocument.createElement('input');
-            input.setAttribute('type', block.role === 'slider' ? 'range' : block.role);
+            const inputType = { slider: 'range', input: 'text' }[block.role] || block.role;
+            input.setAttribute('type', inputType);
             if (block.role === 'slider') {
               for (const [attribute, value] of Object.entries(sliderAttributes(block))) input.setAttribute(attribute, String(value));
+            } else if (block.role === 'input') {
+              input.setAttribute('value', String(block.value ?? ''));
             } else if (radioGroup) {
               input.name = radioGroup;
               if (block.value != null) input.value = String(block.value);
             }
-            if (block.role !== 'slider' && block.checked === true) input.setAttribute('checked', '');
+            if (['radio', 'checkbox'].includes(block.role) && block.checked === true) input.setAttribute('checked', '');
             if (block.disabled) input.setAttribute('disabled', '');
-            label.append(input, ownerDocument.createTextNode(radioGroup ? radioLabel(block) : block.name));
+            label.append(input, ownerDocument.createTextNode(radioGroup ? radioLabel(block) : (block.name || '')));
             wrapper.append(label);
           } else {
             const button = ownerDocument.createElement('button');
@@ -316,6 +320,8 @@
           let content;
           if (block.role === 'button') {
             content = `<button type="button"${disabled}>${escapeHTML(block.name)}</button><small>Button preview · no action supplied</small>`;
+          } else if (block.role === 'input') {
+            content = `<label><input type="text" value="${escapeHTML(String(block.value ?? ''))}"${disabled}>${escapeHTML(block.name || '')}</label>`;
           } else if (block.role === 'slider') {
             const attributes = Object.entries(sliderAttributes(block)).map(([attribute, value]) => ` ${attribute}="${value}"`).join('');
             content = `<label><input type="range"${attributes}${disabled}>${escapeHTML(block.name)}</label>`;

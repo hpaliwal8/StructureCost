@@ -1,0 +1,235 @@
+{
+  "simulator_version": "0.3.0",
+  "direction": "restructured_minus_original",
+  "interpretation": "Synthetic estimates under the default traversal policy.",
+  "cases": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "target_deltas": {
+        "spoken_words_before_target": 6,
+        "estimated_seconds_before_target": 2.5,
+        "speech_events_before_target": 2,
+        "structural_announcements_before_target": 2,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -5
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 12,
+        "estimated_listening_seconds": 5.0,
+        "structural_announcement_events": 4,
+        "speech_events": 4,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "target_deltas": {
+        "spoken_words_before_target": 12,
+        "estimated_seconds_before_target": 5.0,
+        "speech_events_before_target": 4,
+        "structural_announcements_before_target": 4,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -17
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 15,
+        "estimated_listening_seconds": 6.25,
+        "structural_announcement_events": 5,
+        "speech_events": 5,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "target_deltas": {
+        "spoken_words_before_target": 9,
+        "estimated_seconds_before_target": 3.75,
+        "speech_events_before_target": 3,
+        "structural_announcements_before_target": 3,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -9
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 9,
+        "estimated_listening_seconds": 3.75,
+        "structural_announcement_events": 3,
+        "speech_events": 3,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "target_deltas": {
+        "spoken_words_before_target": 3,
+        "estimated_seconds_before_target": 1.25,
+        "speech_events_before_target": 1,
+        "structural_announcements_before_target": 1,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": 0
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 6,
+        "estimated_listening_seconds": 2.5,
+        "structural_announcement_events": 2,
+        "speech_events": 2,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "target_deltas": {
+        "spoken_words_before_target": 12,
+        "estimated_seconds_before_target": 5.0,
+        "speech_events_before_target": 4,
+        "structural_announcements_before_target": 4,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -12
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 18,
+        "estimated_listening_seconds": 7.5,
+        "structural_announcement_events": 6,
+        "speech_events": 6,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "target_deltas": {
+        "spoken_words_before_target": 6,
+        "estimated_seconds_before_target": 2.5,
+        "speech_events_before_target": 2,
+        "structural_announcements_before_target": 2,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -6
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 6,
+        "estimated_listening_seconds": 2.5,
+        "structural_announcement_events": 2,
+        "speech_events": 2,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "target_deltas": {
+        "spoken_words_before_target": 3,
+        "estimated_seconds_before_target": 1.25,
+        "speech_events_before_target": 1,
+        "structural_announcements_before_target": 1,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": 0
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 6,
+        "estimated_listening_seconds": 2.5,
+        "structural_announcement_events": 2,
+        "speech_events": 2,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "target_deltas": {
+        "spoken_words_before_target": 12,
+        "estimated_seconds_before_target": 5.0,
+        "speech_events_before_target": 4,
+        "structural_announcements_before_target": 4,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -4
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 21,
+        "estimated_listening_seconds": 8.75,
+        "structural_announcement_events": 7,
+        "speech_events": 7,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "target_deltas": {
+        "spoken_words_before_target": 9,
+        "estimated_seconds_before_target": 3.75,
+        "speech_events_before_target": 3,
+        "structural_announcements_before_target": 3,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -10
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 12,
+        "estimated_listening_seconds": 5.0,
+        "structural_announcement_events": 4,
+        "speech_events": 4,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "target_deltas": {
+        "spoken_words_before_target": 6,
+        "estimated_seconds_before_target": 2.5,
+        "speech_events_before_target": 2,
+        "structural_announcements_before_target": 2,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -5
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 9,
+        "estimated_listening_seconds": 3.75,
+        "structural_announcement_events": 3,
+        "speech_events": 3,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "target_deltas": {
+        "spoken_words_before_target": 9,
+        "estimated_seconds_before_target": 3.75,
+        "speech_events_before_target": 3,
+        "structural_announcements_before_target": 3,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -8
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 18,
+        "estimated_listening_seconds": 7.5,
+        "structural_announcement_events": 6,
+        "speech_events": 6,
+        "max_list_depth": 0
+      }
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "target_deltas": {
+        "spoken_words_before_target": 9,
+        "estimated_seconds_before_target": 3.75,
+        "speech_events_before_target": 3,
+        "structural_announcements_before_target": 3,
+        "sequential_next_unit_actions": 0,
+        "best_of_modeled_strategies": -8
+      },
+      "whole_response_deltas": {
+        "total_source_words": 0,
+        "simulated_spoken_words": 9,
+        "estimated_listening_seconds": 3.75,
+        "structural_announcement_events": 3,
+        "speech_events": 3,
+        "max_list_depth": 0
+      }
+    }
+  ]
+}

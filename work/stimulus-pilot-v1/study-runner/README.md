@@ -1,5 +1,7 @@
 # Reading practice runner
 
+For the twelve approved participant tasks, open the [pilot runner](../outputs/participant-pilot-v1/index.html) and use the [participant pilot guide](../stimuli/participant-pilot-v1/README.md). Build and browser-check that version with `--pilot`. The three-task practice workflow follows.
+
 Open [the standalone runner](../outputs/study-runner/index.html) in a browser. The HTML file contains the three reviewed passages, the scoring rules, the renderer, and the application. Copy that single file to a Windows machine to use it there. For local HTTP access, run the following from the pilot workspace and open `http://127.0.0.1:4174/`.
 
 ```sh

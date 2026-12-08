@@ -43,17 +43,20 @@
     $("passage").replaceChildren(content);
     $("question").textContent = task.question;
     $("answer").value = trial.draft || "";
-    for (const [path, checked] of Object.entries(trial.checkboxes)) {
-      const input = [...$("passage").querySelectorAll('input[type="checkbox"]')]
-        .find(el => el.closest("[data-block]").dataset.block === path);
-      if (input) input.checked = checked;
+    for (const input of $("passage").querySelectorAll("input")) {
+      const path = blockOf(input);
+      if (input.type === "checkbox" && path in trial.checkboxes) input.checked = trial.checkboxes[path];
+      const savedValue = trial.controlValues?.[path];
+      if (savedValue === undefined) continue;
+      if (input.type === "radio") input.checked = savedValue;
+      else input.value = savedValue;
     }
   }
   function show() {
     const stage = session?.stage || "setup";
     if (stage !== "read") $("passage").replaceChildren();
     for (const page of pages) page.hidden = page.id !== stage;
-    let status = "Practice session";
+    let status = dataset.sessionLabel;
     if (session) {
       if (["ready", "read", "reflect"].includes(stage)) status = "Task " + (session.index + 1) + " of " + session.trials.length;
       if (stage === "grade") status = "Scoring " + (session.index + 1) + " of " + session.trials.length;
@@ -102,7 +105,7 @@
       const original = (i % 2 === 0) === (schedule === "A");
       return [{pair_id: task.id, condition: original ? "original" : "restructured", events: [], checkboxes: {}}];
     });
-    session = {schema_version: "1.0", mode: "development_practice", session_id: crypto.randomUUID(),
+    session = {schema_version: "1.0", mode: dataset.mode, session_id: crypto.randomUUID(),
       dataset_sha256: dataset.sha256, schedule, created_at: now(), stage: "ready", index: 0, trials};
     go("ready");
   };
@@ -152,6 +155,16 @@
     const modifiers = ["ctrlKey","altKey","shiftKey","metaKey"].filter(k => e[k]).map(k => k.slice(0,-3));
     record("browser_key", [...modifiers, e.key === " " ? "Space" : e.key].join("+"), blockOf(e.target));
   });
+  $("passage").addEventListener("input", e => {
+    if (session?.stage !== "read" || !e.target.matches('input:not([type="checkbox"])')) return;
+    const values = current().controlValues ||= {};
+    if (e.target.type === "radio") {
+      for (const radio of $("passage").querySelectorAll('input[type="radio"]')) {
+        if (radio.name === e.target.name) values[blockOf(radio)] = radio.checked;
+      }
+    } else values[blockOf(e.target)] = e.target.value;
+    persist();
+  });
   for (const eventName of ["focusin", "click", "change"]) {
     $("passage").addEventListener(eventName, e => {
       if (session?.stage !== "read") return;
@@ -198,12 +211,12 @@
   };
   $("download").onclick = () => {
     const {stage, index, download_requested, trials, ...metadata} = session;
-    const cleanTrials = trials.map(({clock_start_ms, checkboxes, ...trial}) => trial);
+    const cleanTrials = trials.map(({clock_start_ms, checkboxes, controlValues, ...trial}) => trial);
     const result = {...metadata, trials: cleanTrials};
     const url = URL.createObjectURL(new Blob([JSON.stringify(result, null, 2) + "\n"], {type:"application/json"}));
     const link = document.createElement("a");
     link.href = url;
-    link.download = "practice-" + session.session_id + ".json";
+    link.download = dataset.downloadPrefix + session.session_id + ".json";
     document.body.append(link);
     link.click();
     link.remove();
@@ -222,7 +235,7 @@
     const saved = sessionStorage.getItem(storageKey);
     if (saved) session = JSON.parse(saved);
   } catch {
-    $("notice").textContent = "Saved progress is unavailable. Keep this tab open during practice.";
+    $("notice").textContent = "Saved progress is unavailable. Keep this tab open during the session.";
   }
   if (session?.stage === "read") record("reload", "resumed_reading");
   show();

@@ -35,6 +35,21 @@ def _normal(text):
     return re.sub(r"\s+", " ", text).strip().casefold()
 
 
+def unique_target_matches(pair_id, target, variants):
+    matches = {}
+    for condition, variant in variants.items():
+        dom, markdown = variant["response_semantic_dom"], variant["response_markdown"]
+        tree = parse_semantic_dom(dom, markdown)
+        needle = _normal(target["exact_text"])
+        targets = [n for n in walk_nodes(tree) if n.kind in CONTENT_NODE_KINDS and needle in _normal(n.text)]
+        if len(targets) != 1 or sum(_normal(n.text).count(needle) for n in targets) != 1:
+            raise ValueError(f"{pair_id}: target must occur exactly once in content in {condition}")
+        matched = find_target_node(tree, target["exact_text"])
+        matches[condition] = {"node_kind": matched.kind, "source_start_line": matched.source.start_line,
+                              "source_end_line": matched.source.end_line, "unique": True}
+    return matches
+
+
 def validate_templates(stimuli, corpus):
     selection = _json(stimuli / "selection.json")
     if _sha(corpus) != selection["baseline_corpus_sha256"]:
@@ -74,22 +89,14 @@ def validate_templates(stimuli, corpus):
         segment = resolve_pointer(original, task["answer_segment_pointer"])
         if _normal(target["exact_text"]) not in _normal(segment["text"]):
             raise ValueError(f"{pair_id}: answer evidence does not contain the target")
-        matches = {}
-        for condition, dom, markdown in (
-            ("original", original, original_markdown), ("restructured", manual, manual_markdown)
-        ):
-            tree = parse_semantic_dom(dom, markdown)
-            needle = _normal(target["exact_text"])
-            targets = [n for n in walk_nodes(tree) if n.kind in CONTENT_NODE_KINDS and needle in _normal(n.text)]
-            if len(targets) != 1 or sum(_normal(n.text).count(needle) for n in targets) != 1:
-                raise ValueError(f"{pair_id}: target must occur exactly once in content in {condition}")
-            matched = find_target_node(tree, target["exact_text"])
-            matches[condition] = {"node_kind": matched.kind, "source_start_line": matched.source.start_line,
-                                  "source_end_line": matched.source.end_line, "unique": True}
-        pair = {
-            "pair_id": pair_id, "prompt": source["prompt"], "target": target,
+        variants = {
             "original": {"response_semantic_dom": original, "response_markdown": original_markdown},
             "restructured": {"response_semantic_dom": manual, "response_markdown": manual_markdown},
+        }
+        matches = unique_target_matches(pair_id, target, variants)
+        pair = {
+            "pair_id": pair_id, "prompt": source["prompt"], "target": target,
+            **variants,
             "metadata": {
                 "development_only": True, "final_study_eligible": False,
                 "source_record_id": source["record_id"],

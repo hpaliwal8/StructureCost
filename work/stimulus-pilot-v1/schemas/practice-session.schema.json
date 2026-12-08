@@ -1,19 +1,23 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Structure Costs development practice session",
+  "title": "Structure Costs reading session",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "mode", "session_id", "dataset_sha256", "schedule", "created_at", "completed_at", "trials"],
   "properties": {
     "schema_version": {"const": "1.0"},
-    "mode": {"const": "development_practice"},
+    "mode": {"enum": ["development_practice", "pilot_candidate_review", "participant_pilot"]},
     "session_id": {"type": "string", "format": "uuid"},
     "dataset_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
     "schedule": {"enum": ["A", "B"]},
     "created_at": {"type": "string", "format": "date-time"},
     "completed_at": {"type": "string", "format": "date-time"},
-    "trials": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"$ref": "#/$defs/trial"}}
+    "trials": {"type": "array", "minItems": 1, "maxItems": 12, "items": {"$ref": "#/$defs/trial"}}
   },
+  "allOf": [
+    {"if": {"properties": {"mode": {"const": "development_practice"}}}, "then": {"properties": {"trials": {"maxItems": 3}}}},
+    {"if": {"properties": {"mode": {"enum": ["pilot_candidate_review", "participant_pilot"]}}}, "then": {"properties": {"trials": {"items": {"properties": {"pair_id": {"pattern": "^pilot-"}, "score": {"enum": ["correct", "incorrect", "not_found"]}}}}}}}
+  ],
   "$defs": {
     "trial": {
       "type": "object",

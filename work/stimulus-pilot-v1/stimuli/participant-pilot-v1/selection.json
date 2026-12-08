@@ -1,0 +1,226 @@
+{
+  "version": "participant-pilot-v1",
+  "baseline_corpus_sha256": "e0e787437be3c7111a27d47b2e2cb331b6de342d874312dc9a122d7be5b6e236",
+  "held_out_record_ids": [
+    "home-comparison-01",
+    "cooking-preparation-01",
+    "technology-preparation-01"
+  ],
+  "tasks": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "record_id": "home-procedure-01",
+      "domain": "home_daily_life",
+      "parent_heading": 1,
+      "peer_labels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "target_label": 8,
+      "answer_segment_pointer": "/blocks/9/segments/0",
+      "exact_text": "Keep only everyday shoes here.",
+      "task_question": "Which shoes does the entryway guide say to keep by the door?",
+      "answer_key": "Everyday shoes.",
+      "scoring_rule": "Accept everyday, daily-wear, or regularly worn shoes. A type of storage alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "record_id": "cooking-planning-01",
+      "domain": "cooking_food",
+      "parent_heading": 2,
+      "peer_labels": [
+        5,
+        11,
+        17,
+        23,
+        29
+      ],
+      "target_label": 23,
+      "answer_segment_pointer": "/blocks/25/segments/0",
+      "exact_text": "Pasta, tomatoes, spinach, garlic, and Parmesan.",
+      "task_question": "Which cheese is listed for Thursday’s pasta?",
+      "answer_key": "Parmesan.",
+      "scoring_rule": "Accept Parmesan or Parmigiano-Reggiano. The word cheese alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "record_id": "travel-planning-01",
+      "domain": "travel_transport",
+      "parent_heading": 2,
+      "peer_labels": [
+        6,
+        10,
+        14
+      ],
+      "target_label": 14,
+      "answer_segment_pointer": "/blocks/15/segments/0",
+      "exact_text": "revisit a favorite neighborhood before leaving",
+      "task_question": "What does the itinerary suggest revisiting on the last day of the trip?",
+      "answer_key": "A favorite neighborhood.",
+      "scoring_rule": "Accept a favorite neighborhood or an area of the city the traveler enjoyed. A generic attraction earns no credit."
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "record_id": "finance-comparison-01",
+      "domain": "personal_finance",
+      "parent_heading": 13,
+      "peer_labels": [
+        14,
+        16
+      ],
+      "target_label": 14,
+      "answer_segment_pointer": "/blocks/15/items/0/blocks/0/segments/0",
+      "exact_text": "Rent or mortgage payments with predictable amounts.",
+      "task_question": "Which housing payments does the answer suggest automating when the amounts are predictable?",
+      "answer_key": "Rent or mortgage payments.",
+      "scoring_rule": "Accept either rent or mortgage payments, or both. General references to bills earn no credit."
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "record_id": "health-procedure-01",
+      "domain": "health_wellness",
+      "parent_heading": 1,
+      "peer_labels": [
+        5,
+        9,
+        13,
+        17,
+        21,
+        25
+      ],
+      "target_label": 17,
+      "answer_segment_pointer": "/blocks/18/segments/0",
+      "exact_text": "clasp your hands behind your back if comfortable",
+      "task_question": "In the chest and shoulder opener, where does the guide suggest clasping your hands if comfortable?",
+      "answer_key": "Behind your back.",
+      "scoring_rule": "Accept behind the back or an equivalent description. Standing upright alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "record_id": "education-comparison-01",
+      "domain": "education_learning",
+      "parent_heading": 3,
+      "peer_labels": [
+        6,
+        11
+      ],
+      "target_label": 11,
+      "answer_segment_pointer": "/blocks/12/segments/0",
+      "exact_text": "with three classmates",
+      "task_question": "In the group-study example, how many classmates join you to prepare for the math exam?",
+      "answer_key": "Three classmates.",
+      "scoring_rule": "Accept 3, three, or four people including yourself. Four classmates earns no credit."
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "record_id": "work-comparison-01",
+      "domain": "work_communication",
+      "parent_heading": 4,
+      "peer_labels": [
+        5,
+        8
+      ],
+      "target_label": 5,
+      "answer_segment_pointer": "/blocks/7/segments/0",
+      "exact_text": "whether the report is ready for review",
+      "task_question": "In the sample chat message, what does the sender want confirmed about the report?",
+      "answer_key": "Whether it is ready for review.",
+      "scoring_rule": "Accept ready to review or ready for someone to look over. Merely asking for a status update earns no credit."
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "record_id": "technology-explanation-01",
+      "domain": "consumer_technology",
+      "parent_heading": 2,
+      "peer_labels": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "target_label": 10,
+      "answer_segment_pointer": "/blocks/11/segments/0",
+      "exact_text": "outdated firmware",
+      "task_question": "What router software issue does the answer list as a possible cause of network delays?",
+      "answer_key": "Outdated firmware.",
+      "scoring_rule": "Accept old or out-of-date router firmware or router software that needs updating. An old router alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "record_id": "shopping-comparison-01",
+      "domain": "shopping_products",
+      "parent_heading": 10,
+      "peer_labels": [
+        13,
+        18,
+        23,
+        28
+      ],
+      "target_label": 23,
+      "answer_segment_pointer": "/blocks/25/segments/0",
+      "exact_text": "dead pixels, burn-in, and connection problems",
+      "task_question": "Besides dead pixels and connection problems, what display defect does the guide say to look for in a refurbished monitor?",
+      "answer_key": "Burn-in.",
+      "scoring_rule": "Accept burn-in, screen burn, or a permanently retained image. Dead pixels alone earn no credit."
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "record_id": "hobbies-procedure-01",
+      "domain": "hobbies_leisure",
+      "parent_heading": 23,
+      "peer_labels": [
+        26,
+        30,
+        34
+      ],
+      "target_label": 30,
+      "answer_segment_pointer": "/blocks/31/segments/0",
+      "exact_text": "at the same depth it grew in its original container",
+      "task_question": "How deep should you plant each herb when transferring it to a pot?",
+      "answer_key": "At the same depth as in its original container.",
+      "scoring_rule": "Accept the original planting depth or an equivalent reference to the old soil line. An absolute depth alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "record_id": "travel-improvement-01",
+      "domain": "travel_transport",
+      "parent_heading": 1,
+      "peer_labels": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "target_label": 12,
+      "answer_segment_pointer": "/blocks/13/segments/0",
+      "exact_text": "use a large scarf as a small blanket",
+      "task_question": "What second use does the packing guide suggest for a large scarf on the bus?",
+      "answer_key": "Use it as a small blanket.",
+      "scoring_rule": "Accept a blanket or cover to keep warm. Wearing the scarf around the neck alone earns no credit."
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "record_id": "hobbies-preparation-01",
+      "domain": "hobbies_leisure",
+      "parent_heading": 2,
+      "peer_labels": [
+        5,
+        9,
+        13
+      ],
+      "target_label": 13,
+      "answer_segment_pointer": "/blocks/14/segments/0",
+      "exact_text": "about 2–3 hours beforehand",
+      "task_question": "How long before the community game does the guide suggest eating a familiar, balanced meal?",
+      "answer_key": "About two to three hours beforehand.",
+      "scoring_rule": "Accept the two-to-three-hour range or an explicitly approximate midpoint such as about two and a half hours. A snack time or a single endpoint alone earns no credit."
+    }
+  ]
+}

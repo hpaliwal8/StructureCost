@@ -206,3 +206,10 @@ test('captured controls preserve booleans and safely escape their names', () => 
     assert.equal(R.validateDocument([bad]).errors[0].path, `$[0].${field}`);
   }
 });
+
+test('captured input preserves its value and optional name in the exported markup', () => {
+  const input = { type: 'control', role: 'input', name: null, value: '800' };
+  assert.match(R.toHTML([input]), /<label><input type="text" value="800"><\/label>/);
+  assert.match(R.toHTML([{ ...input, name: 'Price', value: '"<', disabled: true }]),
+    /value="&quot;&lt;" disabled="">Price/);
+});

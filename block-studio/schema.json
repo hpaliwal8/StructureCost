@@ -168,7 +168,8 @@
                 "button",
                 "checkbox",
                 "radio",
-                "slider"
+                "slider",
+                "input"
               ]
             },
             "name": {
@@ -195,7 +196,7 @@
             "value_min": {},
             "value_max": {}
           },
-          "if": { "properties": { "role": { "const": "radio" } } },
+          "if": { "properties": { "role": { "enum": ["radio", "input"] } } },
           "else": { "properties": { "name": { "type": "string" } } },
           "allOf": [
             {

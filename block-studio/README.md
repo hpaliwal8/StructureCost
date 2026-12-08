@@ -1,6 +1,6 @@
 # Block Studio
 
-A lightweight JSON editor and live renderer for the block structures in **Pasted text (2).txt** and the later apartment and bread dough examples. Supports paragraphs, headings, nested lists, tables, and captured buttons, checkboxes, radio options, and sliders. Plain HTML, CSS and JavaScript. No framework, runtime dependencies, build step, API key or external requests.
+A lightweight JSON editor and live renderer for the block structures in **Pasted text (2).txt** and the later apartment and bread dough examples. Supports paragraphs, headings, nested lists, tables, and captured buttons, checkboxes, radio options, sliders, and text inputs. Plain HTML, CSS and JavaScript. No framework, runtime dependencies, build step, API key or external requests.
 
 ## Run
 

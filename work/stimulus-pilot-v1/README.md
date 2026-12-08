@@ -1,10 +1,14 @@
-# Stimulus pilot: three manual comparison pairs
+# Stimulus pilot
+
+The [12-task pilot runner](outputs/participant-pilot-v1/index.html) contains the 12 pairs accepted for the participant pilot on December 8, 2026. The [pilot guide](stimuli/participant-pilot-v1/README.md) describes the selection, schedules, rebuild, and three reserved cases. The [review worksheet](stimuli/participant-pilot-v1/review.md) records the project owner’s acceptance.
+
+## Earlier development pairs
 
 This development workspace contains semantic-aware pair comparison and three completed structural-edit pairs based on the frozen 90-response corpus. It is a separate copy; the parent project's frozen code, corpus, reviews, and release archive remain unchanged.
 
 All three pairs passed the technical checks. HP completed the revision 2 worksheets. Each response earned full credit, and HP reported equivalent content in all three pairs. Two decisions request changes to how the headings appear. [Review outcome](outputs/development-pairs-v1-r2/human-review/review-outcome.md).
 
-The [practice runner](outputs/study-runner/index.html) displays one condition at a time and exports timed responses, navigation events, strategy, effort, and facilitator scores. Chrome checks matched passage pixels across conditions and confirmed all 15 heading promotions in the accessibility tree. The next milestone is a Windows NVDA dry run. [Runner instructions](study-runner/README.md).
+The [practice runner](outputs/study-runner/index.html) displays one condition at a time and exports timed responses, navigation events, strategy, effort, and facilitator scores. Chrome checks matched passage pixels across conditions and confirmed all 15 heading promotions in the accessibility tree. The facilitator completed the Mac headphones task under both schedules in Windows NVDA. The shortcut route remains unverified. [Runner instructions](study-runner/README.md) · [Mac dry-run results](outputs/nvda-dry-run/README.md)
 
 ## Start here
 
@@ -67,7 +71,7 @@ The lower-level pair API can inspect identical or partially edited drafts, but l
 PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
-The tool implementation is unchanged from the 96-test verified version. Coverage includes semantic input handling, literal numbered paragraphs, text/order/link/control preservation, stale Markdown rejection, incomplete-edit gating, task checksum drift, and protection against overwriting input or replacing an output after failed validation. All three actual edited pairs also pass the export and exact preservation checks.
+The development test suite covers semantic input handling, literal numbered paragraphs, text/order/link/control preservation, stale Markdown rejection, incomplete-edit gating, task checksum drift, and protection against overwriting input or replacing an output after failed validation. All three actual edited pairs also pass the export and exact preservation checks.
 
 [Template validation](outputs/template-validation.json) records the current checks and target locations. [Workspace provenance](workspace.json) identifies the frozen source archive and corpus. The original acceptance record in `baseline/frozen-acceptance.json` describes that historical release, not the modified development code here.
 

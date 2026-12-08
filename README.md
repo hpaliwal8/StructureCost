@@ -4,6 +4,8 @@ This repository is the first research prototype for studying how response struct
 
 The current output is **not a model of NVDA and is not evidence about screen-reader users**. It is a configurable instrument for choosing stimuli, making assumptions explicit, and forming hypotheses that a later study can test.
 
+The [12-task pilot runner](work/stimulus-pilot-v1/outputs/participant-pilot-v1/index.html) pairs captured answers with heading-only edits. The [pilot guide and review materials](work/stimulus-pilot-v1/stimuli/participant-pilot-v1/README.md) cover the two schedules, scoring rules and verification.
+
 ## Narrow research-valid scope
 
 The MVP answers three reproducible questions about one response:

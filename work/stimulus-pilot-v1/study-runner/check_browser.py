@@ -139,15 +139,85 @@ def practice(browser):
     print("Three-task practice, refresh recovery, manual scoring, download, schema validation and new session passed.")
 
 
+def pilot_session(browser, schedule):
+    page = browser.new_page()
+    errors = []
+    page.on("pageerror", lambda err: errors.append(str(err)))
+    begin(page, schedule, "all")
+    for i, pair in enumerate(PAIRS):
+        assert page.locator("#question").inner_text() == pair["metadata"]["task_question"]
+        if pair["pair_id"] == "pilot-09-used-monitor":
+            prices = page.locator('#passage input[type="text"]')
+            assert [x.input_value() for x in prices.all()] == ["800", "550"]
+            prices.first.fill("900")
+            page.reload()
+            assert prices.first.input_value() == "900"
+        if pair["pair_id"] == "pilot-08-home-wifi":
+            radios = page.locator('#passage input[type="radio"]')
+            radios.nth(1).check()
+            page.reload()
+            assert radios.nth(1).is_checked()
+        if i == 1:
+            page.locator("#unable").click()
+        else:
+            page.fill("#answer", pair["metadata"]["answer_key"])
+            if i == 0:
+                page.reload()
+                assert page.input_value("#answer") == pair["metadata"]["answer_key"]
+            page.get_by_role("button", name="Submit answer").click()
+        page.fill("#strategy", "Automated rehearsal")
+        page.select_option("#effort", "3")
+        page.get_by_role("button", name="Save and continue").click()
+        if i + 1 < len(PAIRS):
+            page.click("#start")
+    page.click("#grade-start")
+    for i, pair in enumerate(PAIRS):
+        assert page.locator("#key").inner_text() == pair["metadata"]["answer_key"]
+        page.select_option("#score", "not_found" if i == 1 else "correct")
+        page.get_by_role("button", name="Save score").click()
+    with page.expect_download() as download:
+        page.click("#download")
+    assert download.value.suggested_filename.startswith("participant-pilot-")
+    with tempfile.TemporaryDirectory() as tmp:
+        dest = Path(tmp) / "export.json"
+        download.value.save_as(dest)
+        record = json.loads(dest.read_text())
+    schema = json.loads((WORK / "schemas/practice-session.schema.json").read_text())
+    jsonschema.validate(record, schema, format_checker=jsonschema.Draft202012Validator.FORMAT_CHECKER)
+    assert record["mode"] == "participant_pilot" and record["schedule"] == schedule
+    assert record["dataset_sha256"] == hashlib.sha256(DATA.read_bytes()).hexdigest()
+    trials = record["trials"]
+    assert [t["pair_id"] for t in trials] == [p["pair_id"] for p in PAIRS]
+    assert len(set(t["pair_id"] for t in trials)) == 12
+    conditions = [t["condition"] for t in trials]
+    assert conditions.count("original") == conditions.count("restructured") == 6
+    for i, trial in enumerate(trials):
+        assert (trial["condition"] == "original") == ((i % 2 == 0) == (schedule == "A"))
+        assert trial["score"] == ("not_found" if i == 1 else "correct")
+        assert trial["events"][0]["kind"] == "start" and trial["events"][-1]["kind"] == "submit"
+    assert not errors, errors
+    page.context.close()
+    print(f"Pilot {schedule}: 12 tasks, balanced assignment, recovery, scoring and export passed.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--chrome", help="Path to a Chromium executable (defaults to Playwright Chromium)")
+    parser.add_argument("--pilot", action="store_true", help="Check both full pilot schedules and each passage pair")
     args = parser.parse_args()
+    if args.pilot:
+        EXPORT = WORK / "outputs/participant-pilot-v1"
+        DATA = EXPORT / "pairs.jsonl"
+        PAIRS = [json.loads(line) for line in DATA.read_text().splitlines()]
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=args.chrome)
         for width in (1080, 390):
             for index, pair in enumerate(PAIRS):
                 check_pair(browser, pair, width, index)
-        practice(browser)
+        if args.pilot:
+            for schedule in ("A", "B"):
+                pilot_session(browser, schedule)
+        else:
+            practice(browser)
         print("Verified in Chromium", browser.version)
         browser.close()
