@@ -17,6 +17,8 @@ label, dt { display: block; font-weight: 650; margin-block: .8rem .35rem; }
 select, textarea { color: inherit; background: white; border: 1px solid #818f88; border-radius: .35rem; padding: .65rem; width: 100%; font: inherit; }
 textarea { resize: vertical; vertical-align: top; }
 button { line-height: 1.4; font-family: inherit; font-size: 1rem; font-weight: 650; background: var(--ink); color: white; border: 1px solid var(--ink); border-radius: .4rem; padding: .7rem 1.1rem; min-height: 44px; cursor: pointer; }
+#schedule-key { margin-block-start: 1rem; }
+#schedule-key summary { cursor: pointer; color: var(--ink); }
 form > button, .actions, .intro + button { margin-block-start: 1.4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .7rem; }
 .secondary { background: transparent; color: var(--ink); }

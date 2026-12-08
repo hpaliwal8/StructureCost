@@ -143,8 +143,31 @@ def pilot_session(browser, schedule):
     page = browser.new_page()
     errors = []
     page.on("pageerror", lambda err: errors.append(str(err)))
-    begin(page, schedule, "all")
+    page.goto((EXPORT / "index.html").as_uri())
+    choice = page.get_by_role("combobox", name="Assigned schedule (required)")
+    assert choice.input_value() == ""
+    page.get_by_role("button", name="Continue", exact=True).click()
+    assert choice.evaluate("el => el.validity.valueMissing && document.activeElement === el")
+    page.locator("#schedule-key summary").click()
+    assert "Schedule B" in page.locator("#schedule-key li").nth(1).inner_text()
+    # A facilitator can correct the initial selection before any timed trial.
+    choice.select_option("B" if schedule == "A" else "A")
+    page.select_option("#scope", PAIRS[1]["pair_id"])
+    page.get_by_role("button", name="Continue", exact=True).click()
+    page.reload()
+    page.get_by_role("button", name="Change schedule").click()
+    assert choice.evaluate("el => document.activeElement === el")
+    assert page.input_value("#scope") == PAIRS[1]["pair_id"]
+    choice.select_option(schedule)
+    page.select_option("#scope", "all")
+    page.get_by_role("button", name="Continue", exact=True).click()
+    ready = page.get_by_role("heading", name=f"Schedule {schedule} · Ready to read?")
+    assert ready.evaluate("el => el === document.activeElement")
+    page.click("#start")
     for i, pair in enumerate(PAIRS):
+        assert page.locator("#progress").inner_text() == f"Schedule {schedule} · Task {i + 1} of 12"
+        assert page.locator("#schedule-key").is_hidden()
+        assert page.locator("#change-schedule").is_hidden()
         assert page.locator("#question").inner_text() == pair["metadata"]["task_question"]
         if pair["pair_id"] == "pilot-09-used-monitor":
             prices = page.locator('#passage input[type="text"]')
@@ -177,7 +200,7 @@ def pilot_session(browser, schedule):
         page.get_by_role("button", name="Save score").click()
     with page.expect_download() as download:
         page.click("#download")
-    assert download.value.suggested_filename.startswith("participant-pilot-")
+    assert page.locator("#progress").inner_text() == f"Schedule {schedule} · Completed"
     with tempfile.TemporaryDirectory() as tmp:
         dest = Path(tmp) / "export.json"
         download.value.save_as(dest)
@@ -186,6 +209,7 @@ def pilot_session(browser, schedule):
     jsonschema.validate(record, schema, format_checker=jsonschema.Draft202012Validator.FORMAT_CHECKER)
     assert record["mode"] == "participant_pilot" and record["schedule"] == schedule
     assert record["dataset_sha256"] == hashlib.sha256(DATA.read_bytes()).hexdigest()
+    assert download.value.suggested_filename == f"participant-pilot-schedule-{schedule}-{record['session_id']}.json"
     trials = record["trials"]
     assert [t["pair_id"] for t in trials] == [p["pair_id"] for p in PAIRS]
     assert len(set(t["pair_id"] for t in trials)) == 12
@@ -195,6 +219,9 @@ def pilot_session(browser, schedule):
         assert (trial["condition"] == "original") == ((i % 2 == 0) == (schedule == "A"))
         assert trial["score"] == ("not_found" if i == 1 else "correct")
         assert trial["events"][0]["kind"] == "start" and trial["events"][-1]["kind"] == "submit"
+    page.click("#again")
+    assert choice.input_value() == "" and page.input_value("#scope") == "all"
+    assert not page.locator("#schedule-key").evaluate("el => el.open")
     assert not errors, errors
     page.context.close()
     print(f"Pilot {schedule}: 12 tasks, balanced assignment, recovery, scoring and export passed.")

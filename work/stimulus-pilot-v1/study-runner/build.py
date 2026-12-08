@@ -53,6 +53,9 @@ def build(pilot=False):
                "sessionLabel": session_label, "downloadPrefix": prefix}
     page = (HERE / "template.html").read_text(encoding="utf-8")
     tokens = {"TITLE": title, "SESSION": session_label, "SCOPE": scope, "ALL": scope_all,
+              "REQUIRED": " (required)" if pilot else "",
+              "READERS_A": " · Readers 1, 3, 5, …" if pilot else "",
+              "READERS_B": " · Readers 2, 4, 6, …" if pilot else "",
               "AGAIN": "New pilot session" if pilot else "New practice session",
               "STYLE": (HERE / "style.css").read_text(), "RENDERER": RENDERER.read_text(),
               "APP": (HERE / "app.js").read_text()}

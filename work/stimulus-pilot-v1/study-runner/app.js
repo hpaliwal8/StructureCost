@@ -2,6 +2,7 @@
   "use strict";
   const $ = id => document.getElementById(id);
   const dataset = JSON.parse($("dataset").textContent);
+  const participantPilot = dataset.mode === "participant_pilot";
   const pages = [...document.querySelectorAll("main > section")];
   const storageKey = "structure-cost.practice.v1." + dataset.sha256;
   const now = () => new Date().toISOString();
@@ -9,6 +10,11 @@
   let session;
   let saveAvailable = true;
 
+  if (participantPilot) {
+    $("schedule-key").hidden = false;
+  } else {
+    $("schedule").options[0].remove();
+  }
   for (const [i, task] of dataset.tasks.entries()) {
     $("scope").add(new Option("Task " + (i + 1), task.id));
   }
@@ -62,7 +68,11 @@
       if (stage === "grade") status = "Scoring " + (session.index + 1) + " of " + session.trials.length;
       if (stage === "finish") status = "Completed";
     }
-    $("progress").textContent = status;
+    $("progress").textContent = participantPilot && session ? "Schedule " + session.schedule + " · " + status : status;
+    if (stage === "ready" && participantPilot) {
+      $("ready").querySelector("h1").textContent = "Schedule " + session.schedule + " · Ready to read?";
+      $("change-schedule").hidden = session.index !== 0;
+    }
     if (stage === "read") renderPassage();
     if (stage === "reflect") {
       $("strategy").value = current().strategy || "";
@@ -108,6 +118,15 @@
     session = {schema_version: "1.0", mode: dataset.mode, session_id: crypto.randomUUID(),
       dataset_sha256: dataset.sha256, schedule, created_at: now(), stage: "ready", index: 0, trials};
     go("ready");
+  };
+  $("change-schedule").onclick = () => {
+    if (session?.stage !== "ready" || session.index !== 0) return;
+    $("schedule").value = session.schedule;
+    $("scope").value = session.trials.length === 1 ? current().pair_id : "all";
+    if (saveAvailable) sessionStorage.removeItem(storageKey);
+    session = null;
+    show();
+    $("schedule").focus();
   };
   $("start").onclick = () => {
     if (session.stage !== "ready") return;
@@ -216,7 +235,8 @@
     const url = URL.createObjectURL(new Blob([JSON.stringify(result, null, 2) + "\n"], {type:"application/json"}));
     const link = document.createElement("a");
     link.href = url;
-    link.download = dataset.downloadPrefix + session.session_id + ".json";
+    const schedulePart = participantPilot ? "schedule-" + session.schedule + "-" : "";
+    link.download = dataset.downloadPrefix + schedulePart + session.session_id + ".json";
     document.body.append(link);
     link.click();
     link.remove();
@@ -228,6 +248,10 @@
   $("again").onclick = () => {
     if (saveAvailable) sessionStorage.removeItem(storageKey);
     session = null;
+    if (participantPilot) {
+      $("setup-form").reset();
+      $("schedule-key").open = false;
+    }
     show();
     $("setup").querySelector("h1").focus();
   };
