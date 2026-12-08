@@ -1,6 +1,6 @@
 # Stimulus pilot
 
-The [12-task pilot runner](outputs/participant-pilot-v1/index.html) contains the 12 pairs accepted for the participant pilot on December 8, 2026. The [pilot guide](stimuli/participant-pilot-v1/README.md) describes the selection, schedules, rebuild, and three reserved cases. The [review worksheet](stimuli/participant-pilot-v1/review.md) records the project owner’s acceptance.
+The [12-task pilot runner](outputs/participant-pilot-v1/index.html) contains the 12 pairs accepted for the participant pilot on December 8, 2026. The [facilitator guide](stimuli/participant-pilot-v1/README.md) walks through recruitment, A/B assignment, task instructions, scoring, and export checks. The [review worksheet](stimuli/participant-pilot-v1/review.md) records the project owner’s acceptance.
 
 ## Earlier development pairs
 

@@ -1,28 +1,56 @@
-# Twelve pilot reading tasks
+# Participant pilot facilitator guide
 
-Open the [offline runner](../../outputs/participant-pilot-v1/index.html) in a browser. Choose one task or **All 12 tasks**, select the assigned schedule, and press **Continue**. Each task starts the timer when the reader selects **Start task**. After the readings, the facilitator scores responses and downloads the session JSON. The same HTML file works on Windows and macOS without installation.
+Each reader uses NVDA on Windows to complete **12 information-finding tasks** on one schedule. The project owner accepted all 12 pairs on December 8, 2026. [Review worksheet and scoring rules](review.md)
 
-## Which schedule do I assign?
+## 1. Recruit and set up
 
-Assign **A to reader 1, B to reader 2**, then continue alternating. Each reader completes one schedule. Both use the same 12 questions in the same order. The schedule determines which version of each passage the reader gets.
+- Aim for **four people who regularly browse the web with NVDA and can do so independently**. NVDA can be their primary or secondary screen reader. If you can run only two sessions, assign one reader to each schedule. Follow your study’s recruitment, consent, and data-handling procedures. [Project study prerequisites](../../../../README.md#build-sequence)
+- Copy the standalone runner HTML to the Windows machine, start NVDA, and open the HTML in the browser. The file runs offline. Confirm that NVDA reads the setup page and that the browser can save a download. [Open or copy the pilot runner](../../outputs/participant-pilot-v1/index.html)
+- Use participant codes such as `P01` in your notes. Record the code, assigned schedule, browser and NVDA versions, and any setup changes. Keep the notes and JSON exports in the study’s designated storage.
 
-| Task numbers | Schedule A | Schedule B |
+## 2. Assign a schedule
+
+Assign readers in order **A, B, A, B**. Each reader gets the same 12 questions in the same order and encounters each passage once.
+
+| Tasks | Schedule A (readers 1, 3, …) | Schedule B (readers 2, 4, …) |
 | --- | --- | --- |
-| 1, 3, 5, 7, 9, 11 | Original | Edited |
-| 2, 4, 6, 8, 10, 12 | Edited | Original |
+| Odd-numbered tasks (1, 3, 5, 7, 9, 11) | Original | Edited |
+| Even-numbered tasks (2, 4, 6, 8, 10, 12) | Edited | Original |
 
-For example, reader 1 gets the **original entryway passage** for task 1 and the **edited weekday pasta passage** for task 2. Reader 2 gets the edited entryway passage and the original weekday pasta passage. Each full session contains six originals and six edits. In an edited passage, the designated bold labels become level-three headings with the same text and appearance.
+Each schedule includes six passages of each version. For example, task 1 uses the original entryway passage on A and the edited entryway passage on B. The edited version gives designated bold section labels level-three heading semantics while retaining their text and appearance.
 
-## Run the first participant session
+On the setup screen, select **All 12 tasks**, choose the assigned schedule, and select **Continue**. The ready-screen heading shows the schedule. Use **Change schedule** to correct it before starting task 1. The single-task selector is for facilitator spot checks.
 
-The project owner accepted all 12 task pairs on December 8, 2026. The [worksheet](review.md) records the decisions and scoring rules.
+## 3. Run the tasks
 
-1. Confirm with the study lead that recruitment, consent, and storage of session data are in place under the [project protocol](../../../../README.md#build-sequence).
-2. On the Windows NVDA machine, open the offline runner. For the first reader, select **All 12 tasks** and **Schedule A**. Check the schedule announced in the ready-screen heading. Use **Change schedule** to correct it before starting task 1. Let the reader navigate and answer independently.
-3. After the last task, use the facilitator scoring screen, download `participant-pilot-schedule-<A-or-B>-<session-id>.json`, and save it to the study’s designated data location. Check the file for mode `participant_pilot`, the assigned `schedule` letter, and 12 scored trials. Keep any notes about confusing questions or navigation problems with the session ID.
-4. Assign **Schedule B** to the next reader and continue alternating. Give each reader one schedule.
+Keep the runner open in the same tab throughout the session.
 
-The single-task selector is for facilitator spot checks. It uses the displayed task number to determine the version, even when the selected task is the only one in the session.
+Read these instructions to each participant before task 1.
+
+> You’ll get one question at a time. Use NVDA the way you normally browse to find the answer in the passage. Select **Start task** to see the question and passage. When you find the detail, enter it and select **Submit answer**. If you can’t find it, select **Couldn’t find it**. After each task, tell us how you looked for the detail and rate how much effort it took.
+
+1. Let the reader select **Start task** when ready. The timer runs from that action until **Submit answer** or **Couldn’t find it**, so elapsed time includes reading the question and entering the answer.
+2. On the reflection screen, have the reader describe what they tried and choose an effort rating from **1 (Very little)** to **5 (Very high)**. They select **Save and continue**, then **Start task** when ready for the next question.
+3. Let the reader choose their own navigation strategy. If they need help operating the runner, help with the controls and note the task number and assistance. Log interruptions or technical problems by task number because the timer keeps running during them. If a reader stops early, record the last task completed and any reason they choose to share. JSON download becomes available once all selected tasks are scored.
+4. After task 12’s reflection, the **Reading complete** screen prompts the reader to hand the device back to the facilitator.
+
+## 4. Score, download, and verify
+
+1. Select **Open scoring**. For each response, apply the displayed answer key and scoring rule, choose **Full credit** or **No credit**, and select **Save score**. The runner shows **Couldn’t find it · no credit** for an explicit unsuccessful attempt.
+2. At **Session complete**, select **Download session JSON**. Save `participant-pilot-schedule-<A-or-B>-<session-id>.json` in the designated study folder. Add the exported `session_id` to the facilitator notes so you can link task observations to the correct file.
+3. Open the file and verify `mode` is `participant_pilot`, `schedule` matches the assignment, and `trials` contains 12 scored entries, six `original` and six `restructured`. Confirm the file is saved before selecting **New pilot session** or closing the tab. [Export schema](../../schemas/practice-session.schema.json)
+
+## 5. Check what was recorded
+
+| Record | Where to find it |
+| --- | --- |
+| Session ID, A/B schedule, stimulus checksum, and session timestamps | Downloaded JSON |
+| Task ID and passage version, start and submission times, elapsed milliseconds, answer or “Couldn’t find it,” facilitator score, reported strategy, and effort rating | Each trial in the downloaded JSON |
+| Selected navigation keys delivered to the page, passage focus and control interactions, tab visibility changes, and reloads | Each trial’s event log |
+| Participant code, NVDA and browser versions, assistance, and interruptions | Facilitator notes linked by session ID and task number |
+| NVDA speech, commands handled by NVDA, and where its reading cursor lands | Direct observation, if collected. Speech Viewer can provide the spoken text. |
+
+For each completed session, report correct answers out of six, median elapsed time, and median effort for each condition. Include the reader’s reported navigation strategies. Describe any interrupted or assisted trials and how you handled them in the time summary. Report the number of readers who completed each schedule. Use event counts to describe activity delivered to the browser. Use direct observation for claims about NVDA commands.
 
 ## How the pairs were built
 
