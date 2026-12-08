@@ -1,0 +1,201 @@
+panel
+Show Speech Viewer on Startup
+panel
+panel
+Show Speech Viewer on Startup
+panel
+Read a question, find the detail in the passage, and submit your answer. After each task, you’ll record how you found it and how much effort it took.
+NVDA Speech Viewer
+NVDA Speech Viewer
+Show Speech Viewer on Startup  check box  not checked  Alt+  s
+Assigned schedule
+Reading practice · What the Structure Costs - Brave  window
+Reading practice · What the Structure Costs  document
+heading    level 1  Reading practice
+list
+A  1 of 2
+heading    level 1  Reading practice
+Assigned schedule  combo box  B  collapsed
+Continue
+Continue  button  
+Ready to read?  heading    level 1
+Starting the task opens the question and passage and starts the timer. Submit your answer when you’re finished.
+Starting the task opens the question and passage and starts the timer. Submit your answer when you’re finished.
+Start task
+Start task  button  
+According to the answer, which Mac settings page should you open to select the headphone output?  heading    level 1
+According to the answer, which Mac settings page should you open to select the headphone output?
+Go to answer
+Sometimes headphones connect through Bluetooth, but the sound still goes to the phone or computer speakers.
+2. Verify the audio output device
+Make sure 
+On Mac:
+Select the Bluetooth headphones.
+On iPhone or iPad:
+Open System Settings → Sound.
+Under Output, select the Bluetooth headphones.
+form landmark
+Your answer  edit  required  multi line  blank
+S
+y
+s
+t
+e
+m
+space
+S
+e
+t
+t
+e
+e
+i
+n
+g
+s
+Settings
+System 
+System 
+Settings
+blank
+space
+dash
+greater
+space
+S
+o
+u
+n
+d
+Submit answer
+blank
+main landmark    How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+I
+n
+d
+space
+space
+d
+n
+I
+i
+n
+d
+space
+quote
+V
+e
+r
+i
+f
+y
+space
+o
+u
+t
+p
+u
+t
+space
+d
+e
+c
+c
+v
+i
+c
+e
+space
+s
+e
+c
+t
+i
+o
+n
+quote
+space
+a
+n
+d
+space
+t
+t
+f
+i
+n
+d
+space
+quote
+M
+a
+c
+space
+space
+quote
+space
+u
+n
+d
+e
+r
+space
+i
+t
+dot
+Describe how you moved through the passage or what you tried.
+How much effort did this task take?
+list
+Choose a rating  1 of 6
+How much effort did this task take?  combo box  2 · Little  collapsed  required
+blank
+main landmark    Reading complete  heading    level 1
+Open scoring
+output?  list    Recor
+Score the response  heading    level 1
+Recorded answer
+System Settings -> Sound
+list
+Choose a score  1 of 3
+heading    level 1  Score the response
+Facilitator score  combo box  Full credit  collapsed  required
+button
+Session complete  heading    level 1
+Download session JSON
+Download session JSON
+Download session JSON  button  
+Position Indicates the current horizontal position, and can be dragged to change it directly
+127.0.0.1:4174 wants to save  dialog
+File name:  combo box  collapsed
+edit  Alt+  n  selected practice-b7731aa4-4e9e-4b9e-9305-6a8cfcd80aa4
+practice-b7731aa4-4e9e-4b9e-9305-6a8cfcd80aa4
+m
+a
+selection removed
+c
+dash
+h
+e
+a
+mac-headphones-a.json
+
+n
+
+o
+
+s
+
+j
+
+dot
+a
+b
+
+Reading practice · What the Structure Costs - Brave  window
+Reading practice · What the Structure Costs  document
+button    Download session JSON
+Reading practice · What the Structure Costs - Brave  region
+Reading practice · What the Structure Costs - Brave  region

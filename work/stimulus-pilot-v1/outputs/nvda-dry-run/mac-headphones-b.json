@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "mode": "development_practice",
+  "session_id": "b7731aa4-4e9e-4b9e-9305-6a8cfcd80aa4",
+  "dataset_sha256": "1be7a684f24136d05d0419eb837c8c3c65393b8e866c9c4ed4c219c88482be5c",
+  "schedule": "B",
+  "created_at": "2026-12-08T04:07:07.159Z",
+  "completed_at": "2026-12-08T04:08:11.276Z",
+  "trials": [
+    {
+      "pair_id": "dev-02-headphones-mac",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 36879,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-08T04:07:12.119Z",
+      "duration_ms": 36879,
+      "submitted_at": "2026-12-08T04:07:48.997Z",
+      "outcome": "answered",
+      "answer": "System Settings -> Sound",
+      "strategy": "Find \"Verify output device section\" and find \"Mac\" under it.",
+      "effort": 2,
+      "score": "correct"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+Reading practice · What the Structure Costs - Brave  window
+Reading practice · What the Structure Costs - Brave  region
+tool bar
+Update  button  collapsed  Customize and control Brave. Update is available.
+Assigned schedule
+main landmark
+form landmark
+Practice tasks  combo box  expanded
+list
+All three tasks  1 of 4
+Practice tasks  combo box  Task 2  collapsed
+Practice tasks  combo box  Task 2  collapsed
+Continue
+Continue  button  
+Ready to read?  heading    level 1
+Start task
+Starting the task opens the question and passage and starts the timer. Submit your answer when you’re finished.
+Start task
+Start task
+Start task  button  
+According to the answer, which Mac settings page should you open to select the headphone output?  heading    level 1
+If Bluetooth headphones connect successfully but no sound plays, the problem is usually related to 
+If Bluetooth headphones connect successfully but no sound plays, the problem is usually related to 
+NVDA Speech Viewer
+NVDA Speech Viewer
+Show Speech Viewer on Startup  check box  not checked  Alt+  s
+According to the answer, which Mac settings page should you open to select the headphone output?
+Tap the settings icon beside the headphones.
+Make sure 
+On Mac:
+Open System Settings → Sound.
+Under Output, select the Bluetooth headphones.
+Adjust the output volume.
+2. Verify the audio output device
+Reading practice · What the Structure Costs - Brave  window
+Reading practice · What the Structure Costs  document
+heading    level 1  According to the answer, which Mac settings page should you open to select the headphone output?
+form landmark
+Your answer  edit  required  multi line  blank
+S
+y
+s
+t
+e
+m
+space
+S
+e
+t
+t
+i
+n
+g
+s
+space
+dash
+greater
+space
+S
+o
+u
+n
+d
+Submit answer
+blank
+main landmark    How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+I
+n
+d
+space
+M
+a
+a
+M
+space
+d
+n
+I
+i
+n
+d
+space
+M
+a
+c
+quote
+
+quote
+Mac
+quote
+
+quote
+blank
+space
+a
+n
+d
+space
+e
+n
+s
+u
+r
+e
+space
+i
+t
+space
+i
+s
+space
+a
+a
+i
+u
+n
+e
+r
+r
+e
+n
+u
+i
+u
+n
+d
+e
+r
+space
+quote
+V
+e
+r
+i
+f
+i
+y
+y
+i
+y
+i
+n
+g
+space
+o
+u
+t
+p
+u
+t
+space
+d
+e
+v
+i
+c
+e
+quote
+Describe how you moved through the passage or what you tried.
+list
+Choose a rating  1 of 6
+How much effort did this task take?  combo box  2 · Little  collapsed  required
+Save and continue
+Save and continue
+blank
+main landmark    Reading complete  heading    level 1
+Open scoring
+Open scoring
+All responses are saved for this session. Pass the device to the facilitator for scoring.
+Open scoring
+output?  list    Recor
+Score the response  heading    level 1
+Recorded answer
+NVDA Speech Viewer
+NVDA Speech Viewer
+Show Speech Viewer on Startup  check box  not checked  Alt+  s
+NVDA Speech Viewer
+Reading practice · What the Structure Costs - Brave  window
+Reading practice · What the Structure Costs  document
+heading    level 1  Score the response
+list
+Choose a score  1 of 3
+heading    level 1  Score the response
+Facilitator score  combo box  Full credit  collapsed  required
+Save score
+Save score  button  
+Session complete  heading    level 1
+Download session JSON
