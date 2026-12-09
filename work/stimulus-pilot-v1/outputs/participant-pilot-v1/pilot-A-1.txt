@@ -1,0 +1,2768 @@
+Pilot reading tasks · What the Structure Costs - Google Chrome  window
+Pilot reading tasks · What the Structure Costs  document
+main landmark    heading    level 1  Pilot reading tasks
+list
+Choose a schedule  1 of 3
+heading    level 1  Pilot reading tasks
+Assigned schedule (required)  combo box  Schedule A · Readers 1, 3, 5, …  collapsed  required
+Compare schedules A and B (facilitator)
+Pilot reading tasks · What the Structure Costs - Google Chrome  window
+Pilot reading tasks · What the Structure Costs - Google Chrome  window
+Pilot reading tasks · What the Structure Costs  document   
+Continue
+form landmark
+button
+Schedule A · Ready to read?  heading    level 1
+Start task
+clickable  frequently
+Which shoes does the entryway guide say to keep by the door?  heading    level 1
+clickable  1. Create designated storage zones  heading    level 2
+button    Open 15+ Clever Hanger Storage Ideas for Your Home - Oh Loft
+button    Add to Favorites
+Hooks for coats, bags, and keys
+Install wall hooks at convenient heights. Assign each household member a hook or section.
+button    Open Top 5 Best Entryway Storage Bench 2026 - Pixelfy blog
+1. Create designated storage zones
+button    Add to Favorites
+Shoe storage near the door
+Use a shoe rack, cubbies, or a bench with built-in storage. Keep only everyday shoes here.
+section    Your answer  edit  required  multi line  
+no previous list item
+Your answer
+form landmark
+Your answer  edit  required  multi line  blank
+e
+V
+E
+R
+Y
+eVERY selected
+eVERY unselected
+caps lock off
+logioptionsplus_agent  window
+Pilot reading tasks · What the Structure Costs - Google Chrome  window
+Submit answer  button  
+How did you find your answer?  heading    level 1
+section    Navigation strategy  edit  required  multi line    Describe how you moved through the passage or what you tried.
+form landmark
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+o
+u
+n
+d
+space
+t
+h
+e
+space
+s
+h
+o
+e
+space
+r
+e
+l
+a
+t
+e
+d
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+w
+h
+e
+r
+e
+space
+i
+t
+space
+s
+a
+y
+s
+space
+quote
+n
+e
+a
+space
+r
+r
+space
+r
+space
+t
+e
+space
+space
+e
+h
+e
+space
+d
+o
+o
+r
+quote
+dot
+space
+L
+i
+s
+t
+e
+n
+space
+t
+o
+space
+d
+i
+i
+e
+s
+c
+r
+i
+p
+t
+i
+o
+n
+space
+f
+r
+o
+m
+space
+h
+e
+r
+e
+dot
+Save and continue
+Save and continue
+list
+Choose a rating  1 of 6
+How much effort did this task take?  combo box  3 · Moderate  collapsed  required
+Save and continue
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+Which cheese is listed for Thursday’s pasta?  heading    level 1
+clickable  Example: Five weekday dinners  heading    level 2
+Monday — Lemon-garlic chicken bowls  heading    level 3
+30 min
+Tuesday — Chicken fajitas  heading    level 3
+Wednesday — Black bean burrito bowls  heading    level 3
+Thursday — Creamy tomato-spinach pasta  heading    level 3
+25 min
+Pasta, tomatoes, spinach, garlic, and Parmesan.
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+P
+a
+r
+m
+e
+s
+a
+n
+space
+C
+h
+e
+e
+s
+e
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+o
+u
+n
+d
+space
+T
+h
+u
+r
+s
+d
+a
+y
+space
+r
+e
+l
+a
+t
+e
+d
+related selected
+w
+ unselected
+i
+t
+h
+space
+with  selected
+space
+ unselected
+s
+s
+r
+e
+c
+i
+p
+e
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+comma
+space
+a
+n
+d
+space
+r
+e
+a
+d
+space
+i
+t
+s
+space
+d
+e
+s
+c
+r
+i
+p
+t
+i
+o
+n
+space
+a
+n
+d
+space
+f
+o
+u
+n
+d
+space
+P
+a
+r
+m
+e
+s
+a
+n
+space
+c
+h
+e
+e
+s
+e
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+Save and continue
+Save and continue
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  Found Thursday recipe subheading, and read its description and found Parmesan cheese.
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+2 · Little  not selected  3 of 6
+How much effort did this task take?  combo box  2 · Little  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+What does the itinerary suggest revisiting on the last day of the trip?  heading    level 1
+NVDA Speech Viewer
+Show Speech Viewer on Startup  check box  not checked  Alt+  s
+Pilot reading tasks · What the Structure Costs - Google Chrome  window
+Pilot reading tasks · What the Structure Costs  document
+heading    level 1  What does the itinerary suggest revisiting on the last day of the trip?
+clickable  1. Give each day a loose theme  heading    level 2
+2. Use the 1–2–1 rule  heading    level 2
+3. Organize by neighborhood, not by hour  heading    level 2
+4. Plan in broad time blocks  heading    level 2
+5. Book only what really needs booking  heading    level 2
+6. Leave breathing room  heading    level 2
+No next heading at level 2
+Pilot reading tasks · What the Structure Costs - Google Chrome  region
+Energy Saver turned on. This extends battery power by limiting background activity and visual effects like smooth scrolling  alert
+Got it  button
+Hitansh (Work)
+Energy Saver is on
+Close help bubble
+Pilot reading tasks · What the Structure Costs  document
+heading    level 2  6. Leave breathing room
+Add to Favorites  button  
+Pilot reading tasks · What the Structure Costs - Google Chrome  region
+Find in page
+    Pilot reading tasks · What the Structure Costs  region
+Find  edit  F
+f
+i
+n
+a
+No results
+l
+l
+No results
+a
+n
+i
+f
+r
+e
+v
+i
+Result 1 of 3
+e
+w
+Result 1 of 1
+Pilot reading tasks · What the Structure Costs  document
+button    Add to Favorites
+, with the remaining 30–40% available for transport, breaks, surprises, and spontaneous experiences. justgoguides.com+1
+Find in page
+    Pilot reading tasks · What the Structure Costs  region
+Find in page
+    Pilot reading tasks · What the Structure Costs  region
+Find  edit  selected review
+Result 0 of 1
+r
+r   unselected
+e
+v
+i
+Result 1 of 3
+s
+Result 1 of 2
+i
+t
+Result 2 of 2
+Capital One Shopping: Save Now
+Pilot reading tasks · What the Structure Costs  document
+button    Add to Favorites
+main landmark
+form landmark
+Your answer  edit  required  multi line  blank
+f
+a
+v
+o
+u
+r
+i
+t
+e
+space
+n
+e
+i
+g
+h
+b
+o
+o
+r
+h
+o
+o
+d
+
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+C
+o
+u
+l
+d
+space
+n
+o
+t
+space
+f
+i
+n
+d
+space
+i
+n
+i
+t
+i
+a
+l
+l
+y
+comma
+space
+d
+u
+e
+space
+t
+o
+space
+v
+a
+g
+u
+e
+l
+y
+space
+w
+o
+r
+k
+k
+d
+e
+d
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+s
+comma
+space
+h
+a
+d
+space
+t
+o
+space
+s
+e
+a
+r
+c
+h
+space
+k
+e
+y
+space
+q
+u
+e
+s
+t
+i
+o
+n
+space
+t
+e
+r
+m
+space
+o
+n
+space
+p
+a
+g
+e
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+Which housing payments does the answer suggest automating when the amounts are predictable?  heading    level 1
+clickable  Automatic vs. manual bill payments  heading    level 2
+Example: A $150 monthly electric bill  heading    level 2
+Which is better for different bills?  heading    level 2
+Autopay is usually best for:  heading    level 3
+list  with 4 items  • 
+Rent or mortgage payments with predictable amounts.
+form landmark
+Your answer  edit  required  multi line  blank
+R
+e
+n
+t
+space
+o
+r
+space
+m
+o
+r
+t
+g
+a
+g
+e
+space
+w
+i
+t
+h
+space
+p
+r
+e
+d
+i
+c
+a
+a
+t
+a
+b
+l
+e
+space
+a
+m
+o
+u
+n
+t
+s
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+o
+u
+n
+d
+space
+c
+o
+m
+p
+r
+r
+a
+r
+i
+s
+o
+n
+space
+s
+e
+c
+t
+i
+o
+n
+comma
+space
+w
+h
+e
+r
+r
+r
+e
+space
+i
+t
+space
+w
+w
+i
+s
+space
+m
+e
+n
+t
+i
+o
+n
+e
+d
+space
+w
+h
+e
+r
+e
+space
+where  selected
+blank
+where  unselected
+A
+u
+t
+o
+p
+a
+y
+space
+i
+s
+space
+b
+e
+t
+t
+e
+r
+comma
+space
+a
+n
+f
+space
+space
+f
+d
+space
+l
+i
+s
+t
+e
+r
+n
+e
+e
+n
+r
+n
+e
+d
+space
+t
+o
+space
+d
+e
+s
+c
+r
+i
+p
+t
+i
+o
+n
+space
+r
+e
+l
+a
+t
+e
+d
+space
+t
+o
+space
+H
+o
+u
+s
+i
+n
+g
+dot
+s
+s
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+How much effort did this task take?  combo box  3 · Moderate  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+In the chest and shoulder opener, where does the guide suggest clasping your hands if comfortable?  heading    level 1
+visited  same page  link    Go to answer
+clickable  A 5-minute desk stretching routine  heading    level 2
+You can do most of these stretches next to your desk without any special equipment.
+button    Open Boyun Düzleşmesi Tedavisi ve Servikal Traksiyon | My FizyoPilates
+button    Add to Favorites
+1. Neck side stretch — 40 seconds
+Sit upright and gently tilt your right ear toward your right shoulder. Hold for 20 seconds, then 
+Make it a daily habit  heading    level 2
+Tips for building your own routine  heading    level 2
+Make it a daily habit  heading    level 2
+A 5-minute desk stretching routine  heading    level 2
+No next heading at level 3
+No next heading at level 3
+You can do most of these stretches next to your desk without any special equipment.
+No next heading at level 3
+button    Open Boyun Düzleşmesi Tedavisi ve Servikal Traksiyon | My FizyoPilates
+button    Add to Favorites
+1. Neck side stretch — 40 seconds
+No next heading at level 3
+Sit upright and gently tilt your right ear toward your right shoulder. Hold for 20 seconds, then 
+switch sides. Keep your shoulders relaxed and avoid pulling on your head.
+button    Open Desk Exercises: 15 Simple Office Exercises You Can Do at Work · Deskletics
+button    Add to Favorites
+2. Shoulder rolls — 40 seconds
+Slowly roll your shoulders backward 10 times, then forward 10 times. Focus on releasing tension 
+
+l
+rather than moving quickly.
+button    Open Joga në punë – ushtrime për relaksim dhe rritje të përqendrimit - Telegrafi
+button    Add to Favorites
+3. Seated spinal twist — 40 seconds
+Sit tall with your feet flat on the floor. Gently rotate your upper body to one side, hold for 20 
+seconds, and repeat on the other side. Avoid forcing the twist.
+button    Open 10 Best Office Stretches and Office Exercises to Do at Your Desk
+button    Add to Favorites
+4. Chest and shoulder opener — 40 seconds
+Stand upright, clasp your hands behind your back if comfortable, and gently draw your shoulders 
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Couldn’t find it  button  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+B
+e
+h
+i
+n
+d
+space
+t
+h
+e
+space
+b
+a
+c
+k
+comma
+space
+i
+f
+space
+c
+o
+m
+f
+o
+r
+t
+a
+b
+l
+e
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+I
+space
+t
+r
+i
+e
+d
+space
+t
+o
+space
+n
+a
+v
+i
+g
+a
+t
+e
+space
+t
+o
+space
+d
+i
+f
+f
+e
+r
+e
+n
+t
+space
+e
+x
+e
+r
+c
+i
+s
+e
+s
+space
+b
+y
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+s
+space
+b
+u
+t
+space
+c
+o
+u
+l
+d
+space
+n
+o
+t
+dot
+space
+H
+a
+d
+space
+t
+o
+space
+m
+a
+n
+u
+a
+l
+l
+y
+space
+g
+o
+space
+t
+o
+space
+e
+a
+c
+h
+space
+a
+a
+e
+x
+e
+r
+c
+i
+s
+e
+space
+u
+s
+i
+n
+g
+space
+a
+r
+r
+o
+w
+space
+k
+e
+y
+s
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+4 · High  not selected  5 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+In the group-study example, how many classmates join you to prepare for the math exam?  heading    level 1
+visited  same page  link    Go to answer
+clickable  Studying alone and joining a small study group can both be effective, but they differ in   focus, 
+1. Key practical differences  heading    level 2
+2. What each method looks like in practice  heading    level 2
+3. Advantages and disadvantages  heading    level 2
+4. Which method should you choose?  heading    level 2
+5. A practical way to combine both  heading    level 2
+No next heading at level 2
+4. Which method should you choose?  heading    level 2
+3. Advantages and disadvantages  heading    level 2
+2. What each method looks like in practice  heading    level 2
+button    Open Focused student studying library | Free Photo - rawpixel
+button    Add to Favorites
+heading    level 3  Studying alone
+Imagine preparing for a mathematics exam. You can spend 45 minutes practicing equations, revisit 
+Studying in a small group  heading    level 3
+Imagine preparing for the same mathematics exam with three classmates. Each person explains a 
+different type of problem, and everyone compares approaches and corrects mistakes.
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+t
+h
+r
+e
+e
+space
+c
+l
+a
+s
+s
+m
+a
+t
+e
+s
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+o
+u
+n
+d
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+w
+i
+t
+h
+space
+w
+o
+r
+d
+i
+n
+g
+space
+quote
+i
+n
+space
+p
+r
+a
+c
+t
+c
+c
+i
+c
+e
+comma
+space
+space
+comma
+quote
+space
+t
+o
+space
+d
+d
+f
+i
+n
+d
+space
+t
+h
+e
+space
+o
+n
+e
+space
+c
+o
+n
+t
+a
+i
+n
+e
+d
+d
+e
+i
+n
+g
+space
+e
+x
+a
+m
+p
+l
+e
+dot
+space
+T
+h
+e
+n
+space
+space
+space
+f
+o
+u
+n
+d
+space
+s
+u
+b
+e
+e
+h
+e
+a
+d
+i
+n
+g
+space
+f
+o
+r
+space
+g
+r
+o
+u
+p
+space
+s
+t
+u
+d
+y
+dot
+space
+H
+e
+r
+e
+comma
+space
+I
+space
+f
+o
+u
+n
+d
+space
+t
+h
+e
+space
+t
+a
+r
+g
+e
+t
+space
+n
+u
+m
+b
+e
+r
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+How much effort did this task take?  combo box  3 · Moderate  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+In the sample chat message, what does the sender want confirmed about the report?  heading    level 1
+clickable  Practical comparison  heading    level 2
+When to choose each option  heading    level 2
+A practical decision rule  heading    level 2
+ Choose chat to exchange information efficiently. Choose a short meeting to resolve complexity, build shared understanding, or make decisions together. The goal isn't to avoid meetings entirely—it's to use synchronous time only when it adds value.
+No next heading at level 2
+No next heading at level 3
+Ask yourself three questions:
+list  with 3 items  1. 
+Can this be resolved in two or three messages?   If yes, use chat.
+2. 
+Would back-and-forth messages create confusion or delays?   If yes, consider a meeting.
+3. 
+Does the decision require discussion or agreement from multiple people?   If yes, a meeting may be 
+more efficient.
+out of list  A useful middle ground is to   start in chat and move to a meeting only if necessary  . For example, if 
+A practical decision rule  heading    level 2
+When to choose each option  heading    level 2
+Use chat when:
+You need a status update, a simple clarification, quick feedback, or confirmation of something 
+already understood.
+Example: "Can you confirm whether the report is ready for review?"
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Couldn’t find it  button  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+W
+h
+e
+t
+h
+e
+r
+space
+t
+h
+e
+space
+r
+e
+p
+o
+r
+t
+space
+i
+s
+space
+r
+e
+a
+d
+y
+space
+f
+o
+r
+space
+r
+e
+v
+i
+e
+w
+dot
+dot
+dot
+ Choose chat to exchange information efficiently. Choose a short meeting to resolve complexity, build shared understanding, or make decisions together. The goal isn't to avoid meetings entirely—it's to use synchronous time only when it adds value.
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+T
+R
+R
+r
+i
+e
+d
+space
+t
+o
+space
+f
+i
+n
+d
+space
+t
+h
+e
+space
+a
+n
+s
+w
+e
+r
+space
+t
+t
+i
+n
+space
+t
+h
+e
+space
+p
+r
+a
+c
+t
+i
+c
+a
+l
+space
+e
+x
+a
+m
+p
+l
+e
+space
+s
+e
+c
+t
+i
+o
+n
+comma
+space
+b
+u
+t
+space
+I
+space
+c
+o
+u
+l
+d
+space
+n
+o
+t
+dot
+space
+T
+h
+e
+n
+space
+w
+e
+n
+t
+space
+t
+o
+space
+s
+s
+n
+e
+x
+t
+space
+b
+e
+s
+t
+space
+e
+x
+x
+s
+t
+i
+m
+a
+t
+e
+d
+space
+s
+e
+c
+t
+i
+o
+n
+comma
+space
+w
+r
+n
+n
+r
+e
+n
+t
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+b
+y
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+a
+n
+d
+space
+f
+o
+u
+n
+d
+space
+t
+h
+e
+space
+t
+a
+r
+g
+e
+t
+space
+space
+dot
+comma
+comma
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+4 · High  not selected  5 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+What router software issue does the answer list as a possible cause of network delays?  heading    level 1
+clickable  7 common reasons Wi-Fi feels slow  heading    level 2
+heading    level 3  1. High latency (ping)
+2. Wi-Fi interference  heading    level 3
+3. Too many active devices  heading    level 3
+4. Router limitations  heading    level 3
+Older routers, overloaded hardware, outdated firmware, or poorly configured mesh systems can 
+introduce delays and instability.
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+O
+u
+t
+d
+a
+t
+e
+d
+space
+s
+o
+f
+t
+w
+a
+r
+e
+slash
+f
+i
+r
+m
+a
+a
+w
+a
+r
+e
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+o
+u
+n
+d
+space
+o
+u
+t
+d
+d
+t
+u
+o
+r
+o
+u
+t
+e
+r
+space
+r
+e
+a
+a
+l
+a
+t
+e
+d
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+i
+n
+space
+t
+h
+e
+space
+r
+e
+l
+e
+v
+a
+n
+t
+space
+h
+e
+a
+d
+i
+n
+g
+dot
+space
+A
+s
+s
+u
+m
+i
+n
+g
+space
+f
+i
+r
+r
+i
+f
+b
+y
+space
+s
+o
+f
+t
+w
+a
+r
+e
+space
+y
+o
+u
+space
+a
+a
+m
+e
+n
+a
+space
+space
+a
+n
+a
+n
+space
+f
+i
+r
+m
+w
+a
+r
+e
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+How much effort did this task take?  combo box  3 · Moderate  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+Besides dead pixels and connection problems, what display defect does the guide say to look for in a refurbished monitor?  heading    level 1
+clickable  Refurbished vs. new: side-by-side  heading    level 2
+What does refurbished actually mean?  heading    level 2
+Which devices are worth buying refurbished?  heading    level 2
+No next heading at level 3
+button    Open HP EliteBook 840 G9 i5-1235U 32GB 256GB SSD 14" | Reboot IT
+button    Add to Favorites
+Laptops and desktop computers
+Great refurbished candidates
+Business-class laptops and desktops can offer excellent savings. Check battery health, RAM, 
+No next heading at level 3
+storage, operating-system compatibility, and warranty.
+button    Open iPhone Air (Refurbished) 256GB, 512GB, 1TB | 24M Warranty
+button    Add to Favorites
+Smartphones and tablets
+Often worth it
+Refurbished phones can perform just like new models, but battery condition and remaining software 
+support are especially important.
+button    Open Monitors and Displays Buying Guide Ireland | Computer Monitors, Mounts & Signage | Elara
+button    Add to Favorites
+Monitors and accessories
+Good with inspection
+Monitors, docks, keyboards, and speakers can be good refurbished purchases. Inspect displays for 
+dead pixels, burn-in, and connection problems.
+edit    800
+edit    550
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+B
+u
+r
+n
+space
+i
+n
+s
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+F
+i
+n
+d
+space
+r
+e
+l
+e
+v
+a
+n
+t
+space
+s
+e
+c
+t
+i
+o
+n
+space
+w
+h
+e
+r
+e
+space
+m
+o
+n
+i
+t
+o
+r
+s
+space
+c
+c
+space
+left paren
+s
+p
+e
+c
+i
+f
+i
+c
+space
+p
+e
+r
+i
+p
+h
+e
+r
+a
+l
+space
+space
+right paren
+space
+s
+s
+i
+s
+space
+l
+i
+s
+t
+e
+d
+dot
+space
+G
+o
+space
+Go  selected
+R
+ unselected
+e
+a
+d
+space
+t
+h
+e
+space
+d
+e
+s
+c
+r
+i
+p
+t
+i
+o
+n
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+4 · High  not selected  5 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  Find relevant section where monitors(specific peripheral) is listed. Read the description.
+W
+W
+W
+a
+s
+space
+e
+x
+p
+e
+c
+t
+i
+n
+g
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+s
+space
+i
+n
+s
+i
+d
+e
+space
+space
+comma
+space
+b
+u
+t
+space
+h
+a
+d
+space
+t
+o
+space
+n
+a
+v
+i
+g
+a
+t
+e
+space
+o
+n
+e
+space
+b
+y
+space
+o
+n
+e
+dot
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+How deep should you plant each herb when transferring it to a pot?  heading    level 1
+clickable  1. Choose beginner-friendly herbs  heading    level 2
+2. Gather your supplies  heading    level 2
+3. Set up your windowsill garden  heading    level 2
+4. Keep your herbs healthy  heading    level 2
+5. Avoid common beginner mistakes  heading    level 2
+Your first windowsill garden  heading    level 2
+No next heading at level 2
+5. Avoid common beginner mistakes  heading    level 2
+4. Keep your herbs healthy  heading    level 2
+3. Set up your windowsill garden  heading    level 2
+Fill pots with slightly damp potting mix, place each plant at the same depth it grew in its original container, and gently firm the soil around the roots.
+4. Keep your herbs healthy  heading    level 2
+3. Set up your windowsill garden  heading    level 2
+2. Gather your supplies  heading    level 2
+No previous heading at level 3
+3. Set up your windowsill garden  heading    level 2
+Find the right spot  heading    level 3
+Plant each herb  heading    level 3
+Fill pots with slightly damp potting mix, place each plant at the same depth it grew in its 
+original container, and gently firm the soil around the roots.
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+S
+a
+m
+e
+space
+d
+e
+p
+t
+h
+space
+a
+t
+space
+w
+h
+i
+c
+h
+space
+i
+t
+space
+g
+r
+w
+w
+e
+w
+space
+i
+n
+space
+t
+h
+e
+space
+p
+r
+e
+v
+i
+o
+u
+s
+space
+c
+o
+n
+t
+a
+i
+n
+e
+r
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+How did you find your answer?
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+T
+r
+i
+e
+d
+space
+t
+o
+space
+f
+i
+n
+d
+space
+r
+e
+l
+e
+v
+a
+n
+t
+space
+s
+e
+c
+t
+i
+o
+n
+s
+space
+a
+t
+space
+f
+i
+r
+s
+t
+comma
+space
+b
+u
+t
+space
+f
+a
+i
+l
+e
+d
+dot
+space
+T
+h
+e
+n
+space
+b
+a
+c
+t
+r
+a
+c
+k
+e
+d
+space
+a
+n
+d
+space
+f
+o
+u
+n
+d
+found
+and 
+spelling error  bactracked  out of spelling error   
+spelling error
+a
+
+c
+
+t
+k
+out of spelling error  and 
+found
+blank
+space
+t
+h
+e
+space
+b
+e
+s
+t
+space
+s
+u
+b
+h
+e
+e
+h
+b
+u
+s
+h
+e
+a
+d
+i
+n
+g
+space
+quote
+s
+e
+t
+u
+p
+quote
+dot
+H
+e
+r
+e
+comma
+space
+w
+e
+n
+t
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+b
+y
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+a
+n
+d
+space
+f
+o
+u
+n
+d
+space
+t
+h
+e
+space
+r
+e
+l
+e
+v
+a
+n
+t
+s
+space
+space
+s
+space
+s
+e
+c
+t
+i
+o
+n
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+How much effort did this task take?  combo box  3 · Moderate  collapsed  required
+expanded
+list
+3 · Moderate  4 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+What second use does the packing guide suggest for a large scarf on the bus?  heading    level 1
+clickable   What to pack in a small bag  heading    level 2
+No next heading at level 3
+How to stay comfortable during the ride  heading    level 2
+Small-bag packing checklist  heading    level 2
+No next heading at level 2
+How to stay comfortable during the ride  heading    level 2
+ What to pack in a small bag  heading    level 2
+button    Open Keemall Inflatable Travel Neck Pillow, Super Soft Plane Neck Support Pillow for Travel 
+button    Ariplane Sleep Support, Adjustable Neck Cushion Headrest Pillow, Folds Up Nicely, Black Grey - 
+button    Walmart.com
+button    Add to Favorites
+1. Inflatable neck pillow
+Supports your head while sleeping and takes up almost no space when deflated.
+button    Open Escape Sleep Mask Kit (9 Colors) – Wild Essentials LLC.
+button    Add to Favorites
+2. Eye mask and earplugs
+Block out lights and noise, making it easier to rest on a crowded bus.
+button    Open Women's Microgrid Fleece Zip Jacket | Ethereal Green | Rohan - Rohan
+button    Add to Favorites
+3. Lightweight sweater or scarf
+Buses can get chilly. Wear the sweater to save space, or use a large scarf as a small blanket.
+section    Your answer  edit  required  multi line  
+no previous edit field
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+U
+s
+e
+space
+a
+s
+space
+a
+space
+s
+m
+a
+l
+l
+space
+b
+l
+a
+n
+k
+e
+r
+r
+t
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+T
+t
+r
+r
+t
+r
+i
+e
+d
+space
+t
+space
+space
+o
+space
+f
+i
+n
+d
+space
+a
+space
+h
+e
+a
+d
+i
+n
+g
+space
+o
+n
+space
+s
+i
+t
+u
+a
+t
+i
+o
+n
+space
+b
+a
+s
+e
+d
+comma
+space
+f
+i
+r
+s
+t
+
+t
+
+s
+
+r
+
+i
+
+f
+
+comma
+based
+
+comma
+
+space
+comma
+space
+a
+t
+at 
+o
+r
+space
+e
+x
+a
+m
+p
+l
+e
+space
+b
+a
+s
+e
+d
+space
+first
+blank
+comma
+space
+b
+u
+t
+space
+c
+o
+u
+l
+d
+space
+n
+o
+t
+dot
+space
+T
+h
+e
+r
+f
+f
+e
+f
+o
+r
+e
+comma
+space
+w
+e
+n
+t
+space
+t
+o
+space
+t
+o
+p
+space
+s
+e
+c
+t
+i
+o
+n
+space
+a
+n
+d
+space
+w
+e
+n
+t
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+space
+b
+y
+space
+s
+u
+b
+j
+e
+e
+j
+h
+e
+a
+d
+i
+n
+g
+dot
+space
+T
+h
+e
+r
+e
+space
+w
+a
+s
+n
+t
+space
+space
+t
+semi
+semi
+tick
+y
+space
+space
+y
+t
+space
+h
+e
+p
+p
+l
+p
+help
+m
+u
+c
+h
+space
+blank
+space
+b
+y
+space
+t
+h
+e
+space
+k
+e
+e
+k
+quote
+3
+quote
+space
+k
+e
+y
+comma
+space
+h
+a
+d
+space
+t
+o
+space
+n
+a
+v
+i
+g
+a
+t
+e
+space
+v
+i
+a
+space
+t
+h
+e
+space
+a
+r
+r
+o
+w
+space
+k
+e
+y
+s
+keys
+arrow 
+keys
+blank
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+4 · High  not selected  5 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Schedule A · Ready to read?  heading    level 1
+Start task  button  
+How long before the community game does the guide suggest eating a familiar, balanced meal?  heading    level 1
+clickable  1. Before game day  heading    level 2
+2. On game day  heading    level 2
+No next heading at level 3
+Aim to arrive   15–20 minutes early   so you can meet the group, understand how teams are organized, 
+and warm up without rushing.
+A simple 10-minute warm-up
+Easy walking or jogging
+3 min
+Dynamic movements (arm circles, leg swings)
+3 min
+Gentle sport-specific drills
+2. On game day  heading    level 2
+1. Before game day  heading    level 2
+button    Open Indoor Spinning Classes: Community and Fitness Combined
+button    Add to Favorites
+Get your gear ready  heading    level 3
+Understand the basics  heading    level 3
+Eat and hydrate  heading    level 3
+Have a familiar, balanced meal about 2–3 hours beforehand, or a small snack closer to game time. 
+section    Your answer  edit  required  multi line  
+Submit answer  button  
+Your answer  edit  required  multi line  blank
+2
+dash
+3
+space
+h
+o
+u
+r
+s
+space
+b
+e
+f
+o
+r
+e
+space
+h
+o
+m
+e
+e
+m
+o
+h
+g
+a
+m
+e
+space
+t
+i
+m
+e
+dot
+Submit answer  button  
+How did you find your answer?  heading    level 1
+form landmark
+Navigation strategy  edit  required  multi line  Describe how you moved through the passage or what you tried.  blank
+T
+T
+W
+a
+s
+space
+e
+x
+p
+e
+t
+i
+n
+g
+space
+space
+g
+n
+i
+t
+c
+t
+i
+n
+space
+space
+g
+space
+t
+h
+i
+s
+space
+a
+n
+s
+w
+e
+r
+t
+space
+o
+space
+space
+o
+space
+t
+space
+t
+o
+space
+b
+e
+space
+i
+n
+space
+s
+e
+c
+t
+i
+o
+space
+space
+n
+space
+w
+i
+t
+h
+space
+h
+e
+a
+d
+i
+n
+g
+space
+quote
+I
+I
+O
+n
+space
+G
+a
+m
+e
+space
+D
+a
+t
+quote
+quote
+t
+y
+quote
+space
+space
+comma
+space
+b
+u
+t
+space
+f
+o
+u
+n
+d
+space
+i
+t
+space
+i
+n
+space
+p
+r
+e
+v
+i
+o
+u
+s
+space
+s
+e
+c
+t
+i
+o
+n
+space
+space
+dot
+space
+N
+a
+v
+i
+g
+a
+t
+e
+d
+space
+w
+i
+t
+h
+space
+3
+space
+k
+e
+y
+space
+t
+o
+space
+s
+u
+b
+h
+e
+a
+d
+i
+n
+g
+subheading
+r
+e
+l
+e
+v
+a
+n
+t
+space
+s   selected
+
+u
+s   unselected
+blank
+dot
+How much effort did this task take?  combo box  Choose a rating  collapsed  required  invalid entry
+expanded
+list
+Choose a rating  1 of 6
+1 · Very little  not selected  2 of 6
+2 · Little  not selected  3 of 6
+3 · Moderate  not selected  4 of 6
+How much effort did this task take?  combo box  4 · High  collapsed  required
+How much effort did this task take?  combo box  4 · High  collapsed  required
+Save and continue  button  
+Reading complete  heading    level 1
+list  with 6 items  hoes only  Ans
+Score the response  heading    level 1
+Everyday shoes only
+Accept everyday, daily-wear, or regularly worn shoes. A type of storage alone earns no credit.
+list
+Choose a score  1 of 3
+heading    level 1  Score the response
+Facilitator score  combo box  Full credit  collapsed  required

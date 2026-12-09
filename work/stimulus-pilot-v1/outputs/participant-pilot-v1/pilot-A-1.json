@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "mode": "participant_pilot",
+  "session_id": "eb7fa5ee-0d00-4f29-848b-635e462b7774",
+  "dataset_sha256": "f841c8b72e7505defac80abedb7b7024c2ad1ce32f5dc5c4205b8ab63b265270",
+  "schedule": "A",
+  "created_at": "2026-12-09T03:25:16.327Z",
+  "completed_at": "2026-12-09T03:58:17.082Z",
+  "trials": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 84919,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:25:23.550Z",
+      "duration_ms": 84919,
+      "submitted_at": "2026-12-09T03:26:48.469Z",
+      "outcome": "answered",
+      "answer": "Everyday shoes only",
+      "strategy": "Found the shoe related subheading where it says \"near the door\". Listen to description from here.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 30476,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 39004,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:27:38.116Z",
+      "duration_ms": 39004,
+      "submitted_at": "2026-12-09T03:28:17.121Z",
+      "outcome": "answered",
+      "answer": "Parmesan Cheese.",
+      "strategy": "Found Thursday recipe subheading, and read its description and found Parmesan cheese.",
+      "effort": 2,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 115694,
+          "detail": "ctrl+f",
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 132362,
+          "detail": "article",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 137321,
+          "detail": "ctrl+f",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 158979,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:29:05.298Z",
+      "duration_ms": 158979,
+      "submitted_at": "2026-12-09T03:31:44.277Z",
+      "outcome": "answered",
+      "answer": "favourite neighboorhood",
+      "strategy": "Could not find initially, due to vaguely worded subheadings, had to search key question term on page.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 77223,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:32:12.895Z",
+      "duration_ms": 77223,
+      "submitted_at": "2026-12-09T03:33:30.118Z",
+      "outcome": "answered",
+      "answer": "Rent or mortgage with predictable amounts.",
+      "strategy": "Found comparison section, where it is mentioned where Autopay is better, and listened to description related to Housing.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 222892,
+          "detail": "Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 223339,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 223580,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 232347,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:34:10.965Z",
+      "duration_ms": 232347,
+      "submitted_at": "2026-12-09T03:38:03.311Z",
+      "outcome": "answered",
+      "answer": "Behind the back, if comfortable.",
+      "strategy": "I tried to navigate to different exercises by subheadings but could not. Had to manually go to each exercise using arrow keys.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 87179,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 93579,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:38:42.703Z",
+      "duration_ms": 93579,
+      "submitted_at": "2026-12-09T03:40:16.281Z",
+      "outcome": "answered",
+      "answer": "three classmates.",
+      "strategy": "Found subheading with wording \"in practice\" to find the one containing example. Then found subheading for group study. Here, I found the target number.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 133193,
+          "detail": "Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 133595,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 133816,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 141468,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:41:01.236Z",
+      "duration_ms": 141468,
+      "submitted_at": "2026-12-09T03:43:22.704Z",
+      "outcome": "answered",
+      "answer": "Whether the report is ready for review.",
+      "strategy": "Tried to find the answer in the practical example section, but I could not. Then went to next best estimated section, went subheading by subheading and found the target.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 63224,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 73959,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:44:02.566Z",
+      "duration_ms": 73959,
+      "submitted_at": "2026-12-09T03:45:16.525Z",
+      "outcome": "answered",
+      "answer": "Outdated software/firmware",
+      "strategy": "Found router related subheading in the relevant heading. Assuming by software you mean firmware.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 87718,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 92884,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:45:50.981Z",
+      "duration_ms": 92884,
+      "submitted_at": "2026-12-09T03:47:23.865Z",
+      "outcome": "answered",
+      "answer": "Burn ins",
+      "strategy": "Find relevant section where monitors(specific peripheral) is listed. Read the description.\nWas expecting subheadings inside, but had to navigate one by one.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 140801,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 151930,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:48:15.156Z",
+      "duration_ms": 151930,
+      "submitted_at": "2026-12-09T03:50:47.087Z",
+      "outcome": "answered",
+      "answer": "Same depth at which it grew in the previous container.",
+      "strategy": "Tried to find relevant sections at first, but failed. Then backtracked and found the best heading \"setup\".\nHere, went subheading by subheading and found the relevant section.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 72962,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 81896,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:51:44.474Z",
+      "duration_ms": 81896,
+      "submitted_at": "2026-12-09T03:53:06.371Z",
+      "outcome": "answered",
+      "answer": "Use as a small blanket.",
+      "strategy": "Tried to find a heading on situation based or example based at first, but could not. Therefore, went to top section and went subheading by subheading. There wasn't much help by the \"3\" key, had to navigate via the arrow keys.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 71127,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 79222,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T03:54:14.299Z",
+      "duration_ms": 79222,
+      "submitted_at": "2026-12-09T03:55:33.521Z",
+      "outcome": "answered",
+      "answer": "2-3 hours before game time.",
+      "strategy": "Was expecting this answer to be in section with heading \"On Game Day\", but found it in previous section. Navigated with 3 key to relevant subheading.",
+      "effort": 4,
+      "score": "correct"
+    }
+  ]
+}
