@@ -10,47 +10,41 @@ Record Task 8 twice as the facilitator. Show **Schedule B (original)** first and
 
 ## Recording script
 
-### 0:00–0:20 — Give the viewer a task
+### 0:00–0:45 | Who the project is for
 
-**On screen** — Show the Schedule B ready screen. Select **Start task** and leave the question visible.
+*Show the Wi-Fi answer and point to its fourth bold label, “Router limitations.”*
 
-> My Wi-Fi speed test looks fine, but pages still feel slow. ChatGPT gave me seven possible causes. I’m looking for the software issue it mentions under routers. Here’s what that search sounds like with NVDA.
-
-### 0:20–0:50 — Try the shortcut on the original
-
-**On screen** — From the question, press the top-row **2** to reach “7 common reasons Wi-Fi feels slow.” Say the first line below, then press **3** once. Keep quiet while NVDA announces “No next heading at level 3.” Press **Down Arrow** to hear the first cause.
-
-> I’m at the list of causes. The names are bold on screen. I’ll press three to move to the next level-three heading.
-
-> I can read down from here. The shortcut just didn’t find any of those seven labels.
-
-### 0:50–1:15 — Show the change in Block Studio
-
-**On screen** — Show the excerpt. Point to the bold “4. Router limitations” in the preview. In the first JSON block, replace `"type":"paragraph"` with `"type":"heading","level":3`. Pause for the preview to update.
-
-> Here’s how that label is stored. “Router limitations” is bold text inside a paragraph. I’m giving the label a heading level. The explanation below it stays exactly where it was. In the study, I applied that edit to all seven cause labels.
-
-### 1:15–1:55 — Let the audience hear the edited route
-
-**On screen** — Switch to the Schedule A ready screen and select **Start task**. From the question press **2**. Say the first line, then press and release **3** four times. Let the headings play. After “4. Router limitations, heading level 3,” press **Down Arrow** until NVDA reads “outdated firmware.” Wait for the sentence before speaking again.
-
-> I’m back in the runner with the edited passage. Same question, same place in the answer. Listen to what that key does now.
-
-> There’s the answer: outdated firmware. I heard the names of the first three causes and went straight to the explanation I needed.
-
-### 1:55–2:25 — Follow the answer through the runner
-
-**On screen** — Enter **outdated firmware** and select **Submit answer**. Enter the strategy you used and your own demo effort rating. Select **Save and continue → Open scoring → Full credit → Save score → Download session JSON**. Cut from the download to the fresh export and show `duration_ms`, `answer`, `effort`, and `score`. Save this recording’s export separately from the volunteer sessions.
-
-> Submitting stops the timer. I record how I found the answer and how much effort it took. Then the facilitator checks my response against the answer key. Here’s the saved trial. It includes my answer and the time through submission.
-
-### 2:25–3:00 — Show what happened in the pilot
-
-**On screen** — Show **Table 2, Home Wi-Fi**. Point to **110.4**, **67.6**, and then **−4** as you discuss them. End on the router heading and its sentence.
-
-> These are the pilot results. Two volunteers saw each version. All four answered correctly. Median time was 110.4 seconds on the original and 67.6 on the edit. That’s about 43 seconds apart.
+> Hi, I'm Hitansh Paliwal. My project, *What the Structure Costs*, is about people who use screen readers to read AI answers, including blind and low-vision readers.
 >
-> The simulator estimated four fewer steps. You heard what changed: I could hear the section names, choose “Router limitations,” and go straight to its explanation.
+> Suppose your Wi-Fi is slow. ChatGPT gives you seven possible causes, but you've already narrowed it down to the router. On screen, “Router limitations” stands out in bold. If you're listening, how do you get to that same spot? I wanted to see whether a small change in how the answer is displayed could let readers choose which explanation to hear.
+
+### 0:45–2:00 | The same answer in two versions
+
+*Open Task 8 under **Schedule B (original)**. From the question, press the top-row **2** to reach the heading above the seven causes.*
+
+> I built a tool to compare two versions of the same answer. Here's the original in NVDA, a screen reader for Windows. I'm looking for a software issue the answer mentions. I'll press three to jump to the next level-three heading.
+
+*Press **3** once. Let NVDA finish saying “No next heading at level 3.”*
+
+> I can read down from here. The seven bold labels just aren't places this shortcut can take me.
+
+*In Block Studio, show the first block of the prepared excerpt. Change `"type":"paragraph"` to `"type":"heading","level":3`.*
+
+> Here's “Router limitations” in Block Studio. It's stored as bold text in a paragraph. I'm making it a heading. In the study I did this for all seven cause labels. The wording, order, and appearance stayed the same.
+
+*Switch to **Schedule A (edited)** and start Task 8. Press **2**, then **3** four times. Let each label play. After “Router limitations,” press **Down Arrow** until NVDA reads “outdated firmware.”*
+
+> There it is. Outdated firmware. I could skip the first three explanations and read the one I came for.
+
+### 2:00–3:00 | What the pilot tells us
+
+*Enter **outdated firmware** and submit. Show the effort rating and scored export, then the Home Wi-Fi row in Table 2 on page 7.*
+
+> Submitting stops the timer. The reader rates the effort, and the facilitator checks the answer against a written key.
+>
+> Four volunteers who regularly use NVDA each tried twelve questions. On this Wi-Fi task, two saw the original and two saw the edit. All four answered correctly. Median time was about 110 seconds on the original and 68 on the edit. The simulator estimated four fewer navigation steps.
+>
+> Across the twelve tasks, each reader had a lower median time with the edited answers. It's a small pilot, but it gives teams building chat interfaces something specific to test. When a label introduces its own explanation, making it a heading gives someone using a screen reader the choice to jump there.
 
 ## Block Studio excerpt for the recording
 
