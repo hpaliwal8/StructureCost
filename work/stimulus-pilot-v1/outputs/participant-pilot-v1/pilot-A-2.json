@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.0",
+  "mode": "participant_pilot",
+  "session_id": "144a5b68-86a5-453d-9deb-6e3633fcbfb9",
+  "dataset_sha256": "f841c8b72e7505defac80abedb7b7024c2ad1ce32f5dc5c4205b8ab63b265270",
+  "schedule": "A",
+  "created_at": "2026-12-09T16:39:06.565Z",
+  "completed_at": "2026-12-09T17:25:54.908Z",
+  "trials": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 103229,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 108246,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:01:35.244Z",
+      "duration_ms": 108246,
+      "submitted_at": "2026-12-09T17:03:23.489Z",
+      "outcome": "answered",
+      "answer": "Only everyday shoes.",
+      "strategy": "Heading, move to shoe subheading",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 26319,
+          "detail": "input",
+          "block": "/blocks/49"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 26964,
+          "detail": "Tab",
+          "block": "/blocks/49"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 31860,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:03:48.714Z",
+      "duration_ms": 31860,
+      "submitted_at": "2026-12-09T17:04:20.573Z",
+      "outcome": "answered",
+      "answer": "parmesan",
+      "strategy": "Found thrusday meal and its description",
+      "effort": 2,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 109614,
+          "detail": "button",
+          "block": "/blocks/13"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 112597,
+          "detail": "Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 113035,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 113295,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 121384,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:04:42.918Z",
+      "duration_ms": 121384,
+      "submitted_at": "2026-12-09T17:06:44.302Z",
+      "outcome": "answered",
+      "answer": "revisit favourite neighbourhood",
+      "strategy": "heading by heading, subheading by subheading",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 40884,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 48740,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:07:07.616Z",
+      "duration_ms": 48740,
+      "submitted_at": "2026-12-09T17:07:56.355Z",
+      "outcome": "answered",
+      "answer": "rent or mortgage",
+      "strategy": "heading to heading, subheading to subheading.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 190348,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 193986,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:08:13.635Z",
+      "duration_ms": 193986,
+      "submitted_at": "2026-12-09T17:11:27.621Z",
+      "outcome": "answered",
+      "answer": "behind your back",
+      "strategy": "description by description. this was hard.",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 15811,
+          "detail": "strong",
+          "block": "/blocks/11"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 33668,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 37618,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:11:49.543Z",
+      "duration_ms": 37618,
+      "submitted_at": "2026-12-09T17:12:27.161Z",
+      "outcome": "answered",
+      "answer": "3 classmates",
+      "strategy": "subheading to subheading",
+      "effort": 2,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 12248,
+          "detail": "h2",
+          "block": "/blocks/4"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 87513,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 98158,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:12:41.967Z",
+      "duration_ms": 98158,
+      "submitted_at": "2026-12-09T17:14:20.125Z",
+      "outcome": "answered",
+      "answer": "To check whether report is ready for review or not",
+      "strategy": "description by description",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 46240,
+          "detail": "button",
+          "block": "/blocks/39"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 46982,
+          "detail": "Tab",
+          "block": "/blocks/39"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 61173,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:14:37.976Z",
+      "duration_ms": 61173,
+      "submitted_at": "2026-12-09T17:15:39.149Z",
+      "outcome": "answered",
+      "answer": "Outdated firmware, or poorly confirgured mesh systems",
+      "strategy": "subheading to subheading.",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 81690,
+          "detail": "input",
+          "block": "/blocks/37"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 99420,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:16:01.614Z",
+      "duration_ms": 99420,
+      "submitted_at": "2026-12-09T17:17:41.035Z",
+      "outcome": "answered",
+      "answer": "seller reputation",
+      "strategy": "In things to look for when buying refurbished",
+      "effort": 3,
+      "score": "incorrect"
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 36392,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 46716,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:18:11.422Z",
+      "duration_ms": 46716,
+      "submitted_at": "2026-12-09T17:18:58.139Z",
+      "outcome": "answered",
+      "answer": "same depth it grew in its original container",
+      "strategy": "found verbatim statement in description",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 105149,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 117612,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:19:22.702Z",
+      "duration_ms": 117612,
+      "submitted_at": "2026-12-09T17:21:20.314Z",
+      "outcome": "answered",
+      "answer": "Large scarf as a small blanket",
+      "strategy": "Description by description",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 79532,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 84968,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:23:04.160Z",
+      "duration_ms": 84968,
+      "submitted_at": "2026-12-09T17:24:29.128Z",
+      "outcome": "answered",
+      "answer": "2-3 hours before game.",
+      "strategy": "in description verbatim",
+      "effort": 3,
+      "score": "correct"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "mode": "participant_pilot",
+  "session_id": "af7893ed-742c-4b50-a30c-5bc22b3fa5d1",
+  "dataset_sha256": "f841c8b72e7505defac80abedb7b7024c2ad1ce32f5dc5c4205b8ab63b265270",
+  "schedule": "B",
+  "created_at": "2026-12-09T17:43:56.755Z",
+  "completed_at": "2026-12-09T18:12:28.293Z",
+  "trials": [
+    {
+      "pair_id": "pilot-01-entryway",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 53647,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 60273,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:44:13.821Z",
+      "duration_ms": 60273,
+      "submitted_at": "2026-12-09T17:45:14.094Z",
+      "outcome": "answered",
+      "answer": "everyday shoes only.",
+      "strategy": "descriptions",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-02-weekday-pasta",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 124162,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 128571,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:45:29.812Z",
+      "duration_ms": 128571,
+      "submitted_at": "2026-12-09T17:47:38.383Z",
+      "outcome": "answered",
+      "answer": "parmesan",
+      "strategy": "descriptions",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-03-city-trip",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 19694,
+          "detail": "strong",
+          "block": "/blocks/14"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 53389,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 62426,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:48:01.355Z",
+      "duration_ms": 62426,
+      "submitted_at": "2026-12-09T17:49:03.781Z",
+      "outcome": "answered",
+      "answer": "favourite neighbourhood",
+      "strategy": "descriptions",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-04-bill-payments",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 6694,
+          "detail": "h2",
+          "block": "/blocks/2"
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 67635,
+          "detail": "div",
+          "block": "/blocks/3"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 68648,
+          "detail": "Tab",
+          "block": "/blocks/3"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 89169,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:49:24.415Z",
+      "duration_ms": 89169,
+      "submitted_at": "2026-12-09T17:50:53.584Z",
+      "outcome": "answered",
+      "answer": "rent or mortgage payments. insurance payments, if on housing.",
+      "strategy": "description based",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-05-desk-stretch",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 44746,
+          "detail": "3",
+          "block": null
+        },
+        {
+          "kind": "click",
+          "elapsed_ms": 45764,
+          "detail": "div",
+          "block": "/blocks/8"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 60865,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 69350,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:51:15.902Z",
+      "duration_ms": 69350,
+      "submitted_at": "2026-12-09T17:52:25.253Z",
+      "outcome": "answered",
+      "answer": "behind the back",
+      "strategy": "description based",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-06-study-group",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 105867,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 112931,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:52:41.362Z",
+      "duration_ms": 112931,
+      "submitted_at": "2026-12-09T17:54:34.293Z",
+      "outcome": "answered",
+      "answer": "3 classmates.",
+      "strategy": "description based",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-07-work-chat",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 128436,
+          "detail": "Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 130139,
+          "detail": "not_found",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T17:58:25.179Z",
+      "duration_ms": 130139,
+      "submitted_at": "2026-12-09T18:00:35.318Z",
+      "outcome": "not_found",
+      "answer": null,
+      "strategy": "Could not find answer. Question framed weird.",
+      "effort": 5,
+      "score": "not_found"
+    },
+    {
+      "pair_id": "pilot-08-home-wifi",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 107594,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 118811,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T18:01:18.393Z",
+      "duration_ms": 118811,
+      "submitted_at": "2026-12-09T18:03:17.204Z",
+      "outcome": "answered",
+      "answer": "old, outdated firmware",
+      "strategy": "description to description, until I found router related issues. Laborious",
+      "effort": 4,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-09-used-monitor",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 55645,
+          "detail": "input",
+          "block": "/blocks/37"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 61886,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T18:04:13.364Z",
+      "duration_ms": 61886,
+      "submitted_at": "2026-12-09T18:05:15.250Z",
+      "outcome": "answered",
+      "answer": "burn ins",
+      "strategy": "navigating using subheadings was very useful to mentally scan the full page.",
+      "effort": 2,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-10-windowsill-herbs",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 74577,
+          "detail": "button",
+          "block": "/blocks/32"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 78618,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 87322,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T18:06:04.201Z",
+      "duration_ms": 87322,
+      "submitted_at": "2026-12-09T18:07:31.523Z",
+      "outcome": "answered",
+      "answer": "same depth as its original container",
+      "strategy": "description to look for verbatim statement",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-11-bus-trip",
+      "condition": "restructured",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 33485,
+          "detail": "button",
+          "block": "/blocks/14"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 35924,
+          "detail": "shift+Tab",
+          "block": null
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 40736,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T18:07:54.820Z",
+      "duration_ms": 40736,
+      "submitted_at": "2026-12-09T18:08:35.556Z",
+      "outcome": "answered",
+      "answer": "as a small blanket",
+      "strategy": "navigating using subheadings was helpful yet again",
+      "effort": 3,
+      "score": "correct"
+    },
+    {
+      "pair_id": "pilot-12-game-day",
+      "condition": "original",
+      "events": [
+        {
+          "kind": "start",
+          "elapsed_ms": 0,
+          "detail": null,
+          "block": null
+        },
+        {
+          "kind": "focusin",
+          "elapsed_ms": 111307,
+          "detail": "input",
+          "block": "/blocks/42"
+        },
+        {
+          "kind": "browser_key",
+          "elapsed_ms": 111774,
+          "detail": "Tab",
+          "block": "/blocks/42"
+        },
+        {
+          "kind": "submit",
+          "elapsed_ms": 122411,
+          "detail": "answered",
+          "block": null
+        }
+      ],
+      "started_at": "2026-12-09T18:08:59.068Z",
+      "duration_ms": 122411,
+      "submitted_at": "2026-12-09T18:11:01.479Z",
+      "outcome": "answered",
+      "answer": "2-3 hours before game",
+      "strategy": "lack of subheading navigation made it laborious",
+      "effort": 5,
+      "score": "correct"
+    }
+  ]
+}
