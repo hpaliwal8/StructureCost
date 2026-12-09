@@ -56,7 +56,7 @@ For each completed session, report correct answers out of six, median elapsed ti
 
 The 12 source responses cover 10 topics in the frozen 90-response amendment. Selection favored sections with at least two peer labels and a fact that can be scored from the text below one of them. This is a purposive pilot sample. The [pinned selection](selection.json) records the source IDs, section and peer indices, exact answer locations, questions, keys, and scoring rules. Its checksum was fixed before computing the modeled differences. Each original comes directly from the corpus. A deterministic edit gives every standalone bold peer label in the chosen section a level-three heading role. The same visual style applies in both versions.
 
-Three other corpus records are reserved for a later simulator check: `home-comparison-01`, `cooking-preparation-01`, and `technology-preparation-01`. They appear in neither the runner nor the pair comparisons. All 15 records are distinct from the three prior development cases. The earlier Windows NVDA dry run covered the Mac headphones development task. NVDA validation for this set and human pilot outcomes remain open.
+Three other corpus records are reserved for a later simulator check: `home-comparison-01`, `cooking-preparation-01`, and `technology-preparation-01`. They appear in neither the runner nor the pair comparisons. All 15 records are distinct from the three prior development cases. The earlier Windows NVDA dry run covered the Mac headphones development task. Four volunteers completed the participant pilot. The separate simulator check on the three reserved cases remains open. [Four-reader pilot results](../../outputs/participant-pilot-v1/four-reader-assessment.md)
 
 ## Rebuild and inspect
 

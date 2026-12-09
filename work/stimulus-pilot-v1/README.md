@@ -2,6 +2,8 @@
 
 The [12-task pilot runner](outputs/participant-pilot-v1/index.html) contains the 12 pairs accepted for the participant pilot on December 8, 2026. The [facilitator guide](stimuli/participant-pilot-v1/README.md) walks through recruitment, A/B assignment, task instructions, scoring, and export checks. The [review worksheet](stimuli/participant-pilot-v1/review.md) records the project owner’s acceptance.
 
+Four volunteers completed the participant pilot, two per schedule. [Results and recording checks for all four sessions](outputs/participant-pilot-v1/four-reader-assessment.md)
+
 ## Earlier development pairs
 
 This development workspace contains semantic-aware pair comparison and three completed structural-edit pairs based on the frozen 90-response corpus. It is a separate copy; the parent project's frozen code, corpus, reviews, and release archive remain unchanged.
